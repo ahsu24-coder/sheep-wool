@@ -1,0 +1,1266 @@
+{
+ "updated": "2026-12-28T14:25:00-08:00",
+ "tz": "America/Los_Angeles",
+ "items": [
+  {
+   "id": "nobhill-lunch",
+   "cat": "food",
+   "title": {
+    "en": "Free café lunch for a 1-hour cleanup",
+    "zh": "扫街1小时，送咖啡馆免费午餐"
+   },
+   "place": "Another Cafe",
+   "addr": "1191 Pine St, San Francisco",
+   "dates": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "worth": 16,
+   "free": "free",
+   "what": {
+    "en": "Help pick up litter in Lower Nob Hill. Get a free sandwich, salad, or drink and pastry after.",
+    "zh": "在 Lower Nob Hill 帮忙捡垃圾，结束后送三明治、沙拉，或饮料加糕点。"
+   },
+   "catch": {
+    "en": "You volunteer first. Tools are provided.",
+    "zh": "要先做义工，工具由主办方提供。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-14/",
+   "source": "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-14/",
+   "checked": "2026-12-28",
+   "lat": 37.7899,
+   "lng": -122.415,
+   "start": "09:45",
+   "end": "11:00"
+  },
+  {
+   "id": "bodhi-reset",
+   "cat": "food",
+   "title": {
+    "en": "Meditation morning + free vegetarian lunch",
+    "zh": "冥想半日 + 免费素食午餐"
+   },
+   "place": "Bodhi Meditation",
+   "addr": "327 Divisadero St, San Francisco",
+   "dates": [
+    "2027-01-03"
+   ],
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "Standing and sitting meditation, then lunch.",
+    "zh": "站立和静坐冥想，之后一起吃午餐。"
+   },
+   "catch": {
+    "en": "You must sign up first.",
+    "zh": "必须提前报名。"
+   },
+   "how": "eventbrite",
+   "url": "https://www.eventbrite.com/e/sunday-reset-a-half-day-of-meditation-renewal-tickets-2005561290809",
+   "source": "https://sf.funcheap.com/sunday-reset-halfday-meditation-renewal/",
+   "checked": "2026-12-28",
+   "lat": 37.7723,
+   "lng": -122.4374,
+   "start": "10:00",
+   "end": "12:30"
+  },
+  {
+   "id": "bigspoon",
+   "cat": "food",
+   "title": {
+    "en": "Nut butter tasting at the Ferry Building",
+    "zh": "渡轮大厦坚果酱试吃"
+   },
+   "place": "Ferry Building",
+   "addr": "1 Ferry Building, San Francisco",
+   "dates": [
+    "2027-01-16"
+   ],
+   "worth": 5,
+   "free": "free",
+   "what": {
+    "en": "Taste Big Spoon Roasters nut butters.",
+    "zh": "试吃 Big Spoon Roasters 坚果酱。"
+   },
+   "catch": {
+    "en": "Small samples, not a meal.",
+    "zh": "是小份试吃，不是正餐。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/spread-love-big-spoon-roasters-tasting/",
+   "source": "https://sf.funcheap.com/spread-love-big-spoon-roasters-tasting/",
+   "checked": "2026-12-28",
+   "lat": 37.7955,
+   "lng": -122.3937,
+   "start": "10:00",
+   "end": "12:00"
+  },
+  {
+   "id": "rye-hotdog",
+   "cat": "food",
+   "title": {
+    "en": "Free hot dog when you buy a drink",
+    "zh": "买一杯酒，送热狗"
+   },
+   "place": "Rye Bar",
+   "addr": "688 Geary St, San Francisco",
+   "dates": [
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "worth": 8,
+   "free": "buy",
+   "what": {
+    "en": "One hot dog with toppings.",
+    "zh": "一份热狗，配料随意加。"
+   },
+   "catch": {
+    "en": "You must buy a Hornitos cocktail or shot.",
+    "zh": "必须先买一杯 Hornitos 鸡尾酒或 shot。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-243/",
+   "source": "https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-243/",
+   "checked": "2026-12-28",
+   "lat": 37.7868,
+   "lng": -122.4152,
+   "start": "18:00",
+   "end": "23:59"
+  },
+  {
+   "id": "latte-art",
+   "cat": "food",
+   "title": {
+    "en": "Latte art party: matcha, hojicha, chai",
+    "zh": "拉花派对：抹茶、焙茶、印度奶茶"
+   },
+   "place": "E14 Gallery",
+   "addr": "461 9th St, Oakland",
+   "dates": [
+    "2027-01-09"
+   ],
+   "worth": 10,
+   "free": "check",
+   "what": {
+    "en": "Free entry with RSVP.",
+    "zh": "报名即可免费入场。"
+   },
+   "catch": {
+    "en": "The page does not say if the drinks are free. It is in Oakland.",
+    "zh": "页面没有写饮料是否免费。地点在奥克兰。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/fM6xSm3jph8Gl28B08rl",
+   "source": "https://partiful.com/e/fM6xSm3jph8Gl28B08rl",
+   "checked": "2026-12-28",
+   "lat": 37.8008,
+   "lng": -122.2745,
+   "start": "11:00"
+  },
+  {
+   "id": "garden-yoga",
+   "cat": "yoga",
+   "title": {
+    "en": "Free beginner yoga class",
+    "zh": "免费瑜伽入门课"
+   },
+   "place": "Yoga Garden SF",
+   "addr": "286 Divisadero St, San Francisco",
+   "dates": [
+    "2027-01-03",
+    "2027-01-17"
+   ],
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "90 minutes for beginners. Everything you need is there.",
+    "zh": "90分钟入门课，用品都准备好了。"
+   },
+   "catch": {
+    "en": "Sign up early. The class is small.",
+    "zh": "名额少，要早点报名。"
+   },
+   "how": "web",
+   "url": "https://www.yogagardensf.com/events/",
+   "source": "https://sf.funcheap.com/free-monthly-yoga-class-for-beginners-sf-95/",
+   "checked": "2026-12-28",
+   "lat": 37.7716,
+   "lng": -122.4368,
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "id": "sfp-yoga",
+   "cat": "yoga",
+   "title": {
+    "en": "Rooftop park yoga",
+    "zh": "空中花园瑜伽"
+   },
+   "place": "Salesforce Park",
+   "addr": "425 Mission St, San Francisco",
+   "dates": [
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Vinyasa flow class in the park above the city.",
+    "zh": "在城市上空的公园里练流瑜伽。"
+   },
+   "catch": {
+    "en": "Outdoors, so check the page if it rains.",
+    "zh": "在户外，下雨前先看页面。"
+   },
+   "how": "walkin",
+   "url": "https://www.theeastcut.org/salesforce-park/",
+   "source": "https://www.theeastcut.org/salesforce-park/",
+   "checked": "2026-12-28",
+   "lat": 37.7897,
+   "lng": -122.3966,
+   "start": "12:30",
+   "end": "13:30"
+  },
+  {
+   "id": "sfp-zumba",
+   "cat": "workout",
+   "title": {
+    "en": "Zumba in Salesforce Park",
+    "zh": "Salesforce 公园尊巴舞"
+   },
+   "place": "Salesforce Park",
+   "addr": "425 Mission St, San Francisco",
+   "dates": [
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25"
+   ],
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Dance workout after work.",
+    "zh": "下班后的舞蹈健身课。"
+   },
+   "catch": {
+    "en": "Outdoors, so check the page if it rains.",
+    "zh": "在户外，下雨前先看页面。"
+   },
+   "how": "walkin",
+   "url": "https://www.theeastcut.org/salesforce-park/",
+   "source": "https://www.theeastcut.org/salesforce-park/",
+   "checked": "2026-12-28",
+   "lat": 37.7897,
+   "lng": -122.3966,
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sfp-boot",
+   "cat": "workout",
+   "title": {
+    "en": "Morning bootcamp",
+    "zh": "晨间训练营"
+   },
+   "place": "Salesforce Park",
+   "addr": "425 Mission St, San Francisco",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Hard, fast workout with FITNESS SF.",
+    "zh": "FITNESS SF 带的高强度训练。"
+   },
+   "catch": {
+    "en": "Outdoors, so check the page if it rains.",
+    "zh": "在户外，下雨前先看页面。"
+   },
+   "how": "walkin",
+   "url": "https://www.theeastcut.org/salesforce-park/",
+   "source": "https://www.theeastcut.org/salesforce-park/",
+   "checked": "2026-12-28",
+   "lat": 37.7897,
+   "lng": -122.3966,
+   "start": "08:00",
+   "end": "09:00"
+  },
+  {
+   "id": "sfp-high",
+   "cat": "workout",
+   "title": {
+    "en": "High Fitness class",
+    "zh": "High Fitness 有氧课"
+   },
+   "place": "Salesforce Park",
+   "addr": "425 Mission St, San Francisco",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Aerobics to pop music.",
+    "zh": "跟着流行音乐做有氧操。"
+   },
+   "catch": {
+    "en": "Outdoors, so check the page if it rains.",
+    "zh": "在户外，下雨前先看页面。"
+   },
+   "how": "walkin",
+   "url": "https://www.theeastcut.org/salesforce-park/",
+   "source": "https://www.theeastcut.org/salesforce-park/",
+   "checked": "2026-12-28",
+   "lat": 37.7897,
+   "lng": -122.3966,
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "sfp-metcon",
+   "cat": "workout",
+   "title": {
+    "en": "Saturday Metcon workout",
+    "zh": "周六 Metcon 体能课"
+   },
+   "place": "Salesforce Park",
+   "addr": "425 Mission St, San Francisco",
+   "dates": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Mix of strength and cardio.",
+    "zh": "力量加有氧。"
+   },
+   "catch": {
+    "en": "Outdoors, so check the page if it rains.",
+    "zh": "在户外，下雨前先看页面。"
+   },
+   "how": "walkin",
+   "url": "https://www.theeastcut.org/salesforce-park/",
+   "source": "https://www.theeastcut.org/salesforce-park/",
+   "checked": "2026-12-28",
+   "lat": 37.7897,
+   "lng": -122.3966,
+   "start": "10:00",
+   "end": "11:00"
+  },
+  {
+   "id": "un-yoga-0",
+   "cat": "yoga",
+   "title": {
+    "en": "Lunch yoga at UN Plaza",
+    "zh": "UN 广场午间瑜伽"
+   },
+   "place": "UN Plaza",
+   "addr": "UN Plaza, San Francisco",
+   "dates": [
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-25",
+    "2027-01-26"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Drop-in class for all levels, run by the city.",
+    "zh": "市政府办的课，什么水平都可以，直接去。"
+   },
+   "catch": {
+    "en": "Rain can cancel it. Check the page around holidays.",
+    "zh": "下雨可能取消，节假日前后先看页面。"
+   },
+   "how": "walkin",
+   "url": "https://sfciviccenter.org/event/sf-rec-park-free-yoga-classes-at-un-plaza/",
+   "source": "https://sfciviccenter.org/event/sf-rec-park-free-yoga-classes-at-un-plaza/",
+   "checked": "2026-12-28",
+   "lat": 37.78,
+   "lng": -122.414,
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "un-yoga-1",
+   "cat": "yoga",
+   "title": {
+    "en": "Thursday yoga at UN Plaza",
+    "zh": "UN 广场周四瑜伽"
+   },
+   "place": "UN Plaza",
+   "addr": "UN Plaza, San Francisco",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Drop-in class for all levels, run by the city.",
+    "zh": "市政府办的课，什么水平都可以，直接去。"
+   },
+   "catch": {
+    "en": "Rain can cancel it. Check the page around holidays.",
+    "zh": "下雨可能取消，节假日前后先看页面。"
+   },
+   "how": "walkin",
+   "url": "https://sfciviccenter.org/event/sf-rec-park-free-yoga-classes-at-un-plaza/",
+   "source": "https://sfciviccenter.org/event/sf-rec-park-free-yoga-classes-at-un-plaza/",
+   "checked": "2026-12-28",
+   "lat": 37.78,
+   "lng": -122.414,
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "ggp-yoga",
+   "cat": "yoga",
+   "title": {
+    "en": "Saturday yoga in Golden Gate Park",
+    "zh": "金门公园周六瑜伽"
+   },
+   "place": "Garfield Statue, Golden Gate Park",
+   "addr": "240 John F Kennedy Dr, San Francisco",
+   "dates": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+   ],
+   "worth": 20,
+   "free": "donate",
+   "what": {
+    "en": "Outdoor flow class.",
+    "zh": "户外流瑜伽。"
+   },
+   "catch": {
+    "en": "They suggest a $15 to $25 donation. You can still join if you cannot pay.",
+    "zh": "建议捐 $15 到 $25，付不起也可以参加。"
+   },
+   "how": "web",
+   "url": "https://www.meetup.com/fitnesssf/",
+   "source": "https://www.meetup.com/fitnesssf/",
+   "checked": "2026-12-28",
+   "lat": 37.7722,
+   "lng": -122.4583,
+   "start": "10:45"
+  },
+  {
+   "id": "farm-yoga",
+   "cat": "yoga",
+   "title": {
+    "en": "Yoga on a farm",
+    "zh": "农场瑜伽"
+   },
+   "place": "Alemany Farm",
+   "addr": "700 Alemany Blvd, San Francisco",
+   "dates": [
+    "2027-01-09"
+   ],
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Free outdoor yoga, paid for by the city.",
+    "zh": "市政府赞助的户外瑜伽。"
+   },
+   "catch": {
+    "en": "Only 20 spots. Email by January 7. The address is on the page.",
+    "zh": "只有20个名额，1月7日前发邮件报名，邮箱在页面上。"
+   },
+   "how": "email",
+   "url": "https://alemanyfarm.org/free-farm-yoga",
+   "source": "https://alemanyfarm.org/free-farm-yoga",
+   "checked": "2026-12-28",
+   "lat": 37.7327,
+   "lng": -122.4197,
+   "start": "10:30",
+   "end": "11:30"
+  },
+  {
+   "id": "beach-yoga",
+   "cat": "yoga",
+   "title": {
+    "en": "Chair yoga by the ocean + coffee",
+    "zh": "海边椅子瑜伽 + 咖啡"
+   },
+   "place": "Great Highway Park",
+   "addr": "Irving St & Great Highway, San Francisco",
+   "dates": [
+    "2027-01-03"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Easy yoga by the beach. Java Beach gives coffee after.",
+    "zh": "海边轻松瑜伽，结束后 Java Beach 提供咖啡。"
+   },
+   "catch": {
+    "en": "Far from downtown. Check for changes first.",
+    "zh": "离市中心比较远，去之前先确认。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-great-highway-40/",
+   "source": "https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-great-highway-40/",
+   "checked": "2026-12-28",
+   "lat": 37.7637,
+   "lng": -122.5088,
+   "start": "14:00"
+  },
+  {
+   "id": "corepower",
+   "cat": "yoga",
+   "title": {
+    "en": "1 free week of CorePower Yoga",
+    "zh": "CorePower 瑜伽免费一周"
+   },
+   "place": "CorePower Yoga",
+   "addr": "Pick a studio when you sign up",
+   "dates": [],
+   "worth": 60,
+   "free": "free",
+   "what": {
+    "en": "Unlimited classes for 7 days. No credit card.",
+    "zh": "7天内随便上课，不用信用卡。"
+   },
+   "catch": {
+    "en": "Only if you have never been to CorePower. One time only.",
+    "zh": "只限从没去过 CorePower 的人，只能用一次。"
+   },
+   "how": "app",
+   "url": "https://www.corepoweryoga.com/free-week",
+   "source": "https://www.corepoweryoga.com/free-week",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "clubpilates",
+   "cat": "yoga",
+   "title": {
+    "en": "Free 30-minute reformer Pilates class",
+    "zh": "免费30分钟器械普拉提"
+   },
+   "place": "Club Pilates SoMa",
+   "addr": "635 8th St, San Francisco",
+   "dates": [],
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "First class on the reformer machine. No credit card.",
+    "zh": "第一次体验核心床，不用信用卡。"
+   },
+   "catch": {
+    "en": "First visit only. Grip socks are required and may cost extra.",
+    "zh": "只限第一次。必须穿防滑袜，可能要另外买。"
+   },
+   "how": "app",
+   "url": "https://lp.clubpilates.com/intro",
+   "source": "https://lp.clubpilates.com/intro",
+   "checked": "2026-12-28",
+   "lat": 37.7717,
+   "lng": -122.406
+  },
+  {
+   "id": "purebarre",
+   "cat": "yoga",
+   "title": {
+    "en": "First Pure Barre class free",
+    "zh": "Pure Barre 芭杆首课免费"
+   },
+   "place": "Pure Barre",
+   "addr": "Pick a studio when you sign up",
+   "dates": [],
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "A small-movement class for legs, core and arms.",
+    "zh": "小幅度动作，练腿、核心和手臂。"
+   },
+   "catch": {
+    "en": "New local clients only, at studios that take part.",
+    "zh": "只限本地新客，而且要门店参加活动。"
+   },
+   "how": "app",
+   "url": "https://www.purebarre.com/free-class",
+   "source": "https://www.purebarre.com/free-class",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "runnersmind",
+   "cat": "workout",
+   "title": {
+    "en": "Thursday fun run, 3 or 5 miles",
+    "zh": "周四轻松跑，3或5英里"
+   },
+   "place": "A Runner's Mind",
+   "addr": "3575 Sacramento St, San Francisco",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Friendly group run from the shoe store.",
+    "zh": "从跑鞋店出发，一起跑步。"
+   },
+   "catch": {
+    "en": "Listed by a run club site. Call the store before the first time.",
+    "zh": "信息来自跑团网站，第一次去之前先打电话问店里。"
+   },
+   "how": "walkin",
+   "url": "https://run-club.app/run-clubs/a-runners-mind-san-francisco-san-francisco",
+   "source": "https://run-club.app/run-clubs/a-runners-mind-san-francisco-san-francisco",
+   "checked": "2026-12-28",
+   "lat": 37.7877,
+   "lng": -122.4467,
+   "start": "18:30"
+  },
+  {
+   "id": "walkclub",
+   "cat": "workout",
+   "title": {
+    "en": "Golden Gate Walk Club",
+    "zh": "金门散步俱乐部"
+   },
+   "place": "Flywheel Coffee",
+   "addr": "672 Stanyan St, San Francisco",
+   "dates": [
+    "2027-01-10"
+   ],
+   "worth": 5,
+   "free": "free",
+   "what": {
+    "en": "Easy 2-mile walk, then coffee. Most people come alone.",
+    "zh": "轻松走2英里，之后喝咖啡。大部分人是一个人来的。"
+   },
+   "catch": {
+    "en": "No price is listed for the walk. Plan to buy your own coffee.",
+    "zh": "页面没写费用，咖啡自己买。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/OTeMACwi8XYqWYC8ki85",
+   "source": "https://partiful.com/e/OTeMACwi8XYqWYC8ki85",
+   "checked": "2026-12-28",
+   "lat": 37.7686,
+   "lng": -122.453,
+   "start": "10:30"
+  },
+  {
+   "id": "bagelhike",
+   "cat": "workout",
+   "title": {
+    "en": "Bagels + Twin Peaks hike",
+    "zh": "贝果 + 双子峰徒步"
+   },
+   "place": "Bones Bagels",
+   "addr": "741 Diamond St, San Francisco",
+   "dates": [
+    "2027-01-09"
+   ],
+   "worth": 6,
+   "free": "donate",
+   "what": {
+    "en": "Meet for bagels, then hike up together.",
+    "zh": "先吃贝果，再一起爬山。"
+   },
+   "catch": {
+    "en": "Pay what you want for the bagel.",
+    "zh": "贝果随意付钱。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/7Jz73HlNaZx7Aar8Pmy0",
+   "source": "https://partiful.com/e/7Jz73HlNaZx7Aar8Pmy0",
+   "checked": "2026-12-28",
+   "lat": 37.7517,
+   "lng": -122.4367,
+   "start": "09:00"
+  },
+  {
+   "id": "swing-07",
+   "cat": "fun",
+   "title": {
+    "en": "Free swing dance lesson",
+    "zh": "免费摇摆舞课"
+   },
+   "place": "Upcider",
+   "addr": "1160 Polk St, Floor 2, San Francisco",
+   "dates": [
+    "2027-01-07"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Beginner lesson 7 to 8 PM, then dancing until 10:30.",
+    "zh": "7点到8点教初学者，之后跳到10:30。"
+   },
+   "catch": {
+    "en": "The lesson is free. The page gives no price for the dancing after.",
+    "zh": "课免费，之后的舞会页面没写价格。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/uwlD8dlktECjWHQI3CKx",
+   "source": "https://partiful.com/e/uwlD8dlktECjWHQI3CKx",
+   "checked": "2026-12-28",
+   "lat": 37.7876,
+   "lng": -122.4201,
+   "start": "19:00",
+   "end": "22:30"
+  },
+  {
+   "id": "swing-21",
+   "cat": "fun",
+   "title": {
+    "en": "Free swing dance lesson",
+    "zh": "免费摇摆舞课"
+   },
+   "place": "Upcider",
+   "addr": "1160 Polk St, Floor 2, San Francisco",
+   "dates": [
+    "2027-01-21"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Beginner lesson 7 to 8 PM, then dancing until 10:30.",
+    "zh": "7点到8点教初学者，之后跳到10:30。"
+   },
+   "catch": {
+    "en": "The lesson is free. The page gives no price for the dancing after.",
+    "zh": "课免费，之后的舞会页面没写价格。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/6t2ZASRHHRm0oBb8Xv7L",
+   "source": "https://partiful.com/e/6t2ZASRHHRm0oBb8Xv7L",
+   "checked": "2026-12-28",
+   "lat": 37.7876,
+   "lng": -122.4201,
+   "start": "19:00",
+   "end": "22:30"
+  },
+  {
+   "id": "lindypark",
+   "cat": "fun",
+   "title": {
+    "en": "Swing dance in Golden Gate Park",
+    "zh": "金门公园摇摆舞"
+   },
+   "place": "JFK Drive, behind the de Young",
+   "addr": "JFK Dr & Music Concourse Dr, San Francisco",
+   "dates": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Free lesson at noon. No partner needed.",
+    "zh": "中午12点有免费教学，不需要舞伴。"
+   },
+   "catch": {
+    "en": "Rain cancels it.",
+    "zh": "下雨取消。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-286/",
+   "source": "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-286/",
+   "checked": "2026-12-28",
+   "lat": 37.7722,
+   "lng": -122.469,
+   "start": "11:00",
+   "end": "14:00"
+  },
+  {
+   "id": "firstthu",
+   "cat": "fun",
+   "title": {
+    "en": "Downtown First Thursday street party",
+    "zh": "市中心首个周四街头派对"
+   },
+   "place": "2nd Street",
+   "addr": "2nd St & Natoma St, San Francisco",
+   "dates": [
+    "2027-01-07"
+   ],
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Live music, DJs and bingo. Ruby Ibarra plays at 8 PM.",
+    "zh": "现场音乐、DJ 和宾果。Ruby Ibarra 8点演出。"
+   },
+   "catch": {
+    "en": "RSVP needed. Food trucks cost money.",
+    "zh": "要报名，餐车要花钱。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/S2cHgNnxTQKzTf4pPdwG",
+   "source": "https://partiful.com/e/S2cHgNnxTQKzTf4pPdwG",
+   "checked": "2026-12-28",
+   "lat": 37.7871,
+   "lng": -122.3989,
+   "start": "17:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sugarcastle",
+   "cat": "fun",
+   "title": {
+    "en": "See the 12-foot sugar castle",
+    "zh": "看12英尺高的糖城堡"
+   },
+   "place": "Westin St. Francis",
+   "addr": "335 Powell St, San Francisco",
+   "dates": [
+    "2027-01-02"
+   ],
+   "worth": 0,
+   "free": "free",
+   "what": {
+    "en": "Last day to see it. Good for photos.",
+    "zh": "最后一天，很适合拍照。"
+   },
+   "catch": {
+    "en": "For looking, not eating.",
+    "zh": "只能看，不能吃。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/",
+   "source": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/",
+   "checked": "2026-12-28",
+   "lat": 37.7878,
+   "lng": -122.4087,
+   "start": "10:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parkwalk",
+   "cat": "fun",
+   "title": {
+    "en": "Golden Gate Park walking tour",
+    "zh": "金门公园免费导览"
+   },
+   "place": "Conservatory of Flowers",
+   "addr": "100 John F Kennedy Dr, San Francisco",
+   "dates": [
+    "2027-01-09"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Guided walk by SF City Guides, about 2 hours.",
+    "zh": "SF City Guides 带队，大约2小时。"
+   },
+   "catch": {
+    "en": "Tips and donations are welcome, not required.",
+    "zh": "欢迎捐款，不强制。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/WqwmW8P7JQG0AVnHPkk5",
+   "source": "https://partiful.com/e/WqwmW8P7JQG0AVnHPkk5",
+   "checked": "2026-12-28",
+   "lat": 37.7726,
+   "lng": -122.4602,
+   "start": "14:00"
+  },
+  {
+   "id": "botanical",
+   "cat": "art",
+   "title": {
+    "en": "Botanical Garden free day",
+    "zh": "植物园免费日"
+   },
+   "place": "SF Botanical Garden",
+   "addr": "1199 9th Ave, San Francisco",
+   "dates": [
+    "2027-01-01"
+   ],
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Free for everyone on New Year's Day.",
+    "zh": "元旦对所有人免费。"
+   },
+   "catch": {
+    "en": "Last entry is 4 PM. SF residents get in free every day.",
+    "zh": "下午4点停止入场。旧金山居民每天都免费。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/KsMI93ZcnRTQcIFhGdab",
+   "source": "https://partiful.com/e/KsMI93ZcnRTQcIFhGdab",
+   "checked": "2026-12-28",
+   "lat": 37.7677,
+   "lng": -122.4699,
+   "start": "07:30",
+   "end": "17:00"
+  },
+  {
+   "id": "asianart",
+   "cat": "art",
+   "title": {
+    "en": "Asian Art Museum free Sunday",
+    "zh": "亚洲艺术博物馆免费周日"
+   },
+   "place": "Asian Art Museum",
+   "addr": "200 Larkin St, San Francisco",
+   "dates": [
+    "2027-01-03"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Free entry on the first Sunday. Ruth Asawa program at 2 PM.",
+    "zh": "每月第一个周日免费。下午2点有 Ruth Asawa 活动。"
+   },
+   "catch": {
+    "en": "Special shows cost extra. Book ahead.",
+    "zh": "特展另收费，最好提前预约。"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/qdmzjZ0HDEY5KK0QGLeY",
+   "source": "https://partiful.com/e/qdmzjZ0HDEY5KK0QGLeY",
+   "checked": "2026-12-28",
+   "lat": 37.7802,
+   "lng": -122.4162,
+   "start": "10:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ybca",
+   "cat": "art",
+   "title": {
+    "en": "YBCA galleries free on Wednesdays",
+    "zh": "YBCA 艺术中心周三免费"
+   },
+   "place": "Yerba Buena Center for the Arts",
+   "addr": "701 Mission St, San Francisco",
+   "dates": [
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Modern art, free every Wednesday.",
+    "zh": "当代艺术展，每周三免费。"
+   },
+   "catch": {
+    "en": "Galleries only.",
+    "zh": "只限展厅。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-168/",
+   "source": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-168/",
+   "checked": "2026-12-28",
+   "lat": 37.7857,
+   "lng": -122.401,
+   "start": "11:00",
+   "end": "17:00"
+  },
+  {
+   "id": "deyoung",
+   "cat": "art",
+   "title": {
+    "en": "de Young Museum free Saturday",
+    "zh": "de Young 博物馆周六免费"
+   },
+   "place": "de Young Museum",
+   "addr": "50 Hagiwara Tea Garden Dr, San Francisco",
+   "dates": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Free for Bay Area residents.",
+    "zh": "湾区居民免费。"
+   },
+   "catch": {
+    "en": "Bring ID with your address. Book a time first. Special shows cost extra.",
+    "zh": "带有地址的证件，先预约时间，特展另收费。"
+   },
+   "how": "web",
+   "url": "https://www.famsf.org/visit/free-reduced-admission",
+   "source": "https://www.famsf.org/visit/free-reduced-admission",
+   "checked": "2026-12-28",
+   "lat": 37.7715,
+   "lng": -122.4687,
+   "start": "09:30",
+   "end": "17:15"
+  },
+  {
+   "id": "legion",
+   "cat": "art",
+   "title": {
+    "en": "Legion of Honor free Saturday",
+    "zh": "荣勋宫博物馆周六免费"
+   },
+   "place": "Legion of Honor",
+   "addr": "100 34th Ave, San Francisco",
+   "dates": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Free for Bay Area residents. Great ocean views outside.",
+    "zh": "湾区居民免费，外面海景很美。"
+   },
+   "catch": {
+    "en": "Bring ID with your address. Book a time first. Special shows cost extra.",
+    "zh": "带有地址的证件，先预约时间，特展另收费。"
+   },
+   "how": "web",
+   "url": "https://www.famsf.org/visit/free-reduced-admission",
+   "source": "https://www.famsf.org/visit/free-reduced-admission",
+   "checked": "2026-12-28",
+   "lat": 37.7845,
+   "lng": -122.5008,
+   "start": "09:30",
+   "end": "17:15"
+  },
+  {
+   "id": "moad",
+   "cat": "art",
+   "title": {
+    "en": "MoAD free museum day",
+    "zh": "非裔侨民博物馆免费日"
+   },
+   "place": "Museum of the African Diaspora",
+   "addr": "685 Mission St, San Francisco",
+   "dates": [
+    "2027-01-09"
+   ],
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Free entry to all shows.",
+    "zh": "所有展览免费。"
+   },
+   "catch": {
+    "en": "None found.",
+    "zh": "没发现条件。"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/moad-museum-of-the-african-diaspora-free-museum-day-sf-47/",
+   "source": "https://sf.funcheap.com/moad-museum-of-the-african-diaspora-free-museum-day-sf-47/",
+   "checked": "2026-12-28",
+   "lat": 37.7866,
+   "lng": -122.401,
+   "start": "11:00",
+   "end": "17:00"
+  },
+  {
+   "id": "bd-sephora",
+   "cat": "bday",
+   "title": {
+    "en": "Birthday beauty gift",
+    "zh": "生日美妆礼物"
+   },
+   "place": "Sephora",
+   "addr": "Check your nearest store",
+   "dates": [],
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填写生日。"
+   },
+   "catch": {
+    "en": "Free in store. Online needs a $25 order. Use it in your birthday month.",
+    "zh": "门店免费领，网上要买满 $25。生日月内有效。"
+   },
+   "how": "app",
+   "url": "https://hip2save.com/deals/free-birthday-stuff/",
+   "source": "https://hip2save.com/deals/free-birthday-stuff/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bd-boudin",
+   "cat": "bday",
+   "title": {
+    "en": "Birthday sweet treat",
+    "zh": "生日甜点"
+   },
+   "place": "Boudin Bakery",
+   "addr": "Check your nearest store",
+   "dates": [],
+   "worth": 6,
+   "free": "free",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填写生日。"
+   },
+   "catch": {
+    "en": "Join at least a week before your birthday.",
+    "zh": "至少提前一周加入。"
+   },
+   "how": "app",
+   "url": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
+   "source": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bd-melt",
+   "cat": "bday",
+   "title": {
+    "en": "Birthday gift",
+    "zh": "生日礼物"
+   },
+   "place": "The Melt",
+   "addr": "Check your nearest store",
+   "dates": [],
+   "worth": 8,
+   "free": "free",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填写生日。"
+   },
+   "catch": {
+    "en": "Use it within 30 days. Join at least a week early.",
+    "zh": "30天内使用，至少提前一周加入。"
+   },
+   "how": "app",
+   "url": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
+   "source": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bd-coffeebean",
+   "cat": "bday",
+   "title": {
+    "en": "Birthday drink or treat",
+    "zh": "生日饮料或点心"
+   },
+   "place": "The Coffee Bean & Tea Leaf",
+   "addr": "Check your nearest store",
+   "dates": [],
+   "worth": 7,
+   "free": "free",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填写生日。"
+   },
+   "catch": {
+    "en": "Needs the app. Check for a store near you.",
+    "zh": "需要下载 App，先看附近有没有店。"
+   },
+   "how": "app",
+   "url": "https://hip2save.com/deals/free-birthday-stuff/",
+   "source": "https://hip2save.com/deals/free-birthday-stuff/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bd-baskin",
+   "cat": "bday",
+   "title": {
+    "en": "Birthday ice cream scoop",
+    "zh": "生日冰淇淋"
+   },
+   "place": "Baskin-Robbins",
+   "addr": "Check your nearest store",
+   "dates": [],
+   "worth": 4,
+   "free": "free",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填写生日。"
+   },
+   "catch": {
+    "en": "You have 14 days to use it.",
+    "zh": "14天内使用。"
+   },
+   "how": "app",
+   "url": "https://hip2save.com/deals/free-birthday-stuff/",
+   "source": "https://hip2save.com/deals/free-birthday-stuff/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bd-bundt",
+   "cat": "bday",
+   "title": {
+    "en": "Birthday mini cake",
+    "zh": "生日小蛋糕"
+   },
+   "place": "Nothing Bundt Cakes",
+   "addr": "Check your nearest store",
+   "dates": [],
+   "worth": 7,
+   "free": "free",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填写生日。"
+   },
+   "catch": {
+    "en": "The coupon comes about 1 week before.",
+    "zh": "优惠券大约提前1周发。"
+   },
+   "how": "app",
+   "url": "https://hip2save.com/deals/free-birthday-stuff/",
+   "source": "https://hip2save.com/deals/free-birthday-stuff/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "bd-insomnia",
+   "cat": "bday",
+   "title": {
+    "en": "Birthday cookie",
+    "zh": "生日曲奇"
+   },
+   "place": "Insomnia Cookies",
+   "addr": "Check your nearest store",
+   "dates": [],
+   "worth": 5,
+   "free": "free",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填写生日。"
+   },
+   "catch": {
+    "en": "Add your birthday in the rewards account.",
+    "zh": "要在会员账号里填生日。"
+   },
+   "how": "app",
+   "url": "https://hip2save.com/deals/free-birthday-stuff/",
+   "source": "https://hip2save.com/deals/free-birthday-stuff/",
+   "checked": "2026-12-28"
+  }
+ ]
+}

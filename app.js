@@ -1,0 +1,220 @@
+{
+const ART={
+food:'<path d="M3 12h18a9 9 0 0 1-6 8H9a9 9 0 0 1-6-8zM8 8.500c0-2 2-2 2-4M13 8.500c0-2 2-2 2-4"/>',
+yoga:'<circle cx="12" cy="4.500" r="2"/><path d="M12 8v6M12 8.500c-2 3-4.500 4-8 4M12 8.500c2 3 4.500 4 8 4M12 14c-3.500 0-7 2-7 4.700h14C19 16 15.500 14 12 14z"/>',
+workout:'<path d="M6.500 6.500v11M3 9.500v5M17.500 6.500v11M21 9.500v5M6.500 12h11"/>',
+fun:'<path d="M9 17.500V6l10-2v11.500"/><circle cx="6.500" cy="17.500" r="2.500"/><circle cx="16.500" cy="15.500" r="2.500"/>',
+art:'<path d="M3 20.500h18M5 17.500v-7M9.700 17.500v-7M14.300 17.500v-7M19 17.500v-7M3 10.500l9-6.500 9 6.500zM4 17.500h16"/>',
+bday:'<path d="M4.500 11.500V20h15v-8.500M3 7.500h18v4H3zM12 7.500V20M12 7.500C7 7.500 7 3 9.500 3.500 11 3.800 12 7.500 12 7.500s1-3.700 2.500-4C17 3 17 7.500 12 7.500z"/>',
+all:'<path d="M4 4h6.500v6.500H4zM13.500 4H20v6.500h-6.500zM4 13.500h6.500V20H4zM13.500 13.500H20V20h-6.500z"/>',
+free:'<circle cx="12" cy="12" r="9"/><path d="m15.500 8.500-2 5-5 2 2-5z"/>',
+saved:'<path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/>',
+wool:'<path d="M7 18a4 4 0 0 1-2.500-7A4 4 0 0 1 9 6.200a4.200 4.200 0 0 1 6.500.2A4 4 0 0 1 19.500 11 4 4 0 0 1 17 18a5 5 0 0 1-10 0z"/><path d="M10 12h.01M14 12h.01M10.700 15q1.300 1 2.600 0"/>',
+pin:'<path d="M12 21s7-6 7-11.500a7 7 0 0 0-14 0C5 15 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.300"/>',
+time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',money:'<circle cx="12" cy="12" r="9"/><path d="M14.800 9.300c-.5-1-1.500-1.400-2.800-1.400-1.600 0-2.700.8-2.700 2 0 2.800 5.600 1.400 5.600 4.200 0 1.300-1.200 2.100-2.900 2.100-1.500 0-2.600-.6-3-1.700M12 6.300v11.400"/>',
+cal:'<path d="M4 6h16v14H4zM4 10.500h16M8 3.500V7M16 3.500V7"/>',car:'<path d="M3.500 16.500v-4l2-5.500h13l2 5.500v4zM3.500 12.500h17M6 16.500V19M18 16.500V19"/>',dir:'<path d="M20.500 3.500 3.500 10.500l7 3 3 7z"/>',
+down:'<path d="m7 10 5 5 5-5"/>',next:'<path d="m9.500 6 6 6-6 6"/>',x:'<path d="M7 7l10 10M17 7 7 17"/>',plus:'<path d="M12 5v14M5 12h14"/>',phone:'<path d="M7 3h10v18H7zM11 18h2"/>',ok:'<path d="m5 12.500 4.500 4.500L19 7.500"/>'};
+const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ART[k]}</svg>`;
+const LV=[0,50,150,400,1000],CATS=['all','food','yoga','workout','fun','art','bday'],LIKES=['food','yoga','workout','fun','art'];
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k),url=u=>/^https:\/\//.test(u)?esc(u):'',q=encodeURIComponent;
+const cat=c=>LIKES.includes(c)||c==='bday'?c:'fun';
+// ---- saved state: every entry has u (last change) and x (removed), so two devices can be merged
+let S={p:{u:0,zip:'94102',lat:37.779,lng:-122.419,lang:'en'},saved:{},hidden:{},wool:{},found:null};
+try{const x=JSON.parse(localStorage.getItem('wool1'));if(x&&x.p)S={...S,...x}}catch(e){}
+let feed=null,feedErr=false,F={cat:'all',day:'any',far:'999',only:false},tab='free',sheet=null,doc=null,db=null,canSync=false,synced=false,busy=false,again=false,sample=null,asking=false,note='',zips=null,asked=false,cele=null;
+const T=()=>WORDS[S.p.lang]||WORDS.en,zh=()=>S.p.lang==='zh',loc=()=>zh()?'zh-CN':'en-US';
+const L=o=>o&&typeof o==='object'?(o[S.p.lang]||o.en||''):(o||''),has=(o,id)=>own(o,id)&&!o[id].x,live=o=>Object.entries(o).filter(([,v])=>v&&!v.x);
+const usd=n=>'$'+(Math.round(n*100)/100).toLocaleString('en-US'),likes=()=>Array.isArray(S.p.likes)?S.p.likes:[];
+const store=()=>{try{localStorage.setItem('wool1',JSON.stringify(S))}catch(e){}};
+function keep(){store();push()}
+const pack=()=>JSON.parse(JSON.stringify({p:S.p,saved:S.saved,hidden:S.hidden,wool:S.wool}));
+function merge(r){
+  if(!r||typeof r!=='object')return;
+  for(const k of['saved','hidden','wool'])for(const[i,v]of Object.entries(r[k]||{}))if(v&&typeof v==='object'&&(!own(S[k],i)||(+v.u||0)>(+S[k][i].u||0)))S[k][i]=v;
+  if(r.p&&(+r.p.u||0)>S.p.u&&/^\d{5}$/.test(r.p.zip)&&isFinite(r.p.lat)&&isFinite(r.p.lng))S.p={...r.p,lang:r.p.lang==='zh'?'zh':'en'};
+}
+async function push(){
+  if(!doc||!canSync)return;if(busy){again=true;return}
+  busy=true;try{await doc.set(pack());synced=true}catch(e){synced=false;if(e?.code==='invalid_argument')doc=null}
+  busy=false;if(again){again=false;push()}
+}
+// ---- dates: the feed's times are in the feed's own time zone
+const nowIn=tz=>{const p={};try{new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value)}catch(e){return nowIn('America/Los_Angeles')}return{d:`${p.year}-${p.month}-${p.day}`,t:`${p.hour}:${p.minute}`}};
+const now=()=>nowIn(feed?.tz||'America/Los_Angeles');
+const dn=s=>Math.round(Date.UTC(+s.slice(0,4),s.slice(5,7)-1,+s.slice(8,10))/864e5),iso=n=>new Date(n*864e5).toISOString().slice(0,10);
+const fmt=(s,o)=>new Intl.DateTimeFormat(loc(),{timeZone:'UTC',...o}).format(new Date(dn(s)*864e5));
+const clock=t=>{let[h,m]=t.split(':').map(Number);if(h===23&&m===59){h=24;m=0}return zh()?`${h}:${String(m).padStart(2,'0')}`:`${h%12||12}${m?':'+String(m).padStart(2,'0'):''} ${h>=12&&h<24?'PM':'AM'}`};
+const dayName=x=>x.in===0?T().today:x.in===1?T().tom:fmt(x.next,{weekday:'short',month:'short',day:'numeric'});
+const miles=x=>{if(x.lat==null)return null;const r=Math.PI/180,a=Math.sin((x.lat-S.p.lat)*r/2)**2+Math.cos(x.lat*r)*Math.cos(S.p.lat*r)*Math.sin((x.lng-S.p.lng)*r/2)**2;return 7918*Math.asin(Math.sqrt(a))};
+const dist=x=>{if(x.mi==null)return'';const m=x.mi<10?x.mi.toFixed(1):Math.round(x.mi),w=Math.max(1,Math.round(x.mi*25));return`<b>${T().mi(m)}</b>${w<=35?' · '+T().walk(w):''}`};
+function ready(){
+  if(!feed)return[];const n=now(),t0=dn(n.d);
+  return feed.items.map(x=>{const ds=(x.dates||[]).filter(d=>d>n.d||(d===n.d&&(x.end||x.start||'23:59')>n.t));
+    if((x.dates||[]).length&&!ds.length)return null;return{...x,cat:cat(x.cat),ds,next:ds[0]||null,in:ds[0]?dn(ds[0])-t0:null,mi:miles(x)}}).filter(x=>x&&(x.mi==null||x.mi<=45));
+}
+const found=()=>{const f=S.found;return f&&f.zip===S.p.zip&&f.at>Date.now()-1728e5&&Array.isArray(f.items)?f.items.map(x=>({...x,cat:cat(x.cat),wt:x.what,ds:[],next:null,in:null,mi:null})):[]};
+const get=id=>[...ready(),...found()].find(x=>x.id===id);
+const when=x=>x.wt?esc(L(x.wt)):x.next?esc(dayName(x))+(x.start?' · '+clock(x.start):''):T().anyT;
+// ---- drawings
+function sheep(tot,plain){
+  const lv=LV.filter(x=>tot>=x).length-1,c=lv===4?'#ffdf7e':'#fff',e=lv===4?'#f0bd3d':'#dcebe2',R=[31,37,43,50,50][lv],n=12,rx=[44,50,58,66,66][lv],ry=[26,32,38,44,44][lv],cy=126-lv*3;
+  let b='';for(let i=0;i<n;i++){const a=i/n*Math.PI*2;b+=`<circle cx="${150+Math.cos(a)*rx}" cy="${cy+Math.sin(a)*ry}" r="${R}"/>`}
+  const leg=x=>`<rect x="${x}" y="168" width="15" height="52" rx="7.500" fill="#3a3f4b"/>`;
+  return`<svg viewBox="26 20 248 212" ${plain?'aria-hidden="true"':`role="img" aria-label="${T().lv[lv]}"`}><ellipse cx="150" cy="219" rx="${74+lv*8}" ry="9" fill="#0b5a3322"/>${leg(110)+leg(130)+leg(156)+leg(176)}<g fill="${e}" transform="translate(0 5)">${b}</g><g fill="${c}">${b}<ellipse cx="150" cy="${cy}" rx="${rx}" ry="${ry}"/></g>
+<g transform="translate(150 ${cy-4}) scale(.94)"><g fill="#3a3f4b"><ellipse cx="-45" cy="-11" rx="19" ry="9" transform="rotate(-18 -45 -11)"/><ellipse cx="45" cy="-11" rx="19" ry="9" transform="rotate(18 45 -11)"/><path d="M0-36c27 0 40 16 40 39 0 27-18 46-40 46s-40-19-40-46c0-23 13-39 40-39z"/></g><g fill="${c}"><circle cy="-36" r="16"/><circle cx="-19" cy="-31" r="13"/><circle cx="19" cy="-31" r="13"/></g><g fill="#fff"><circle cx="-16" cy="2" r="11"/><circle cx="16" cy="2" r="11"/></g><g fill="#14161c"><circle cx="-15" cy="3" r="7.200"/><circle cx="15" cy="3" r="7.200"/></g><g fill="#fff"><circle cx="-12" cy="0" r="2.700"/><circle cx="18" cy="0" r="2.700"/></g><g fill="#ff9eb5"><ellipse cx="-28" cy="19" rx="7" ry="5"/><ellipse cx="28" cy="19" rx="7" ry="5"/><path d="M-4 18h8l-4 4.500z"/></g><path d="M-7 26q3.500 5 7 0q3.500 5 7 0" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round"/></g></svg>`;
+}
+const total=()=>live(S.wool).reduce((s,[,v])=>s+(+v.v||0),0);
+// ---- pieces
+const heart=id=>`<button class="ht" data-a="save" data-id="${esc(id)}" aria-pressed="${has(S.saved,id)}" aria-label="${T().save}">${ic('saved')}</button>`;
+const badge=x=>own(T().fr,x.free)?`<span class="tag">${T().fr[x.free]}</span>`:'';
+const card=x=>`<article class="card"><div class="tile c-${x.cat}">${ic(x.cat)}</div><div><h3><button class="open" data-a="open" data-id="${esc(x.id)}">${esc(L(x.title))}</button></h3><p>${when(x)}</p><p>${dist(x)||esc(x.place)}</p>${badge(x)}</div>${heart(x.id)}</article>`;
+const mini=x=>`<article class="mini"><div class="tile c-${x.cat}">${ic(x.cat)}</div><div><h3><button class="open" data-a="open" data-id="${esc(x.id)}">${esc(L(x.title))}</button></h3><p>${esc(x.place)}</p></div></article>`;
+const sec=(h,xs,s,f)=>xs.length?`<section><h2>${h}</h2>${s?`<p>${s}</p>`:''}<div class="${f?'rail':'grid'}">${xs.map(f||card).join('')}</div></section>`:'';
+const empty=(h,s,a,b)=>`<div class="empty"><img src="icon.svg" alt=""><p class="r">${h}</p><p>${s}</p>${a?`<button class="btn" data-a="${a}">${b}</button>`:''}</div>`;
+const foot=()=>`<footer class="foot"><div class="seg" role="group" aria-label="Language / 语言"><button data-a="lang" data-v="en" aria-pressed="${!zh()}">English</button><button data-a="lang" data-v="zh" lang="zh-Hans" aria-pressed="${zh()}">简体中文</button></div><p>${T().foot}</p></footer>`;
+const filtered=()=>F.cat!=='all'||F.day!=='any';
+function discover(){
+  const t=T(),all=ready(),n=now(),t0=dn(n.d),wd=new Date(t0*864e5).getUTCDay(),we=(wd===0?[0]:[6-wd,7-wd]).map(i=>iso(t0+i));
+  const skip={};for(const[,v]of live(S.hidden))skip[v.c]=(skip[v.c]||0)+1;
+  const base=all.filter(x=>!has(S.hidden,x.id)&&(!F.only||x.free==='free')&&(x.mi==null||x.mi<=+F.far)),inCat=base.filter(x=>F.cat==='all'||x.cat===F.cat);
+  let xs=inCat;if(F.day!=='any')xs=inCat.map(x=>{const d=x.ds.find(v=>F.day==='we'?we.includes(v):v===F.day);return d?{...x,next:d,in:dn(d)-t0}:null}).filter(Boolean);
+  const pts=x=>(x.in??0)*100+(x.mi??50)+(x.free==='buy'?120:0)-(likes().includes(x.cat)?60:0)+((skip[x.cat]||0)>=3?1000:0);xs=[...xs].sort((a,b)=>pts(a)-pts(b));
+  const dated=xs.filter(x=>x.next),near=all.some(x=>x.mi!=null);
+  const hero=filtered()?null:[...dated].filter(x=>x.free==='free'&&x.in<7).sort((a,b)=>hs(b)-hs(a))[0];
+  function hs(x){return(+x.worth||0)+(likes().includes(x.cat)?20:0)-x.mi*7-x.in}
+  const days=`<div class="rail" role="group" aria-label="${t.anyday}"><button class="day w" data-a="day" data-v="any" aria-pressed="${F.day==='any'}">${t.anyday}</button><button class="day w" data-a="day" data-v="we" aria-pressed="${F.day==='we'}">${t.we}</button>${Array.from({length:14},(_,i)=>{const d=iso(t0+i),k=inCat.some(x=>x.ds.includes(d));return`<button class="day${k?'':' no'}" data-a="day" data-v="${d}" aria-pressed="${F.day===d}" aria-label="${esc(fmt(d,{weekday:'long',month:'long',day:'numeric'}))}">${i?esc(fmt(d,{weekday:'short'})):t.today}<b>${+d.slice(8)}</b></button>`}).join('')}</div>`;
+  const cats=`<div class="rail" role="group">${CATS.map(c=>`<button class="cat" data-a="cat" data-v="${c}" aria-pressed="${F.cat===c}"><i class="c-${c}">${ic(c)}</i>${t.cats[c]}</button>`).join('')}</div>`;
+  const past=live(S.saved).filter(([i,v])=>v.d&&v.t&&v.d<n.d).slice(0,1).map(([i,v])=>`<div class="ask"><p class="r">${t.went()}</p><p>${esc(L(v.t))}</p><div class="row"><button class="btn go" data-a="went" data-id="${esc(i)}">${t.yes}</button><button class="btn" data-a="nope" data-id="${esc(i)}">${t.nope}</button></div></div>`).join('');
+  const rest=dated.filter(x=>x!==hero),fd=filtered()?[]:found().filter(x=>!has(S.hidden,x.id));
+  const body=sec(t.found,fd,t.foundS)+sec(t.soon,rest.filter(x=>x.in<2))+sec(t.week,rest.filter(x=>x.in>=2&&x.in<7))+sec(t.later,rest.filter(x=>x.in>=7))+(F.day==='any'?sec(t.anytime,xs.filter(x=>!x.next&&x.cat!=='bday'),'',filtered()?null:mini)+sec(t.bday,xs.filter(x=>x.cat==='bday'),t.bdayS,filtered()?null:mini):'');
+  return`<header class="top"><img src="icon.svg" alt=""><h1>Cutting Sheep Wool<small lang="zh-Hans">薅羊毛</small></h1><a class="b pill" href="#wool" aria-label="${t.woolT}">${usd(total())}</a></header>
+<button class="where" data-a="where">${ic('pin')}${t.near(esc(S.p.zip))}<span>${F.far==='999'?t.any:t.within(F.far)}${F.only?' · '+t.onlyS:''}</span>${ic('down')}</button>${installCard()}${days}${cats}${past}
+${!feed?(feedErr?empty(t.err,t.errS):''):`${near?'':noList()}${hero?`<article class="hero c-${hero.cat}">${ic(hero.cat)}<small>${t.pick}</small><h2 class="r"><button class="open" data-a="open" data-id="${esc(hero.id)}">${esc(L(hero.title))}</button></h2><p>${when(hero)}<br>${dist(hero)}</p><div class="cta"><span class="btn ink">${t.look}</span></div></article>`:''}${body||(hero?'':empty(t.none,t.noneS,'clear',t.clear))}${note&&near?`<p class="stamp">${esc(note)}</p>`:''}<p class="stamp">${Date.now()-new Date(feed.updated)>1728e5?t.old:t.stamp(new Intl.DateTimeFormat(loc(),{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(feed.updated)))}</p>`}`;
+}
+// ---- installed-app extras, only on the standalone site (it has a manifest link)
+const SITE=!!document.querySelector('link[rel=manifest]'),IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),INST=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+let bip=null,noInst=false;try{noInst=!!localStorage.getItem('noinst')}catch(e){}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;if(feed)draw()});
+const installCard=()=>SITE&&!INST&&!noInst&&(IOS||bip)?`<div class="inst"><img src="icon.svg" alt=""><div><p class="r">${T().inst}</p><p>${IOS?T().instI:T().instA}</p>${bip?`<button class="btn go" data-a="install">${T().instB}</button>`:''}</div><button class="x" data-a="noinst" aria-label="${T().close}">${ic('x')}</button></div>`:'';
+function noList(){
+  const t=T(),g=s=>`https://www.google.com/search?q=${q(s+' near '+S.p.zip+' this week')}`,a=(h,l)=>`<a class="b btn" href="${h}" target="_blank" rel="noopener">${l}</a>`;
+  return`<div class="ask"><p class="r">${t.nz(esc(S.p.zip))}</p><p>${asking?t.asking:t.nzS} ${esc(note)}</p><div class="row">${sample&&!asking?`<button class="btn go" data-a="ask">${t.ask}</button>`:SITE?`<button class="btn go" data-a="reqz">${t.reqz}</button>`:''}${a('https://partiful.com/explore','Partiful')+a('https://luma.com/discover','Luma')+a(g('free food event'),t.cats.food)+a(g('free yoga or pilates class'),t.cats.yoga)}</div></div>`;
+}
+function savedView(){
+  const t=T(),xs=[...ready(),...found()].filter(x=>has(S.saved,x.id)).sort((a,b)=>(a.in??999)-(b.in??999));
+  return`<h1 class="big">${t.savedT}</h1>${xs.length?`<div class="grid">${xs.map(card).join('')}</div>`:feed?empty(t.noSaved,t.noSavedS,'home',t.go):''}`;
+}
+function woolView(){
+  const t=T(),xs=live(S.wool).sort((a,b)=>b[1].at-a[1].at),tot=total(),d=new Date(),mon=xs.reduce((s,[,v])=>{const e=new Date(v.at);return s+(e.getMonth()===d.getMonth()&&e.getFullYear()===d.getFullYear()?+v.v||0:0)},0),lv=LV.filter(x=>tot>=x).length-1,nx=LV[lv+1];
+  return`<h1 class="big">${t.woolT}</h1><div class="wgrid"><div><div class="field"><b class="r">${usd(tot)}</b>${t.total}${sheep(tot)}</div><div class="prog"><div class="lv"><b>${t.lv[lv]}</b><span>${nx?t.next(Math.ceil(nx-tot),t.lv[lv+1]):t.max}</span></div><div class="bar"><i style="width:${nx?Math.max(3,Math.min(100,(tot-LV[lv])/(nx-LV[lv])*100)):100}%"></i></div></div><div class="two"><div><b>${usd(mon)}</b><span>${t.mon}</span></div><div><b>${xs.length}</b><span>${t.cnt}</span></div></div></div>
+<div><section><h2>${t.hist}</h2><div class="group">${xs.map(([k,v])=>`<div class="rowi"><span>${esc(v.t)}<small>${esc(new Intl.DateTimeFormat(loc(),{month:'short',day:'numeric'}).format(new Date(+v.at||0)))}</small></span><strong>${usd(+v.v||0)}</strong><button class="x" data-a="del" data-id="${esc(k)}" aria-label="${t.del}">${ic('x')}</button></div>`).join('')||`<div class="rowi"><span>${t.noW}<small>${t.noWS}</small></span></div>`}<button class="rowi" data-a="other">${ic('plus')}<span>${t.other}</span></button></div></section>
+<section><h2>${t.set}</h2><div class="group"><button class="rowi" data-a="likes">${ic('saved')}<span>${t.likes}</span>${ic('next')}</button><button class="rowi" data-a="where">${ic('pin')}<span>${t.near(esc(S.p.zip))}</span>${ic('next')}</button><button class="rowi" data-a="move">${ic('phone')}<span>${t.move}<small>${synced?t.sync:t.local}</small></span>${ic('next')}</button></div></section></div></div>`;
+}
+function draw(){
+  document.documentElement.lang=zh()?'zh-Hans':'en';const t=T(),n=live(S.saved).filter(([i])=>get(i)).length;
+  $('tabs').innerHTML=['free','saved','wool'].map(k=>`<a href="#${k}" data-k="${k}"${k===tab?' aria-current="page"':''}>${ic(k)}${t.tabs[k]}${k==='saved'&&n?`<em>${n}</em>`:''}</a>`).join('');
+  const m=$('main'),keepX=[...m.querySelectorAll('.rail')].slice(0,2).map(r=>r.scrollLeft),a=document.activeElement?.closest?.('#main [data-a]'),fk=a?[a.dataset.a,a.dataset.v||a.dataset.id||'']:null;
+  m.innerHTML=(tab==='saved'?savedView():tab==='wool'?woolView():discover())+foot();
+  m.querySelectorAll('.rail').forEach((r,i)=>{if(i<2&&tab==='free'&&keepX[i])r.scrollLeft=keepX[i]});
+  if(fk)[...m.querySelectorAll('[data-a]')].find(b=>b.dataset.a===fk[0]&&(b.dataset.v||b.dataset.id||'')===fk[1])?.focus({preventScroll:true});
+}
+// ---- sheets
+const chips=(sel,a)=>`<div class="opts">${LIKES.map(c=>`<button type="button" data-a="${a}" data-v="${c}" aria-pressed="${sel.includes(c)}">${ic(c)}${T().cats[c]}</button>`).join('')}</div>`;
+const wrap=(h,c='')=>`<div class="grab"></div><button class="cls" data-a="close" aria-label="${T().close}">${ic('x')}</button>${c}<div class="in">${h}</div>`;
+const SH={
+item(o){
+  const x=get(o.id),t=T();if(!x)return null;const how=own(t.how,x.how)?x.how:'walkin',dt=x.next?x.next.replaceAll('-',''):'',tm=v=>dt+'T'+v.replace(':','')+'00',end=x.end||(x.start?String(Math.min(23,+x.start.slice(0,2)+1)).padStart(2,'0')+x.start.slice(2):'');
+  const row=(i,a,b)=>`<div class="rowi">${ic(i)}<span>${a}${b?`<small>${b}</small>`:''}</span></div>`,a=(i,h,l)=>`<a class="b" href="${h}" target="_blank" rel="noopener">${ic(i)}${l}</a>`,to=q(x.place+', '+x.addr);
+  const more=x.ds.filter(d=>d!==x.next).slice(0,4).map(d=>esc(fmt(d,{month:'short',day:'numeric'}))).join(zh()?'、':', ');
+  const quick=[x.lat!=null&&a('dir',`https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=${to}`,t.dir),x.lat!=null&&a('car',`https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]=${+x.lat}&dropoff[longitude]=${+x.lng}&dropoff[nickname]=${q(x.place)}`,t.uber),dt&&x.start&&a('cal',`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(L(x.title))}&dates=${tm(x.start)}/${tm(end)}&ctz=${q(feed.tz)}&location=${to}&details=${q(x.url)}`,t.cal)].filter(Boolean).join('');
+  const sv=has(S.saved,x.id);
+  return wrap(`<h2>${esc(L(x.title))}</h2>${x.wt?'':`<p class="lead">${esc(L(x.what))}</p>`}<div class="group f">${row('time',x.wt?esc(L(x.wt)):x.next?esc(fmt(x.next,{weekday:'long',month:'long',day:'numeric'}))+(x.start?'<br>'+clock(x.start)+(x.end?t.to+clock(x.end):''):''):t.anyT,more?t.also+' '+more:'')}${row('pin',esc(x.place),[esc(x.addr),dist(x)].filter(Boolean).join('<br>'))}${row('info',t.catch,esc(L(x.catch)))}${+x.worth?row('money',t.worth(+x.worth),t.worthS):''}</div>${quick?`<div class="quick">${quick}</div>`:''}${x.how==='walkin'&&!x.wt&&x.next&&x.free==='free'?`<p class="lead mid" style="margin:14px 0 4px">${t.walkin}</p>`:''}
+<div class="lnk"><a href="${url(x.source)}" target="_blank" rel="noopener">${t.src}${x.checked?' · '+t.chk(esc(fmt(x.checked,{month:'short',day:'numeric'}))):''}</a><button data-a="skip" data-id="${esc(x.id)}">${t.skip}</button></div>
+<div class="stick">${url(x.url)?`<a class="b btn go full" href="${url(x.url)}" target="_blank" rel="noopener">${t.how[how]}</a>`:''}<button class="btn" data-a="save" data-id="${esc(x.id)}" aria-pressed="${sv}">${sv?t.saved:t.save}</button><button class="btn" data-a="got" data-id="${esc(x.id)}">${t.got}</button></div>`,`<div class="cover c-${x.cat}">${ic(x.cat)}</div>`)},
+where(o){const t=T(),far=o.far??F.far,only=o.only??F.only;return wrap(`<form data-f="where"><h2 style="padding:12px 50px 0 0">${t.where}</h2><label class="l" for="zip">${t.zip}</label><input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" value="${esc(o.zip??S.p.zip)}"><p class="err" id="zerr" role="alert">${o.err||''}</p><p class="l">${t.far}</p><div class="opts">${['1','2','5','10','999'].map(v=>`<button type="button" data-a="far" data-v="${v}" aria-pressed="${far===v}">${v==='999'?t.any:t.within(v)}</button>`).join('')}</div><button type="button" class="sw" role="switch" data-a="only" aria-checked="${only}">${t.only}<i></i></button><button class="btn go full">${t.show}</button></form>`)},
+likes(o){return wrap(`<h2>${T().like}</h2><div style="height:18px"></div>${chips(o.l??likes(),'lk')}<button class="btn go full" data-a="lksave">${T().done}</button>`)},
+hello(o){const t=T();return`<div class="in"><form data-f="hello"><div class="mid"><img src="icon.svg" alt=""><h2>${t.hi}</h2><p class="lead">${t.hiS}</p></div><p class="l">${t.like}</p>${chips(o.l??likes(),'lk')}<label class="l" for="zip">${t.zip}</label><input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="${t.five}" value="${esc(o.zip??(linkZip||(S.p.u?S.p.zip:'')))}"><p class="err" id="zerr" role="alert">${o.err||''}</p><button class="btn go full">${t.start}</button></form></div>`},
+got(o){const t=T();return wrap(`<form data-f="got"><h2 style="padding:12px 50px 0 0">${t.gotH}</h2><label class="l" for="g-t">${t.what}</label><input id="g-t" maxlength="80" required value="${esc(o.t||'')}"><label class="l" for="g-v">${t.gotS}</label><div class="step"><button type="button" data-a="amt" data-v="-5" aria-label="-$5">−</button><input id="g-v" type="text" inputmode="decimal" required value="${esc(o.v===''||o.v==null?'10':o.v)}"><button type="button" data-a="amt" data-v="5" aria-label="+$5">+</button></div><button class="btn go full">${t.add}</button></form>`)},
+yay(o){const t=T();return wrap(`<div class="yay">${Array.from({length:14},(_,i)=>{const a=i/14*6.283;return`<i class="puff" style="--x:${Math.round(Math.cos(a)*(120+i%3*30))}px;--y:${Math.round(Math.sin(a)*(100+i%4*24))}px;animation-delay:${i%5*70}ms"></i>`}).join('')}${sheep(total(),1)}<b class="r">+${usd(o.v)}</b><h2 style="padding:4px 0">${t.yay}</h2><p class="lead">${t.tot(usd(total()))}</p></div><button class="btn go full" data-a="close">${t.done}</button>`)},
+move(){const t=T();return wrap(`<h2>${t.move}</h2><p class="lead">${t.moveS}</p><textarea id="code" rows="4" aria-label="${t.move}"></textarea><div class="stick" style="position:static"><button class="btn" data-a="copy">${t.copy}</button><button class="btn go" data-a="load">${t.load}</button></div>`)}};
+const linkZip=(location.hash.match(/^#z(\d{5})$/)||[])[1]||'';
+const D=$('sheet');
+function show(o){const h=SH[o.k](o);if(h==null){hide();return}sheet=o;D.innerHTML=h;document.body.classList.add('lock');if(!D.open)D.showModal();D.scrollTop=0;if(!/^(got|where)$/.test(o.k))D.focus?.()}
+function redo(o){const y=D.scrollTop;sheet=o;D.innerHTML=SH[o.k](o);D.scrollTop=y}
+function hide(){if(D.open)D.close()}
+D.tabIndex=-1;D.style.outline='none';
+D.addEventListener('close',()=>{const k=sheet?.k;sheet=null;D.style.transform='';document.body.classList.remove('lock');D.innerHTML='';if(k==='hello'&&!S.p.seen){S.p={...S.p,seen:1,u:Date.now()};keep()}});
+D.addEventListener('click',e=>{if(e.target===D&&sheet?.k!=='hello'){const r=D.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)hide()}});
+let y0=null;D.addEventListener('pointerdown',e=>{if(e.target.className==='grab'){y0=e.clientY;e.target.setPointerCapture(e.pointerId)}});
+D.addEventListener('pointermove',e=>{if(y0!=null)D.style.transform=`translateY(${Math.max(0,e.clientY-y0)}px)`});
+for(const n of['pointerup','pointercancel'])D.addEventListener(n,e=>{if(y0==null)return;const d=e.clientY-y0;y0=null;if(n==='pointerup'&&d>90)hide();else D.style.transform=''});
+function toast(m,undo){const e=$('toast');e.textContent=m;if(undo){const b=document.createElement('button');b.textContent=T().undo;b.onclick=()=>{undo();e.classList.remove('show')};e.append(b)}e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),undo?5000:2000)}
+// ---- actions
+async function setZip(z,err){
+  if(!/^\d{5}$/.test(z)){err(T().badzip);return false}
+  if(z===S.p.zip)return true;
+  try{if(!zips){const r=await fetch('zips.csv');if(!r.ok)throw 0;zips=await r.text()}}catch(e){err(T().zerr);return false}
+  const i=zips.indexOf('\n'+z+',');if(i<0){err(T().badzip);return false}
+  const e=zips.indexOf('\n',i+1),[,a,b]=zips.slice(i+1,e<0?undefined:e).split(',');note='';S.p={...S.p,zip:z,lat:+a,lng:+b,u:Date.now()};
+  if(db&&feed&&!ready().some(x=>x.mi!=null))db.doc('zips/'+z).set({zip:z,at:new Date().toISOString()}).then(()=>{if(S.p.zip===z){note=T().req;draw()}},()=>{});
+  return true;
+}
+function save(id){
+  const x=get(id),on=!has(S.saved,id);S.saved[id]=on?{u:Date.now(),...(x?.next?{d:x.next,t:x.title,v:+x.worth||0,c:x.cat}:{})}:{u:Date.now(),x:1};keep();draw();toast(on?T().svT:T().rmT);
+}
+const A={
+open:b=>show({k:'item',id:b.dataset.id}),close:hide,
+save(b){save(b.dataset.id);if(sheet?.k==='item'){const on=has(S.saved,b.dataset.id);b.textContent=on?T().saved:T().save;b.setAttribute('aria-pressed',on)}},
+skip(b){const id=b.dataset.id,x=get(id),was=S.saved[id];S.hidden[id]={u:Date.now(),c:x?.cat};if(was)S.saved[id]={u:Date.now(),x:1};keep();hide();draw();toast(T().hid,()=>{S.hidden[id]={u:Date.now(),x:1};if(was)S.saved[id]={...was,u:Date.now()};keep();draw()})},
+got(b){const x=get(b.dataset.id);show({k:'got',id:b.dataset.id,t:L(x?.title),v:+x?.worth||0})},
+went(b){const v=S.saved[b.dataset.id];show({k:'got',id:b.dataset.id,t:L(v?.t),v:+v?.v||0})},
+nope(b){S.saved[b.dataset.id]={u:Date.now(),x:1};keep();draw()},
+other:()=>show({k:'got',t:'',v:''}),where:()=>show({k:'where'}),likes:()=>show({k:'likes'}),move:()=>show({k:'move'}),
+day(b){F.day=b.dataset.v;draw()},cat(b){F.cat=b.dataset.v;draw()},clear(){F={cat:'all',day:'any',far:'999',only:false};draw()},home(){location.hash='free'},
+lang(b){S.p={...S.p,lang:b.dataset.v,u:Date.now()};note='';keep();draw()},
+far(b){redo({...sheet,far:b.dataset.v,zip:$('zip').value})},only(){redo({...sheet,only:!(sheet.only??F.only),zip:$('zip').value})},
+lk(b){const l=[...(sheet.l??likes())],i=l.indexOf(b.dataset.v);i<0?l.push(b.dataset.v):l.splice(i,1);sheet.l=l;b.setAttribute('aria-pressed',i<0)},
+lksave(){S.p={...S.p,likes:sheet.l??likes(),u:Date.now()};keep();hide();draw()},
+amt(b){const i=$('g-v');i.value=Math.max(0,(parseFloat(i.value)||0)+ +b.dataset.v)},
+del(b){const k=b.dataset.id,o=S.wool[k];S.wool[k]={u:Date.now(),x:1};keep();draw();toast(T().rmT,()=>{S.wool[k]={...o,u:Date.now()};keep();draw()})},
+async install(){const e=bip;bip=null;if(e){e.prompt();await e.userChoice.catch(()=>{})}draw()},
+noinst(){noInst=true;try{localStorage.setItem('noinst','1')}catch(e){}draw()},
+async reqz(){const text=T().reqm(S.p.zip);try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);toast(T().copied)}}catch(e){}},
+async copy(){const c=btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(pack()))));$('code').value=c;$('code').select();try{await navigator.clipboard.writeText(c);$('sheet').querySelector('[data-a=copy]').textContent=T().copied}catch(e){}},
+load(){try{const o=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob($('code').value.trim()),c=>c.charCodeAt(0))));if(!o?.p||!o.wool)throw 0;merge(o);keep();hide();draw();toast(T().loaded)}catch(e){D.querySelector('.lead').textContent=T().bad}},
+async ask(){
+  if(asking)return;const z=S.p.zip;asking=true;note='';draw();
+  try{
+    const r=await sample.json(`Search the web for free things to do near US zip code ${z} in the next 14 days. Today is ${new Date().toDateString()}. Look for free food or drinks, yoga, Pilates, workouts, run clubs, dance lessons, and free first classes at studios. Prefer pages on Luma, Partiful, Eventbrite, or the place's own site. Only include something if a page you found says it is free and it is not over. Do not guess. Return JSON only: an array of up to 10 objects {"title_en","title_zh" (Simplified Chinese),"place","when" (date and time in plain words),"catch_en" (any condition, or "None found."),"catch_zh","worth" (estimated dollars, number),"cat" (food|yoga|workout|fun|art),"url" (https page you found)}. Use very simple English. Return [] if you are not sure about any.`,{webSearch:true});
+    const a=(Array.isArray(r)?r:[]).filter(x=>x&&x.title_en&&/^https:\/\//.test(x.url)).slice(0,10).map((x,i)=>({id:'f'+z+'-'+Date.now().toString(36)+i,cat:cat(x.cat),title:{en:String(x.title_en),zh:String(x.title_zh||x.title_en)},place:String(x.place||''),addr:'',worth:Math.max(0,+x.worth||0),free:'check',what:String(x.when||''),catch:{en:String(x.catch_en||''),zh:String(x.catch_zh||x.catch_en||'')},how:/partiful\.com/.test(x.url)?'partiful':/(luma\.com|lu\.ma)/.test(x.url)?'luma':/eventbrite/.test(x.url)?'eventbrite':'walkin',url:x.url,source:x.url}));
+    S.found={zip:z,at:Date.now(),items:a};note=a.length?'':T().askN;store();
+  }catch(e){note=T().askE}
+  asking=false;draw();
+}};
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-a]');if(b&&own(A,b.dataset.a)){A[b.dataset.a](b)}});
+document.addEventListener('submit',async e=>{
+  e.preventDefault();const k=e.target.dataset.f,err=m=>{const p=$('zerr');if(p)p.textContent=m};
+  if(k==='where'){const o=sheet;if(!await setZip($('zip').value.trim(),err))return;F.far=o.far??F.far;F.only=o.only??F.only;keep();hide();if(tab!=='free')location.hash='free';draw();scrollTo(0,0)}
+  if(k==='hello'){const l=sheet.l??likes();if(!await setZip($('zip').value.trim(),err))return;S.p={...S.p,likes:l,seen:1,u:Date.now()};keep();hide();draw()}
+  if(k==='got'){const at=Date.now(),v=Math.min(9999,Math.max(0,parseFloat($('g-v').value.replace(',','.'))||0)),id=sheet.id;S.wool['w'+at.toString(36)+Math.random().toString(36).slice(2,6)]={u:at,at,t:$('g-t').value.trim(),v,i:id||''};if(id&&has(S.saved,id))S.saved[id]={u:at,x:1};keep();draw();show({k:'yay',v})}
+});
+function route(){const h=location.hash.slice(1),t=['saved','wool'].includes(h)?h:'free';if(t!==tab)scrollTo(0,0);tab=t;draw()}
+addEventListener('hashchange',route);
+// ---- start
+window.claude?.hot?.snapshot?.(()=>({F,s:sheet&&sheet.k!=='yay'?{...sheet,...($('zip')?{zip:$('zip').value}:{}),...($('g-t')?{t:$('g-t').value,v:$('g-v').value}:{})}:null}));
+let pendSheet=null;
+const boot=d=>{if(d?.F)F={...F,...d.F};route();pendSheet=d?.s||null;if(pendSheet&&pendSheet.k!=='item'){show(pendSheet);pendSheet=null}else if(!S.p.seen)setTimeout(()=>{if(!S.p.seen&&!D.open)show({k:'hello'})},window.claude?.use?900:0)};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+fetch('feed.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{feed=j;draw();if(pendSheet){show(pendSheet);pendSheet=null}}).catch(()=>{feedErr=true;draw()});
+(async()=>{
+  if(!window.claude?.use)return;
+  claude.use('sample').then(async s=>{if(s&&(await s.limits()).webSearch){sample=s;draw()}}).catch(()=>{});
+  claude.use('desktop').then(d=>{if(!d?.app)return;const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');g.beginPath();g.roundRect(0,0,256,256,58);g.clip();g.drawImage(i,0,0,256,256);d.app.dock.setIcon(c.toDataURL('image/png')).catch(()=>{})};i.src='icon-512.png'}).catch(()=>{});
+  try{const[d,u]=await Promise.all([claude.use('db'),claude.use('user')]);db=d;const id=d&&u?await u.id():null;if(!id)return;
+    doc=d.doc('data/users/'+id+'/state');
+    doc.onSnapshot(s=>{const was=JSON.stringify(pack());if(s.exists)merge(s.data());if(!s.metadata.fromCache&&!canSync){canSync=true;push().then(()=>{if(tab==='wool')draw()})}if(JSON.stringify(pack())!==was){store();draw();if(S.p.seen&&sheet?.k==='hello')hide()}},()=>{doc=null;synced=false});
+  }catch(e){}
+})();
+if(SITE){navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)fetch('feed.json').then(r=>r.json()).then(j=>{if(j.updated!==feed?.updated){feed=j;if(!sheet)draw()}}).catch(()=>{})})}
+}
