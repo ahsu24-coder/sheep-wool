@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:14:00-08:00",
+ "updated": "2026-12-28T15:32:00-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -41,6 +41,28 @@
    "tip": {
     "en": "Help clean up first",
     "zh": "先帮忙打扫"
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 9:45 AM.",
+     "zh": "不用报名，9:45前到。"
+    },
+    {
+     "en": "Tell them you want to help. They give you the tools.",
+     "zh": "告诉他们你来帮忙，工具他们提供。"
+    },
+    {
+     "en": "Pick up litter with the group until about 11 AM.",
+     "zh": "和大家一起捡垃圾，到11点左右。"
+    },
+    {
+     "en": "Then get your free lunch at the café.",
+     "zh": "之后在咖啡馆领免费午餐。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the cleanup.",
+    "zh": "你好，我来参加清洁活动。"
    }
   },
   {
@@ -78,6 +100,28 @@
    "tip": {
     "en": "Sign up first",
     "zh": "要先报名"
+   },
+   "steps": [
+    {
+     "en": "Tap the green button and get a free ticket on Eventbrite.",
+     "zh": "点绿色按钮，在 Eventbrite 领免费票。"
+    },
+    {
+     "en": "Check that the price is $0. Type your name and email.",
+     "zh": "确认价格是 $0，填姓名和邮箱。"
+    },
+    {
+     "en": "Come a little before 10 AM in loose clothes.",
+     "zh": "穿宽松衣服，10点前到。"
+    },
+    {
+     "en": "Show the ticket on your phone. Lunch is at the end.",
+     "zh": "出示手机上的票，最后吃午餐。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Eventbrite.",
+    "zh": "你好，我在 Eventbrite 上报名了。"
    }
   },
   {
@@ -116,7 +160,26 @@
     "en": "Small samples",
     "zh": "小份试吃"
    },
-   "logo": "ferry.png"
+   "logo": "ferry.png",
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 10 AM.",
+     "zh": "不用报名，上午10点前到。"
+    },
+    {
+     "en": "Look for the Big Spoon Roasters table inside the Ferry Building.",
+     "zh": "在渡轮大厦里找 Big Spoon Roasters 的摊位。"
+    },
+    {
+     "en": "Ask to taste. You do not have to buy.",
+     "zh": "可以要求试吃，不用买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, can I taste this, please?",
+    "zh": "你好，可以试吃吗？"
+   },
+   "guess": true
   },
   {
    "id": "rye-hotdog",
@@ -157,6 +220,24 @@
    "tip": {
     "en": "Buy a drink first",
     "zh": "要先买一杯酒"
+   },
+   "steps": [
+    {
+     "en": "Go on Wednesday night. Bring ID, because it is a bar.",
+     "zh": "周三晚上去，带身份证件，因为是酒吧。"
+    },
+    {
+     "en": "Order a Hornitos cocktail or shot.",
+     "zh": "点一杯 Hornitos 鸡尾酒或烈酒。"
+    },
+    {
+     "en": "Ask for the free hot dog with it.",
+     "zh": "再要免费热狗。"
+    }
+   ],
+   "say": {
+    "en": "Hi, one Hornitos drink with the free hot dog, please.",
+    "zh": "你好，一杯 Hornitos，加免费热狗。"
    }
   },
   {
@@ -193,7 +274,30 @@
    "tip": {
     "en": "Ask if drinks are free",
     "zh": "先问饮料是否免费"
-   }
+   },
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap Going, then type your name and phone number.",
+     "zh": "点 Going（参加），填名字和手机号。"
+    },
+    {
+     "en": "Type the code from the text message.",
+     "zh": "输入短信里的验证码。"
+    },
+    {
+     "en": "Ask on the page if the drinks are free, before you go to Oakland.",
+     "zh": "去 Oakland 之前，先在页面上问饮料免不免费。"
+    }
+   ],
+   "say": {
+    "en": "Hi, are the drinks free today?",
+    "zh": "你好，今天饮料是免费的吗？"
+   },
+   "guess": true
   },
   {
    "id": "garden-yoga",
@@ -232,7 +336,26 @@
     "en": "Small class, book early",
     "zh": "名额少，早点约"
    },
-   "logo": "yogagarden.png"
+   "logo": "yogagarden.png",
+   "steps": [
+    {
+     "en": "Tap the green button and find the free beginner class.",
+     "zh": "点绿色按钮，找免费初学者课。"
+    },
+    {
+     "en": "Sign up early. Check that the price is $0.",
+     "zh": "早点报名，确认是 $0。"
+    },
+    {
+     "en": "Come 10 minutes early. Mats and props are there.",
+     "zh": "提前10分钟到，瑜伽垫和用具都有。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up for the free beginner class.",
+    "zh": "你好，我报名了免费初学者课。"
+   },
+   "guess": true
   },
   {
    "id": "sfp-yoga",
@@ -272,7 +395,26 @@
    "tip": {
     "en": "Outdoors",
     "zh": "户外"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 12:30 PM.",
+     "zh": "不用报名，12:30前到。"
+    },
+    {
+     "en": "Go up to the rooftop park at 425 Mission St. There is an elevator.",
+     "zh": "去 425 Mission St 楼顶的公园，有电梯。"
+    },
+    {
+     "en": "Bring a yoga mat and water.",
+     "zh": "带瑜伽垫和水。"
+    },
+    {
+     "en": "If it rains, open the page first. It may be canceled.",
+     "zh": "下雨的话先看页面，可能取消。"
+    }
+   ],
+   "guess": true
   },
   {
    "id": "sfp-zumba",
@@ -312,7 +454,26 @@
    "tip": {
     "en": "Outdoors",
     "zh": "户外"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 6 PM.",
+     "zh": "不用报名，18:00前到。"
+    },
+    {
+     "en": "Go up to the rooftop park at 425 Mission St. There is an elevator.",
+     "zh": "去 425 Mission St 楼顶的公园，有电梯。"
+    },
+    {
+     "en": "Wear workout shoes and bring water.",
+     "zh": "穿运动鞋，带水。"
+    },
+    {
+     "en": "If it rains, open the page first. It may be canceled.",
+     "zh": "下雨的话先看页面，可能取消。"
+    }
+   ],
+   "guess": true
   },
   {
    "id": "sfp-boot",
@@ -352,7 +513,26 @@
    "tip": {
     "en": "Outdoors, hard workout",
     "zh": "户外，强度大"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 8 AM.",
+     "zh": "不用报名，8:00前到。"
+    },
+    {
+     "en": "Go up to the rooftop park at 425 Mission St. There is an elevator.",
+     "zh": "去 425 Mission St 楼顶的公园，有电梯。"
+    },
+    {
+     "en": "Wear workout shoes and bring water.",
+     "zh": "穿运动鞋，带水。"
+    },
+    {
+     "en": "If it rains, open the page first. It may be canceled.",
+     "zh": "下雨的话先看页面，可能取消。"
+    }
+   ],
+   "guess": true
   },
   {
    "id": "sfp-high",
@@ -392,7 +572,26 @@
    "tip": {
     "en": "Outdoors",
     "zh": "户外"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 1 PM.",
+     "zh": "不用报名，13:00前到。"
+    },
+    {
+     "en": "Go up to the rooftop park at 425 Mission St. There is an elevator.",
+     "zh": "去 425 Mission St 楼顶的公园，有电梯。"
+    },
+    {
+     "en": "Wear workout shoes and bring water.",
+     "zh": "穿运动鞋，带水。"
+    },
+    {
+     "en": "If it rains, open the page first. It may be canceled.",
+     "zh": "下雨的话先看页面，可能取消。"
+    }
+   ],
+   "guess": true
   },
   {
    "id": "sfp-metcon",
@@ -431,7 +630,26 @@
    "tip": {
     "en": "Outdoors, hard workout",
     "zh": "户外，强度大"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 10 AM.",
+     "zh": "不用报名，10:00前到。"
+    },
+    {
+     "en": "Go up to the rooftop park at 425 Mission St. There is an elevator.",
+     "zh": "去 425 Mission St 楼顶的公园，有电梯。"
+    },
+    {
+     "en": "Wear workout shoes and bring water.",
+     "zh": "穿运动鞋，带水。"
+    },
+    {
+     "en": "If it rains, open the page first. It may be canceled.",
+     "zh": "下雨的话先看页面，可能取消。"
+    }
+   ],
+   "guess": true
   },
   {
    "id": "un-yoga-0",
@@ -474,7 +692,26 @@
    "tip": {
     "en": "Rain can cancel it",
     "zh": "下雨可能取消"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 12 PM.",
+     "zh": "不用报名，12:00前到。"
+    },
+    {
+     "en": "Bring a mat if you have one, and water.",
+     "zh": "有瑜伽垫就带上，还有水。"
+    },
+    {
+     "en": "Find the teacher in the plaza and join the group.",
+     "zh": "在广场上找到老师，加入就行。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free yoga class?",
+    "zh": "你好，这里是免费瑜伽课吗？"
+   },
+   "guess": true
   },
   {
    "id": "un-yoga-1",
@@ -514,7 +751,26 @@
    "tip": {
     "en": "Rain can cancel it",
     "zh": "下雨可能取消"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 1 PM.",
+     "zh": "不用报名，13:00前到。"
+    },
+    {
+     "en": "Bring a mat if you have one, and water.",
+     "zh": "有瑜伽垫就带上，还有水。"
+    },
+    {
+     "en": "Find the teacher in the plaza and join the group.",
+     "zh": "在广场上找到老师，加入就行。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free yoga class?",
+    "zh": "你好，这里是免费瑜伽课吗？"
+   },
+   "guess": true
   },
   {
    "id": "ggp-yoga",
@@ -553,7 +809,26 @@
    "tip": {
     "en": "They ask for a donation",
     "zh": "建议捐款"
-   }
+   },
+   "steps": [
+    {
+     "en": "Tap the green button and open the class on Meetup.",
+     "zh": "点绿色按钮，在 Meetup 上打开活动。"
+    },
+    {
+     "en": "Join the group and tap Attend. It is free.",
+     "zh": "加入小组，点 Attend（参加），免费。"
+    },
+    {
+     "en": "Bring a mat and water. Meet at the Garfield Statue.",
+     "zh": "带瑜伽垫和水，在 Garfield 雕像集合。"
+    },
+    {
+     "en": "They suggest $15 to $25. You can give less or nothing.",
+     "zh": "建议捐 $15 到 $25，少给或不给也可以。"
+    }
+   ],
+   "guess": true
   },
   {
    "id": "farm-yoga",
@@ -591,7 +866,30 @@
     "en": "Email by Jan 7",
     "zh": "1月7日前发邮件"
    },
-   "logo": "alemany.png"
+   "logo": "alemany.png",
+   "steps": [
+    {
+     "en": "Tap the green button and read how to email them.",
+     "zh": "点绿色按钮，看怎么发邮件报名。"
+    },
+    {
+     "en": "Send the email by January 7. You can copy the text below.",
+     "zh": "1月7日前发邮件，可以照抄下面这句。"
+    },
+    {
+     "en": "Wait for a yes. There are only 20 spots.",
+     "zh": "等对方确认，只有20个名额。"
+    },
+    {
+     "en": "On the day, bring a mat and wear shoes for dirt.",
+     "zh": "当天带瑜伽垫，穿不怕脏的鞋。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I would like to join the free yoga class on January 9. Is there a spot for me?",
+    "zh": "你好，我想参加1月9日的免费瑜伽课，还有名额吗？"
+   },
+   "guess": true
   },
   {
    "id": "beach-yoga",
@@ -627,7 +925,30 @@
    "tip": {
     "en": "Far from downtown",
     "zh": "离市中心较远"
-   }
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by 2 PM.",
+     "zh": "不用报名，14:00前到。"
+    },
+    {
+     "en": "Go to Irving St and Great Highway, near the beach.",
+     "zh": "去 Irving St 和 Great Highway 路口，靠近海滩。"
+    },
+    {
+     "en": "Wear a warm layer. The yoga is done on a chair.",
+     "zh": "穿暖一点，瑜伽是坐在椅子上做的。"
+    },
+    {
+     "en": "After class, get coffee from Java Beach.",
+     "zh": "下课后去领 Java Beach 的咖啡。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free chair yoga?",
+    "zh": "你好，这里是免费椅子瑜伽吗？"
+   },
+   "guess": true
   },
   {
    "id": "corepower",
@@ -666,9 +987,40 @@
      "addr": "1900 Van Ness Ave, San Francisco",
      "lat": 37.7925,
      "lng": -122.4229
+    },
+    {
+     "addr": "855 Encina Ave, Palo Alto",
+     "lat": 37.439,
+     "lng": -122.1587
     }
    ],
-   "logo": "corepower.png"
+   "logo": "corepower.png",
+   "steps": [
+    {
+     "en": "Tap the green button. Fill in the form and make an account. No card is needed.",
+     "zh": "点绿色按钮，填表并注册账号，不用银行卡。"
+    },
+    {
+     "en": "Open the welcome email. It shows how to book your first class.",
+     "zh": "打开欢迎邮件，里面有预约第一节课的方法。"
+    },
+    {
+     "en": "Pick a studio and a time. Your 7 days start at the first class, not today.",
+     "zh": "选门店和时间。从上第一节课那天开始算7天，不是今天。"
+    },
+    {
+     "en": "Go to as many classes as you can in those 7 days.",
+     "zh": "这7天里尽量多上课。"
+    },
+    {
+     "en": "They may offer a membership after. You can say no.",
+     "zh": "之后可能推销会员，可以拒绝。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I have the free week.",
+    "zh": "你好，我第一次来，用的是免费一周。"
+   }
   },
   {
    "id": "clubpilates",
@@ -717,9 +1069,45 @@
      "addr": "140 Vintage Way, Novato",
      "lat": 38.0927,
      "lng": -122.5561
+    },
+    {
+     "addr": "15 N B St, San Mateo",
+     "lat": 37.5679,
+     "lng": -122.3249
+    },
+    {
+     "addr": "490 California Ave, Palo Alto",
+     "lat": 37.4255,
+     "lng": -122.1458
     }
    ],
-   "logo": "clubpilates.png"
+   "logo": "clubpilates.png",
+   "steps": [
+    {
+     "en": "Tap the green button and choose your studio.",
+     "zh": "点绿色按钮，选一家门店。"
+    },
+    {
+     "en": "Tap Book Free Intro Class, then Continue as a first-time visitor.",
+     "zh": "点 Book Free Intro Class，再以新客点 Continue。"
+    },
+    {
+     "en": "Pick a time. It is a 30-minute class. No credit card is needed.",
+     "zh": "选时间，30分钟，不用信用卡。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话，店里可以买。"
+    },
+    {
+     "en": "Come 15 minutes early. After class they may offer a plan. You can say no.",
+     "zh": "提前15分钟到。课后可能推销会员，可以拒绝。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free intro class.",
+    "zh": "你好，我来上免费体验课。"
+   }
   },
   {
    "id": "purebarre",
@@ -760,7 +1148,30 @@
      "lng": -122.4277
     }
    ],
-   "logo": "purebarre.png"
+   "logo": "purebarre.png",
+   "steps": [
+    {
+     "en": "Tap the green button and choose your studio.",
+     "zh": "点绿色按钮，选一家门店。"
+    },
+    {
+     "en": "Fill in the form for the free class. Look for $0 before you confirm.",
+     "zh": "填免费课的表。确认前看清楚是 $0。"
+    },
+    {
+     "en": "Bring grip socks and water.",
+     "zh": "带防滑袜和水。"
+    },
+    {
+     "en": "Come early and tell them it is your first time.",
+     "zh": "早点到，告诉他们是第一次来。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I booked the free class.",
+    "zh": "你好，我第一次来，预约了免费体验课。"
+   },
+   "guess": true
   },
   {
    "id": "runnersmind",
@@ -780,16 +1191,16 @@
    "worth": 10,
    "free": "free",
    "what": {
-    "en": "Friendly group run from the shoe store.",
-    "zh": "从跑鞋店出发，一起跑步。"
+    "en": "Friendly group run. Pick 3 or 5 miles.",
+    "zh": "轻松团跑，可选3或5英里。"
    },
    "catch": {
-    "en": "Listed by a run club site. Call the store before the first time.",
-    "zh": "信息来自跑团网站，第一次去之前先打电话问店里。"
+    "en": "None found. Holiday weeks can change.",
+    "zh": "没发现条件，节日那周可能有变。"
    },
    "how": "walkin",
-   "url": "https://run-club.app/run-clubs/a-runners-mind-san-francisco-san-francisco",
-   "source": "https://run-club.app/run-clubs/a-runners-mind-san-francisco-san-francisco",
+   "url": "https://arunnersmind.com/move-with-us/",
+   "source": "https://arunnersmind.com/move-with-us/",
    "checked": "2026-12-28",
    "lat": 37.7877,
    "lng": -122.4467,
@@ -797,10 +1208,28 @@
    "art": "shoe",
    "tint": "sun",
    "tip": {
-    "en": "Call the store first",
-    "zh": "先打电话问店"
+    "en": "No sign-up needed",
+    "zh": "不用报名"
    },
-   "logo": "runnersmind.png"
+   "logo": "runnersmind.png",
+   "steps": [
+    {
+     "en": "No sign-up. Be at the store a little before 6:30 PM.",
+     "zh": "不用报名，6:30前到店门口。"
+    },
+    {
+     "en": "Wear running shoes and something bright. It will be dark.",
+     "zh": "穿跑鞋和亮色衣服，天会黑。"
+    },
+    {
+     "en": "Choose the 3-mile group for an easy first time.",
+     "zh": "第一次可以选3英里。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the fun run? It is my first time.",
+    "zh": "你好，这里是团跑吗？我第一次来。"
+   }
   },
   {
    "id": "walkclub",
@@ -837,7 +1266,29 @@
     "en": "Buy your own coffee",
     "zh": "咖啡自费"
    },
-   "logo": "flywheel.png"
+   "logo": "flywheel.png",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap Going, then type your name and phone number.",
+     "zh": "点 Going（参加），填名字和手机号。"
+    },
+    {
+     "en": "Type the code from the text message.",
+     "zh": "输入短信里的验证码。"
+    },
+    {
+     "en": "Meet at Flywheel Coffee. Wear walking shoes. Buy coffee only if you want it.",
+     "zh": "在 Flywheel Coffee 集合，穿走路的鞋，咖啡想喝再买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Partiful. Is this the right place?",
+    "zh": "你好，我在 Partiful 上报名了，是这里吗？"
+   }
   },
   {
    "id": "bagelhike",
@@ -873,6 +1324,32 @@
    "tip": {
     "en": "Pay what you want",
     "zh": "贝果随意付"
+   },
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap Going, then type your name and phone number.",
+     "zh": "点 Going（参加），填名字和手机号。"
+    },
+    {
+     "en": "Type the code from the text message.",
+     "zh": "输入短信里的验证码。"
+    },
+    {
+     "en": "Meet at Bones Bagels. Pay what you want for the bagel.",
+     "zh": "在 Bones Bagels 集合，贝果随意付钱。"
+    },
+    {
+     "en": "Wear good shoes and bring water for the hike.",
+     "zh": "穿好走的鞋，带水爬山。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Partiful. Is this the right place?",
+    "zh": "你好，我在 Partiful 上报名了，是这里吗？"
    }
   },
   {
@@ -910,7 +1387,34 @@
    "tip": {
     "en": "Beginner lesson",
     "zh": "适合新手"
-   }
+   },
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap Going, then type your name and phone number.",
+     "zh": "点 Going（参加），填名字和手机号。"
+    },
+    {
+     "en": "Type the code from the text message.",
+     "zh": "输入短信里的验证码。"
+    },
+    {
+     "en": "Come by 7 PM for the free lesson. You can come alone or with a friend.",
+     "zh": "7点前到上免费课，可以自己来，也可以和朋友来。"
+    },
+    {
+     "en": "Ask if the dancing after 8 PM costs money before you stay.",
+     "zh": "8点后继续跳之前，先问要不要付钱。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is the dancing after the lesson free too?",
+    "zh": "你好，课后的跳舞也免费吗？"
+   },
+   "guess": true
   },
   {
    "id": "swing-21",
@@ -947,7 +1451,34 @@
    "tip": {
     "en": "Beginner lesson",
     "zh": "适合新手"
-   }
+   },
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap Going, then type your name and phone number.",
+     "zh": "点 Going（参加），填名字和手机号。"
+    },
+    {
+     "en": "Type the code from the text message.",
+     "zh": "输入短信里的验证码。"
+    },
+    {
+     "en": "Come by 7 PM for the free lesson. You can come alone or with a friend.",
+     "zh": "7点前到上免费课，可以自己来，也可以和朋友来。"
+    },
+    {
+     "en": "Ask if the dancing after 8 PM costs money before you stay.",
+     "zh": "8点后继续跳之前，先问要不要付钱。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is the dancing after the lesson free too?",
+    "zh": "你好，课后的跳舞也免费吗？"
+   },
+   "guess": true
   },
   {
    "id": "lindypark",
@@ -988,6 +1519,28 @@
    "tip": {
     "en": "No partner needed",
     "zh": "不用舞伴"
+   },
+   "steps": [
+    {
+     "en": "No sign-up. Be there by noon for the free lesson.",
+     "zh": "不用报名，中午12点前到，上免费课。"
+    },
+    {
+     "en": "Go to JFK Drive, behind the de Young Museum. Follow the music.",
+     "zh": "去 JFK Drive，de Young 博物馆后面，跟着音乐走。"
+    },
+    {
+     "en": "Wear flat shoes. You do not need a partner.",
+     "zh": "穿平底鞋，不用带舞伴。"
+    },
+    {
+     "en": "If it rains, stay home. It is canceled.",
+     "zh": "下雨就取消。"
+    }
+   ],
+   "say": {
+    "en": "Hi, where is the beginner lesson?",
+    "zh": "你好，初学者课在哪里？"
    }
   },
   {
@@ -1025,6 +1578,32 @@
    "tip": {
     "en": "RSVP first",
     "zh": "要先报名"
+   },
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap Going, then type your name and phone number.",
+     "zh": "点 Going（参加），填名字和手机号。"
+    },
+    {
+     "en": "Type the code from the text message.",
+     "zh": "输入短信里的验证码。"
+    },
+    {
+     "en": "Go to 2nd Street and Natoma. Show your RSVP if they ask.",
+     "zh": "去 2nd St 和 Natoma 路口，需要时出示报名。"
+    },
+    {
+     "en": "Eat before you go. The food trucks cost money.",
+     "zh": "先吃饭再去，餐车要付钱。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Partiful. Is this the right place?",
+    "zh": "你好，我在 Partiful 上报名了，是这里吗？"
    }
   },
   {
@@ -1062,6 +1641,20 @@
    "tip": {
     "en": "For looking, not eating",
     "zh": "只能看，不能吃"
+   },
+   "steps": [
+    {
+     "en": "No ticket. Walk into the hotel lobby at 335 Powell St.",
+     "zh": "不用票，直接走进 335 Powell St 的酒店大堂。"
+    },
+    {
+     "en": "Look for the castle and take photos. Do not touch it.",
+     "zh": "找到糖城堡拍照，不要碰。"
+    }
+   ],
+   "say": {
+    "en": "Hi, where is the sugar castle?",
+    "zh": "你好，糖城堡在哪里？"
    }
   },
   {
@@ -1098,6 +1691,32 @@
    "tip": {
     "en": "Tips welcome",
     "zh": "可以给小费"
+   },
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap Going, then type your name and phone number.",
+     "zh": "点 Going（参加），填名字和手机号。"
+    },
+    {
+     "en": "Type the code from the text message.",
+     "zh": "输入短信里的验证码。"
+    },
+    {
+     "en": "Meet the guide at the Conservatory of Flowers. Wear walking shoes.",
+     "zh": "在花卉温室门口找导游，穿走路的鞋。"
+    },
+    {
+     "en": "Tips are welcome, but you do not have to pay.",
+     "zh": "可以给小费，不给也可以。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Partiful. Is this the right place?",
+    "zh": "你好，我在 Partiful 上报名了，是这里吗？"
    }
   },
   {
@@ -1136,7 +1755,26 @@
     "en": "Last entry 4 PM",
     "zh": "下午4点停止入园"
    },
-   "logo": "botanical.png"
+   "logo": "botanical.png",
+   "steps": [
+    {
+     "en": "January 1 is free for everyone. You can just walk in at 1199 9th Ave.",
+     "zh": "1月1日所有人免费，可以直接去 1199 9th Ave。"
+    },
+    {
+     "en": "Go in before 4 PM. That is the last entry.",
+     "zh": "下午4点前进场，之后不能进。"
+    },
+    {
+     "en": "On other days, SF residents get in free. Bring ID with your address.",
+     "zh": "其他日子，旧金山居民免费，带有地址的证件。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is it free today?",
+    "zh": "你好，今天免费吗？"
+   },
+   "guess": true
   },
   {
    "id": "asianart",
@@ -1174,7 +1812,26 @@
     "en": "Special shows cost extra",
     "zh": "特展另收费"
    },
-   "logo": "asianart.png"
+   "logo": "asianart.png",
+   "steps": [
+    {
+     "en": "Book a free ticket for January 3 on the museum website before you go.",
+     "zh": "去之前，在博物馆官网订1月3日的免费票。"
+    },
+    {
+     "en": "Do not add the special show. That one costs money.",
+     "zh": "不要加特展，特展要付钱。"
+    },
+    {
+     "en": "Show the ticket on your phone at 200 Larkin St.",
+     "zh": "到 200 Larkin St 出示手机上的票。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free Sunday.",
+    "zh": "你好，我来参加免费星期日。"
+   },
+   "guess": true
   },
   {
    "id": "ybca",
@@ -1216,7 +1873,26 @@
     "en": "Galleries only",
     "zh": "只含展厅"
    },
-   "logo": "ybca.png"
+   "logo": "ybca.png",
+   "steps": [
+    {
+     "en": "Go on a Wednesday to 701 Mission St.",
+     "zh": "周三去 701 Mission St。"
+    },
+    {
+     "en": "Ask for a free gallery ticket at the front desk.",
+     "zh": "在前台要一张免费展厅票。"
+    },
+    {
+     "en": "Shows on the stage are not free.",
+     "zh": "舞台演出不免费。"
+    }
+   ],
+   "say": {
+    "en": "Hi, one free gallery ticket, please.",
+    "zh": "你好，要一张免费展厅票。"
+   },
+   "guess": true
   },
   {
    "id": "deyoung",
@@ -1258,7 +1934,29 @@
     "en": "Bring ID with address",
     "zh": "带有地址的证件"
    },
-   "logo": "famsf.png"
+   "logo": "famsf.png",
+   "steps": [
+    {
+     "en": "Tap the green button and book a Saturday time. Choose the free Bay Area resident ticket.",
+     "zh": "点绿色按钮，选周六的时间，选湾区居民免费票。"
+    },
+    {
+     "en": "Do not add the special show. That one costs money.",
+     "zh": "不要加特展，特展要付钱。"
+    },
+    {
+     "en": "Bring ID with your Bay Area address.",
+     "zh": "带有湾区地址的证件。"
+    },
+    {
+     "en": "Show the ticket and ID at the door.",
+     "zh": "在门口出示票和证件。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free resident ticket.",
+    "zh": "你好，我有居民免费票。"
+   }
   },
   {
    "id": "legion",
@@ -1300,7 +1998,29 @@
     "en": "Bring ID with address",
     "zh": "带有地址的证件"
    },
-   "logo": "famsf.png"
+   "logo": "famsf.png",
+   "steps": [
+    {
+     "en": "Tap the green button and book a Saturday time. Choose the free Bay Area resident ticket.",
+     "zh": "点绿色按钮，选周六的时间，选湾区居民免费票。"
+    },
+    {
+     "en": "Do not add the special show. That one costs money.",
+     "zh": "不要加特展，特展要付钱。"
+    },
+    {
+     "en": "Bring ID with your Bay Area address.",
+     "zh": "带有湾区地址的证件。"
+    },
+    {
+     "en": "Show the ticket and ID at the door.",
+     "zh": "在门口出示票和证件。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free resident ticket.",
+    "zh": "你好，我有居民免费票。"
+   }
   },
   {
    "id": "moad",
@@ -1334,7 +2054,26 @@
    "end": "17:00",
    "art": "painting",
    "tint": "sun",
-   "logo": "moad.png"
+   "logo": "moad.png",
+   "steps": [
+    {
+     "en": "Go to 685 Mission St on January 9.",
+     "zh": "1月9日去 685 Mission St。"
+    },
+    {
+     "en": "Tell the front desk you are here for the free day.",
+     "zh": "告诉前台你来参加免费日。"
+    },
+    {
+     "en": "Walk in and see all the shows.",
+     "zh": "进去看所有展览。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free museum day.",
+    "zh": "你好，我来参加免费日。"
+   },
+   "guess": true
   },
   {
    "id": "bd-sephora",
@@ -1372,8 +2111,41 @@
      "addr": "Embarcadero Center, San Francisco",
      "lat": 37.7946,
      "lng": -122.3987
+    },
+    {
+     "addr": "1225 Burlingame Ave, Burlingame",
+     "lat": 37.579,
+     "lng": -122.3461
+    },
+    {
+     "addr": "200 Hamilton Ave, Palo Alto",
+     "lat": 37.4439,
+     "lng": -122.1613
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join Beauty Insider. It is free.",
+     "zh": "点绿色按钮，加入 Beauty Insider 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "In your birthday month, go to a Sephora store.",
+     "zh": "生日那个月，去 Sephora 门店。"
+    },
+    {
+     "en": "Give your phone number or email at the counter and pick your gift.",
+     "zh": "在收银台报手机号或邮箱，选礼物。"
+    }
+   ],
+   "say": {
+    "en": "Hi, can I get my Beauty Insider birthday gift?",
+    "zh": "你好，我想领 Beauty Insider 生日礼物。"
+   },
+   "guess": true
   },
   {
    "id": "bd-boudin",
@@ -1412,7 +2184,29 @@
      "lat": 37.8085,
      "lng": -122.4148
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join Boudin Rewards. It is free.",
+     "zh": "点绿色按钮，加入 Boudin Rewards 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Look in your account on the 1st of your birthday month. You also get an email.",
+     "zh": "生日月1号看账号，也会收到邮件。"
+    },
+    {
+     "en": "Show it in the restaurant before the month ends.",
+     "zh": "当月到店里出示。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   }
   },
   {
    "id": "bd-melt",
@@ -1450,8 +2244,36 @@
      "addr": "455 Market St, San Francisco",
      "lat": 37.7908,
      "lng": -122.3985
+    },
+    {
+     "addr": "Stanford Shopping Center, Palo Alto",
+     "lat": 37.443,
+     "lng": -122.1726
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join The Melt. It is free.",
+     "zh": "点绿色按钮，加入 The Melt 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Look in the app near your birthday.",
+     "zh": "生日前后看 App。"
+    },
+    {
+     "en": "Show it at the counter within 30 days.",
+     "zh": "30天内到柜台出示。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "bd-bundt",
@@ -1489,8 +2311,36 @@
      "addr": "221 Lake Merced Blvd, Daly City",
      "lat": 37.6998,
      "lng": -122.4838
+    },
+    {
+     "addr": "140 El Camino Real, Millbrae",
+     "lat": 37.5972,
+     "lng": -122.3854
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join Bundtastic Rewards. It is free.",
+     "zh": "点绿色按钮，加入 Bundtastic Rewards 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Look for the reward in your account or email near your birthday.",
+     "zh": "生日前后看账号或邮件。"
+    },
+    {
+     "en": "Show it in the bakery and pick your small Bundt cake.",
+     "zh": "到店里出示，选一个迷你蛋糕。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "bd-insomnia",
@@ -1534,7 +2384,30 @@
      "lat": 37.7207,
      "lng": -122.4766
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join Insomnia Rewards. It is free.",
+     "zh": "点绿色按钮，加入 Insomnia Rewards 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Open the app on your birthday and look for a cookie.",
+     "zh": "生日当天打开 App，看有没有曲奇。"
+    },
+    {
+     "en": "If it is there, show it at the counter.",
+     "zh": "有的话到柜台出示。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "crunch",
@@ -1587,9 +2460,40 @@
      "addr": "350 Third St, San Francisco",
      "lat": 37.7832,
      "lng": -122.3973
+    },
+    {
+     "addr": "1150 Park Pl, San Mateo",
+     "lat": 37.5454,
+     "lng": -122.2904
     }
    ],
-   "logo": "crunch.png"
+   "logo": "crunch.png",
+   "steps": [
+    {
+     "en": "Tap the green button and find the free pass on the club page.",
+     "zh": "点绿色按钮，在门店页面找免费票。"
+    },
+    {
+     "en": "Fill in your name, email and phone.",
+     "zh": "填姓名、邮箱和电话。"
+    },
+    {
+     "en": "Bring your state ID and show the pass at the front desk.",
+     "zh": "带州身份证件，在前台出示。"
+    },
+    {
+     "en": "Ask if you can join a class that day. You cannot book ahead with this pass.",
+     "zh": "问当天能不能上团课，这张票不能提前预约。"
+    },
+    {
+     "en": "They may talk about joining. You can say no.",
+     "zh": "可能会推销会员，可以拒绝。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free one-day pass. It is my first time.",
+    "zh": "你好，我有一日免费票，第一次来。"
+   }
   },
   {
    "id": "orangetheory",
@@ -1633,9 +2537,54 @@
      "addr": "1255 Columbus Ave, San Francisco",
      "lat": 37.8051,
      "lng": -122.4192
+    },
+    {
+     "addr": "101 S B St, San Mateo",
+     "lat": 37.567,
+     "lng": -122.3238
+    },
+    {
+     "addr": "236 Redwood Shores Pkwy, Redwood City",
+     "lat": 37.522,
+     "lng": -122.2515
+    },
+    {
+     "addr": "2190 W Bayshore Rd, Palo Alto",
+     "lat": 37.4481,
+     "lng": -122.1262
     }
    ],
-   "logo": "orangetheory.png"
+   "logo": "orangetheory.png",
+   "steps": [
+    {
+     "en": "Tap the green button and choose your studio.",
+     "zh": "点绿色按钮，选一家门店。"
+    },
+    {
+     "en": "Look at the price before you book. If it is not $0, stop and call the studio.",
+     "zh": "预约前先看价格。如果不是 $0，先别约，打电话问。"
+    },
+    {
+     "en": "Ask the studio the question below. Do this before you give a card.",
+     "zh": "先问下面这句话，再填银行卡。"
+    },
+    {
+     "en": "Bring ID and something that shows you live or work within 5 miles.",
+     "zh": "带身份证件，和住址或工作证明（5英里内）。"
+    },
+    {
+     "en": "Come 30 minutes early. Give back the heart rate monitor before you leave, or they charge you.",
+     "zh": "提前30分钟到。走之前归还心率带，不然会收费。"
+    },
+    {
+     "en": "To cancel, do it more than 8 hours before class.",
+     "zh": "要取消的话，提前8小时以上。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is the first class really free here? Is there any fee?",
+    "zh": "你好，这里第一节课真的免费吗？有没有别的费用？"
+   }
   },
   {
    "id": "livefit",
@@ -1700,7 +2649,26 @@
      "lng": -122.4587
     }
    ],
-   "logo": "livefit.png"
+   "logo": "livefit.png",
+   "steps": [
+    {
+     "en": "Tap the green button and ask for a free pass on the page.",
+     "zh": "点绿色按钮，在页面上申请免费票。"
+    },
+    {
+     "en": "Before you go, ask how long the pass lasts and if there is any fee.",
+     "zh": "去之前先问能用多久、有没有费用。"
+    },
+    {
+     "en": "Bring ID and show the pass at the front desk.",
+     "zh": "带身份证件，在前台出示。"
+    }
+   ],
+   "say": {
+    "en": "Hi, can I get a free pass to try the gym? How many days is it?",
+    "zh": "你好，可以领免费体验票吗？能用几天？"
+   },
+   "guess": true
   },
   {
    "id": "planetfitness",
@@ -1739,9 +2707,38 @@
      "addr": "141 Kearny St, San Francisco",
      "lat": 37.7892,
      "lng": -122.4037
+    },
+    {
+     "addr": "2945 Junipero Serra Blvd, Daly City",
+     "lat": 37.6876,
+     "lng": -122.4699
+    },
+    {
+     "addr": "242 Walnut St, Redwood City",
+     "lat": 37.4928,
+     "lng": -122.2249
     }
    ],
-   "logo": "planetfitness.png"
+   "logo": "planetfitness.png",
+   "steps": [
+    {
+     "en": "Call or visit this gym first. Ask the question below.",
+     "zh": "先打电话或去店里问下面这句话。"
+    },
+    {
+     "en": "If they say yes, get the pass in the app or at the front desk.",
+     "zh": "如果可以，在 App 或前台领票。"
+    },
+    {
+     "en": "Bring your ID on the day.",
+     "zh": "当天带身份证件。"
+    }
+   ],
+   "say": {
+    "en": "Hi, do you have a free day pass for new visitors?",
+    "zh": "你好，新客有免费一日票吗？"
+   },
+   "guess": true
   },
   {
    "id": "abmma",
@@ -1781,7 +2778,29 @@
      "lng": -122.401
     }
    ],
-   "logo": "abmma.png"
+   "logo": "abmma.png",
+   "steps": [
+    {
+     "en": "Tap the green button and pick boxing, Muay Thai or jiu-jitsu.",
+     "zh": "点绿色按钮，选拳击、泰拳或柔术。"
+    },
+    {
+     "en": "Fill in the form. No card is needed.",
+     "zh": "填表，不用银行卡。"
+    },
+    {
+     "en": "Come 10 minutes early in workout clothes. They lend you the gear.",
+     "zh": "穿运动衣提前10分钟到，装备可以借。"
+    },
+    {
+     "en": "You can bring a friend for free.",
+     "zh": "可以免费带一位朋友。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I booked the free class.",
+    "zh": "你好，我第一次来，预约了免费体验课。"
+   }
   },
   {
    "id": "app-tacobell",
@@ -1830,9 +2849,37 @@
      "addr": "4150 Geary Blvd, San Francisco",
      "lat": 37.7811,
      "lng": -122.464
+    },
+    {
+     "addr": "1975 El Camino Real, Belmont",
+     "lat": 37.5486,
+     "lng": -122.3097
+    },
+    {
+     "addr": "2693 El Camino Real, Redwood City",
+     "lat": 37.4723,
+     "lng": -122.2155
     }
    ],
-   "logo": "tacobell.svg"
+   "logo": "tacobell.svg",
+   "steps": [
+    {
+     "en": "Download the Taco Bell app and join Rewards.",
+     "zh": "下载 Taco Bell App，加入会员。"
+    },
+    {
+     "en": "Open the welcome reward and pick one item.",
+     "zh": "打开新会员奖励，选一样。"
+    },
+    {
+     "en": "Choose a store, add the item and order in the app for pickup.",
+     "zh": "选门店，加入购物车，在 App 里下单自取。"
+    },
+    {
+     "en": "Check that the total is right before you order. Use it within 14 days.",
+     "zh": "下单前看清总价。14天内用。"
+    }
+   ]
   },
   {
    "id": "app-chipotle",
@@ -1891,9 +2938,42 @@
      "addr": "2675 Geary Blvd, San Francisco",
      "lat": 37.7823,
      "lng": -122.4467
+    },
+    {
+     "addr": "1050 Park Pl, San Mateo",
+     "lat": 37.5447,
+     "lng": -122.2914
+    },
+    {
+     "addr": "180 El Camino Real, Palo Alto",
+     "lat": 37.4444,
+     "lng": -122.1708
     }
    ],
-   "logo": "chipotle.png"
+   "logo": "chipotle.png",
+   "steps": [
+    {
+     "en": "Download the Chipotle app and join Rewards.",
+     "zh": "下载 Chipotle App，加入会员。"
+    },
+    {
+     "en": "Add at least $5 of food to your bag.",
+     "zh": "先选至少 $5 的食物。"
+    },
+    {
+     "en": "Add chips and guac, then apply the reward at checkout.",
+     "zh": "加上薯片和牛油果酱，结账时使用奖励。"
+    },
+    {
+     "en": "In the store, open the app and scan your code when you pay.",
+     "zh": "在店里付款时，打开 App 扫码。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free reward in the app. Can I use it now?",
+    "zh": "你好，我 App 里有一个免费奖励，现在可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "app-mcd",
@@ -1927,7 +3007,46 @@
    "art": "fries",
    "tint": "sun",
    "us": true,
-   "logo": "mcdonalds.svg"
+   "logo": "mcdonalds.svg",
+   "spots": [
+    {
+     "addr": "1100 Fillmore St, San Francisco",
+     "lat": 37.7798,
+     "lng": -122.4317
+    },
+    {
+     "addr": "2801 Mission St, San Francisco",
+     "lat": 37.7521,
+     "lng": -122.4181
+    }
+   ],
+   "steps": [
+    {
+     "en": "Download the McDonald’s app and turn on Rewards.",
+     "zh": "下载麦当劳 App，打开 Rewards 会员。"
+    },
+    {
+     "en": "Open Deals and find the free medium fries.",
+     "zh": "点 Deals（优惠），找到免费中薯条。"
+    },
+    {
+     "en": "Add something for $1 or more, like a small drink.",
+     "zh": "再买 $1 以上的东西，比如小杯饮料。"
+    },
+    {
+     "en": "Order in the app for pickup, or tap the deal and say the code at the counter.",
+     "zh": "在 App 里下单自取，或点开优惠，把代码告诉店员。"
+    },
+    {
+     "en": "You can do this once a week. Not for delivery.",
+     "zh": "每周一次，外送不能用。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a deal in the app. Here is my code.",
+    "zh": "你好，我 App 里有优惠，这是代码。"
+   },
+   "guess": true
   },
   {
    "id": "app-kura",
@@ -1966,9 +3085,33 @@
      "addr": "3251 20th Ave, San Francisco",
      "lat": 37.7283,
      "lng": -122.4768
+    },
+    {
+     "addr": "19600 Vallco Pkwy, Cupertino",
+     "lat": 37.3253,
+     "lng": -122.0118
     }
    ],
-   "logo": "kurasushi.png"
+   "logo": "kurasushi.png",
+   "steps": [
+    {
+     "en": "Download the Kura Sushi app and join.",
+     "zh": "下载 Kura Sushi App，加入会员。"
+    },
+    {
+     "en": "Look in your rewards for the free soft drink.",
+     "zh": "在奖励里找免费软饮。"
+    },
+    {
+     "en": "Show it to the staff when you sit down or pay.",
+     "zh": "坐下时或付款时给店员看。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free reward in the app. Can I use it now?",
+    "zh": "你好，我 App 里有一个免费奖励，现在可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "app-stk",
@@ -2009,7 +3152,30 @@
      "lng": -122.395
     }
    ],
-   "logo": "stk.png"
+   "logo": "stk.png",
+   "steps": [
+    {
+     "en": "Tap the green button and join the free rewards program.",
+     "zh": "点绿色按钮，加入免费会员。"
+    },
+    {
+     "en": "Wait for the welcome reward in your account or email.",
+     "zh": "等奖励出现在账号或邮件里。"
+    },
+    {
+     "en": "Book a table for dinner inside 60 days.",
+     "zh": "60天内订位。"
+    },
+    {
+     "en": "Before you order, show the reward and ask the question below.",
+     "zh": "点菜前出示奖励，问下面这句话。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free starter reward. Do I need to buy something else?",
+    "zh": "你好，我有免费前菜奖励。要另外点别的吗？"
+   },
+   "guess": true
   },
   {
    "id": "app-benihana",
@@ -2050,7 +3216,30 @@
      "lng": -122.4307
     }
    ],
-   "logo": "benihana.png"
+   "logo": "benihana.png",
+   "steps": [
+    {
+     "en": "Tap the green button and join the free rewards program.",
+     "zh": "点绿色按钮，加入免费会员。"
+    },
+    {
+     "en": "Find the free appetizer in your account or email.",
+     "zh": "在账号或邮件里找免费开胃菜。"
+    },
+    {
+     "en": "Go within 60 days. Only one reward for each table.",
+     "zh": "60天内去，每桌只能用一份。"
+    },
+    {
+     "en": "Show it before you order and ask the question below.",
+     "zh": "点菜前出示，问下面这句话。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free appetizer reward. Do I need to buy something else?",
+    "zh": "你好，我有免费开胃菜奖励。要另外点别的吗？"
+   },
+   "guess": true
   },
   {
    "id": "app-melt",
@@ -2088,9 +3277,33 @@
      "addr": "455 Market St, San Francisco",
      "lat": 37.7908,
      "lng": -122.3985
+    },
+    {
+     "addr": "Stanford Shopping Center, Palo Alto",
+     "lat": 37.443,
+     "lng": -122.1726
     }
    ],
-   "logo": "themelt.png"
+   "logo": "themelt.png",
+   "steps": [
+    {
+     "en": "Tap the green button and join in the app.",
+     "zh": "点绿色按钮，在 App 里加入。"
+    },
+    {
+     "en": "Look in the app to see what your gift is.",
+     "zh": "在 App 里看礼物是什么。"
+    },
+    {
+     "en": "Use it at the counter within 30 days.",
+     "zh": "30天内到柜台用。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free reward in the app. Can I use it now?",
+    "zh": "你好，我 App 里有一个免费奖励，现在可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "app-philz",
@@ -2124,7 +3337,48 @@
    "art": "coffee",
    "tint": "cream",
    "us": true,
-   "logo": "philz.png"
+   "logo": "philz.png",
+   "spots": [
+    {
+     "addr": "4298 24th St, San Francisco",
+     "lat": 37.7511,
+     "lng": -122.4383
+    },
+    {
+     "addr": "201 Berry St, San Francisco",
+     "lat": 37.7756,
+     "lng": -122.3933
+    },
+    {
+     "addr": "113 S B St, San Mateo",
+     "lat": 37.5669,
+     "lng": -122.3237
+    },
+    {
+     "addr": "Forest Ave, Palo Alto",
+     "lat": 37.4421,
+     "lng": -122.1615
+    }
+   ],
+   "steps": [
+    {
+     "en": "Download the Philz app and join.",
+     "zh": "下载 Philz App，加入会员。"
+    },
+    {
+     "en": "Order a medium drink.",
+     "zh": "点一杯中杯。"
+    },
+    {
+     "en": "Use the reward to make it a large for the same price.",
+     "zh": "用奖励免费升到大杯。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free upgrade in the app. Medium to large, please.",
+    "zh": "你好，我 App 里有免费升杯，中杯换大杯。"
+   },
+   "guess": true
   },
   {
    "id": "bd-benihana",
@@ -2164,7 +3418,30 @@
      "lng": -122.4307
     }
    ],
-   "logo": "benihana.png"
+   "logo": "benihana.png",
+   "steps": [
+    {
+     "en": "Tap the green button and join Benihana. It is free.",
+     "zh": "点绿色按钮，加入 Benihana 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Join at least one week early. Then watch for the $50 reward in your account or email.",
+     "zh": "至少提前一周加入，再留意账号或邮件里的 $50。"
+    },
+    {
+     "en": "Book a table within 60 days and show it before you pay. One for each table.",
+     "zh": "60天内订位，付款前出示，每桌一张。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "bd-starbucks",
@@ -2197,7 +3474,37 @@
    "art": "coffee",
    "tint": "mint",
    "us": true,
-   "logo": "starbucks.svg"
+   "logo": "starbucks.svg",
+   "spots": [
+    {
+     "addr": "2165 Polk St, San Francisco",
+     "lat": 37.7968,
+     "lng": -122.4221
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join Starbucks Rewards. It is free.",
+     "zh": "点绿色按钮，加入 Starbucks Rewards 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Open the app on your birthday. The reward is there.",
+     "zh": "生日当天打开 App，奖励就在里面。"
+    },
+    {
+     "en": "Order in the app, or scan your code at the counter. Use it soon.",
+     "zh": "在 App 下单，或在柜台扫码，尽快用。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I want to use my birthday reward.",
+    "zh": "你好，我想用生日奖励。"
+   },
+   "guess": true
   },
   {
    "id": "bd-peets",
@@ -2230,7 +3537,37 @@
    "art": "boba",
    "tint": "pink",
    "us": true,
-   "logo": "peets.png"
+   "logo": "peets.png",
+   "spots": [
+    {
+     "addr": "2139 Polk St, San Francisco",
+     "lat": 37.7965,
+     "lng": -122.4221
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join Peetnik Rewards. It is free.",
+     "zh": "点绿色按钮，加入 Peetnik Rewards 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Buy something there with the app in the 6 months before your birthday.",
+     "zh": "生日前6个月内，用 App 消费一次。"
+    },
+    {
+     "en": "On your birthday, show the reward at the counter.",
+     "zh": "生日当天到柜台出示奖励。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "bd-amc",
@@ -2275,7 +3612,30 @@
      "lat": 37.7845,
      "lng": -122.4037
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join AMC Stubs Insider. It is free.",
+     "zh": "点绿色按钮，加入 AMC Stubs Insider 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Look in the AMC app near your birthday for the free popcorn.",
+     "zh": "生日前后在 AMC App 里找免费爆米花。"
+    },
+    {
+     "en": "Show your member code at the snack counter.",
+     "zh": "在小吃柜台出示会员码。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   },
+   "guess": true
   },
   {
    "id": "bd-benjerry",
@@ -2315,7 +3675,29 @@
      "lat": 37.8089,
      "lng": -122.4117
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join Flavor Fanatics. It is free.",
+     "zh": "点绿色按钮，加入 Flavor Fanatics 会员，免费。"
+    },
+    {
+     "en": "Do it before your birthday month starts. Add your birthday and phone number.",
+     "zh": "在生日月开始前办好，填生日和手机号。"
+    },
+    {
+     "en": "On the 1st of that month, check your email for the offer.",
+     "zh": "生日月1号查邮件。"
+    },
+    {
+     "en": "Give the shop the same phone number before the month ends.",
+     "zh": "当月内到店里报同一个手机号。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a Flavor Fanatics birthday offer. This is my phone number.",
+    "zh": "你好，我有 Flavor Fanatics 生日优惠，这是我的手机号。"
+   }
   },
   {
    "id": "app-boudin",
@@ -2355,7 +3737,29 @@
      "lat": 37.8085,
      "lng": -122.4148
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join. Do it this month, because the bread starts next month.",
+     "zh": "点绿色按钮加入。这个月就办，因为下个月才开始送。"
+    },
+    {
+     "en": "Next month, buy anything for $1 or more. This turns on the bread reward.",
+     "zh": "下个月先买 $1 以上的任何东西，奖励就会出现。"
+    },
+    {
+     "en": "Go to a Boudin restaurant that same month. They do not mail it.",
+     "zh": "同一个月到 Boudin 餐厅领，不能邮寄。"
+    },
+    {
+     "en": "Show the reward and take a one-pound sourdough loaf.",
+     "zh": "出示奖励，领一个一磅重的酸面包。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have the free monthly bread reward.",
+    "zh": "你好，我有每月免费面包的奖励。"
+   }
   },
   {
    "addr": "Find a place near you in the app",
@@ -2400,8 +3804,37 @@
      "addr": "3995 Alemany Blvd, San Francisco",
      "lat": 37.7103,
      "lng": -122.4678
+    },
+    {
+     "addr": "208 E 3rd Ave, San Mateo",
+     "lat": 37.565,
+     "lng": -122.3229
+    },
+    {
+     "addr": "655 Broadway, Millbrae",
+     "lat": 37.6035,
+     "lng": -122.3954
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Download the Paris Baguette app and join PB Rewards.",
+     "zh": "下载 Paris Baguette App，加入 PB Rewards。"
+    },
+    {
+     "en": "Go to a store and pick one small thing to buy.",
+     "zh": "到店里选一样便宜的东西买。"
+    },
+    {
+     "en": "Pick your free pastry too, and show the app when you pay.",
+     "zh": "再选免费的面包点心，付款时出示 App。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am a new member. I have a free pastry in the app.",
+    "zh": "你好，我是新会员，App 里有免费点心。"
+   },
+   "guess": true
   },
   {
    "addr": "Find a place near you in the app",
@@ -2445,8 +3878,40 @@
      "addr": "3995 Alemany Blvd, San Francisco",
      "lat": 37.7103,
      "lng": -122.4678
+    },
+    {
+     "addr": "208 E 3rd Ave, San Mateo",
+     "lat": 37.565,
+     "lng": -122.3229
+    },
+    {
+     "addr": "655 Broadway, Millbrae",
+     "lat": 37.6035,
+     "lng": -122.3954
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join PB Rewards. It is free.",
+     "zh": "点绿色按钮，加入 PB Rewards 会员，免费。"
+    },
+    {
+     "en": "Type in your real birthday when you join.",
+     "zh": "注册时填真实生日。"
+    },
+    {
+     "en": "Buy something there once before your birthday, with the app.",
+     "zh": "生日前用 App 消费一次。"
+    },
+    {
+     "en": "Go in your birthday week and show the reward for a slice of cake.",
+     "zh": "生日那一周到店里出示，领一块蛋糕。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a birthday reward. Can I use it today?",
+    "zh": "你好，我有生日奖励，今天可以用吗？"
+   }
   },
   {
    "addr": "Find a place near you in the app",
@@ -2487,7 +3952,30 @@
      "lat": 37.9113,
      "lng": -122.308
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Download the Baskin-Robbins app and sign up.",
+     "zh": "下载 Baskin-Robbins App，注册。"
+    },
+    {
+     "en": "Buy something once. Show the app so it counts.",
+     "zh": "先消费一次，出示 App 才算数。"
+    },
+    {
+     "en": "The free scoop then shows up in the app.",
+     "zh": "之后 App 里会出现免费一球。"
+    },
+    {
+     "en": "Next time, show it at the counter.",
+     "zh": "下次到柜台出示。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free reward in the app. Can I use it now?",
+    "zh": "你好，我 App 里有一个免费奖励，现在可以用吗？"
+   },
+   "guess": true
   },
   {
    "addr": "Find a place near you in the app",
@@ -2527,8 +4015,36 @@
      "addr": "945 Market St, San Francisco",
      "lat": 37.7831,
      "lng": -122.4088
+    },
+    {
+     "addr": "1700 E Bayshore Rd, East Palo Alto",
+     "lat": 37.4609,
+     "lng": -122.1393
     }
-   ]
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and join IKEA Family. It is free.",
+     "zh": "点绿色按钮，加入宜家会员，免费。"
+    },
+    {
+     "en": "Say yes to emails if you want the $20 off too.",
+     "zh": "想要 $20 优惠，就同意收邮件。"
+    },
+    {
+     "en": "Go to the store and ask where members get coffee.",
+     "zh": "到店里问会员咖啡在哪里领。"
+    },
+    {
+     "en": "Show your member card on your phone.",
+     "zh": "出示手机上的会员卡。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am an IKEA Family member. Where can I get the free coffee or tea?",
+    "zh": "你好，我是宜家会员。免费咖啡或茶在哪里领？"
+   },
+   "guess": true
   },
   {
    "addr": "Find a place near you in the app",
@@ -2569,7 +4085,26 @@
      "lng": -122.4715
     }
    ],
-   "logo": "krispykreme.png"
+   "logo": "krispykreme.png",
+   "steps": [
+    {
+     "en": "Tap the green button and join the rewards program.",
+     "zh": "点绿色按钮，加入会员。"
+    },
+    {
+     "en": "Find the free doughnut in your account.",
+     "zh": "在账号里找免费甜甜圈。"
+    },
+    {
+     "en": "Buy any small thing in the shop and show the reward.",
+     "zh": "在店里买一样小东西，同时出示奖励。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free reward in the app. Can I use it now?",
+    "zh": "你好，我 App 里有一个免费奖励，现在可以用吗？"
+   },
+   "guess": true
   },
   {
    "addr": "Find a place near you in the app",
@@ -2610,7 +4145,536 @@
      "lng": -122.4075
     }
    ],
-   "logo": "wetzels.png"
+   "logo": "wetzels.png",
+   "steps": [
+    {
+     "en": "Tap the green button and join Wetzel’s Rewards with your phone number.",
+     "zh": "点绿色按钮，用手机号加入 Wetzel’s Rewards。"
+    },
+    {
+     "en": "Look in your account for the buy 1, get 1 offer.",
+     "zh": "在账号里找买一送一。"
+    },
+    {
+     "en": "Ask for two Original or two Sinful Cinnamon pretzels and show it.",
+     "zh": "点两个原味或两个肉桂味，出示优惠。"
+    },
+    {
+     "en": "Check that you pay for one only.",
+     "zh": "确认只付一个的钱。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have the buy one, get one free offer in the app.",
+    "zh": "你好，我 App 里有买一送一。"
+   },
+   "guess": true
+  },
+  {
+   "id": "pen-concert",
+   "cat": "fun",
+   "title": {
+    "en": "New Year concert",
+    "zh": "新年音乐会"
+   },
+   "place": "SF Chamber Orchestra",
+   "addr": "625 Hamilton Ave, Palo Alto",
+   "dates": [
+    "2027-01-01"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "lat": 37.4492,
+   "lng": -122.1566,
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "Young star musicians play a New Year concert in a church.",
+    "zh": "青年音乐家在教堂里演出新年音乐会。"
+   },
+   "catch": {
+    "en": "Free seats open at 2:45 PM. Members go in first.",
+    "zh": "2:45 开放免费入场，会员先进。"
+   },
+   "tip": {
+    "en": "Come by 2:45 PM",
+    "zh": "2:45 前到"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/sf-chamber-orchestra-rising-stars-years-celebration-palo-alto/",
+   "art": "sax",
+   "tint": "navy",
+   "steps": [
+    {
+     "en": "No ticket needed. They like it if you RSVP on the page, but you can just come.",
+     "zh": "不用买票。最好在页面上登记，不登记也可以直接去。"
+    },
+    {
+     "en": "Be at First United Methodist Church by 2:45 PM.",
+     "zh": "2:45 前到 First United Methodist Church（教堂）。"
+    },
+    {
+     "en": "Walk in and take a seat. The concert starts at 3 PM.",
+     "zh": "进去找位子坐，3点开始。"
+    }
+   ],
+   "source": "https://sf.funcheap.com/sf-chamber-orchestra-rising-stars-years-celebration-palo-alto/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-yoga-park",
+   "cat": "yoga",
+   "title": {
+    "en": "Winter yoga in the park",
+    "zh": "公园冬季瑜伽"
+   },
+   "place": "Holbrook-Palmer Park",
+   "addr": "150 Watkins Ave, Atherton",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04"
+   ],
+   "start": "11:30",
+   "end": "12:30",
+   "lat": 37.4635,
+   "lng": -122.1904,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "One hour of yoga, run by the county library.",
+    "zh": "县图书馆办的一小时瑜伽。"
+   },
+   "catch": {
+    "en": "You must sign up for each date.",
+    "zh": "每次都要提前报名。"
+   },
+   "tip": {
+    "en": "Sign up first",
+    "zh": "要先报名"
+   },
+   "how": "web",
+   "url": "https://smcl.bibliocommons.com/v2/events/6ab4727c08693b0f73743501",
+   "art": "sunflower",
+   "tint": "mint",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the library page for this class.",
+     "zh": "点绿色按钮，打开图书馆的活动页面。"
+    },
+    {
+     "en": "Tap Register and fill in your name and email.",
+     "zh": "点 Register（报名），填姓名和邮箱。"
+    },
+    {
+     "en": "Check your email for the confirmation.",
+     "zh": "查看确认邮件。"
+    },
+    {
+     "en": "Bring a mat and water if you have them. The page may say more.",
+     "zh": "有瑜伽垫和水就带上，页面上可能有更多说明。"
+    }
+   ],
+   "guess": true,
+   "source": "https://smcl.bibliocommons.com/v2/events/6ab4727c08693b0f73743501",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-yoga-pacifica",
+   "cat": "yoga",
+   "title": {
+    "en": "Slow yoga + sound healing",
+    "zh": "舒缓瑜伽和音疗"
+   },
+   "place": "Pacifica Sharp Park Library",
+   "addr": "104 Hilton Way, Pacifica",
+   "dates": [
+    "2027-01-07"
+   ],
+   "start": "18:00",
+   "end": "19:30",
+   "lat": 37.6322,
+   "lng": -122.4919,
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "Very gentle yoga, then rest with calming sounds.",
+    "zh": "很轻柔的瑜伽，再听着声音放松。"
+   },
+   "catch": {
+    "en": "Only 6 spots were left on December 28. You must sign up.",
+    "zh": "12月28日只剩6个名额，必须报名。"
+   },
+   "tip": {
+    "en": "Few spots left",
+    "zh": "名额不多"
+   },
+   "how": "web",
+   "url": "https://smcl.bibliocommons.com/v2/events/6ae38b53de300e00451dc63d",
+   "art": "lotus",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Tap the green button now. Only a few spots are left.",
+     "zh": "马上点绿色按钮，名额不多。"
+    },
+    {
+     "en": "Tap Register and fill in your name and email.",
+     "zh": "点 Register（报名），填姓名和邮箱。"
+    },
+    {
+     "en": "If it is full, join the waitlist.",
+     "zh": "如果满了，就加入候补名单。"
+    },
+    {
+     "en": "Come a few minutes early in comfortable clothes.",
+     "zh": "穿舒服的衣服，早几分钟到。"
+    }
+   ],
+   "guess": true,
+   "source": "https://smcl.bibliocommons.com/v2/events/6ae38b53de300e00451dc63d",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-yoga-sancarlos",
+   "cat": "yoga",
+   "title": {
+    "en": "Slow yoga + sound healing",
+    "zh": "舒缓瑜伽和音疗"
+   },
+   "place": "San Carlos Library",
+   "addr": "610 Elm St, San Carlos",
+   "dates": [
+    "2027-01-21"
+   ],
+   "start": "17:30",
+   "end": "19:00",
+   "lat": 37.5036,
+   "lng": -122.2623,
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "Very gentle yoga, then rest with calming sounds.",
+    "zh": "很轻柔的瑜伽，再听着声音放松。"
+   },
+   "catch": {
+    "en": "Sign-up opens December 31 at 6 PM. It fills up fast.",
+    "zh": "12月31日下午6点开始报名，很快会满。"
+   },
+   "tip": {
+    "en": "Sign-up opens Dec 31",
+    "zh": "12月31日开始报名"
+   },
+   "how": "web",
+   "url": "https://smcl.bibliocommons.com/v2/events/6ae4df449b955d531f7bcd21",
+   "art": "blossom",
+   "tint": "pink",
+   "steps": [
+    {
+     "en": "Set an alarm for December 31 at 6 PM. That is when sign-up opens.",
+     "zh": "设一个12月31日下午6点的闹钟，那时开始报名。"
+    },
+    {
+     "en": "Tap the green button, then tap Register.",
+     "zh": "点绿色按钮，再点 Register（报名）。"
+    },
+    {
+     "en": "Fill in your name and email, and wait for the confirmation.",
+     "zh": "填姓名和邮箱，等确认邮件。"
+    },
+    {
+     "en": "Come a few minutes early in comfortable clothes.",
+     "zh": "穿舒服的衣服，早几分钟到。"
+    }
+   ],
+   "guess": true,
+   "source": "https://smcl.bibliocommons.com/v2/events/6ae4df449b955d531f7bcd21",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-yoga-hmb",
+   "cat": "yoga",
+   "title": {
+    "en": "Library yoga by the coast",
+    "zh": "海边小镇瑜伽"
+   },
+   "place": "Half Moon Bay Library",
+   "addr": "620 Correas St, Half Moon Bay",
+   "dates": [
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-25"
+   ],
+   "start": "13:00",
+   "end": "14:00",
+   "lat": 37.4615,
+   "lng": -122.4309,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "One hour of yoga at the library, close to the beach.",
+    "zh": "在图书馆上一小时瑜伽，离海滩很近。"
+   },
+   "catch": {
+    "en": "The list does not say if you must sign up. Open the page first.",
+    "zh": "列表没写要不要报名，先打开页面看。"
+   },
+   "tip": {
+    "en": "Check the page first",
+    "zh": "先看页面"
+   },
+   "how": "web",
+   "url": "https://smcl.bibliocommons.com/v2/events/6ad8def5fee2d21deb24c95e",
+   "art": "wave",
+   "tint": "sky",
+   "steps": [
+    {
+     "en": "Tap the green button and look for a Register button.",
+     "zh": "点绿色按钮，看有没有 Register（报名）。"
+    },
+    {
+     "en": "If you see it, sign up. If not, you can likely just come.",
+     "zh": "有就报名；没有的话，一般可以直接去。"
+    },
+    {
+     "en": "Come a few minutes early in comfortable clothes. Bring a mat if you have one.",
+     "zh": "穿舒服的衣服早几分钟到，有瑜伽垫就带上。"
+    }
+   ],
+   "guess": true,
+   "source": "https://smcl.bibliocommons.com/v2/events/6ad8def5fee2d21deb24c95e",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-walk",
+   "cat": "workout",
+   "title": {
+    "en": "Wednesday walking group",
+    "zh": "周三健走"
+   },
+   "place": "A Runner’s Mind",
+   "addr": "1111 Howard Ave, Burlingame",
+   "dates": [
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27"
+   ],
+   "start": "18:00",
+   "end": "19:00",
+   "lat": 37.5781,
+   "lng": -122.3441,
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "An easy 3-mile group walk from the shoe store.",
+    "zh": "从鞋店出发，大家一起走3英里。"
+   },
+   "catch": {
+    "en": "Holiday weeks can change. Call the store first.",
+    "zh": "节日那周可能有变，先打电话问。"
+   },
+   "tip": {
+    "en": "No sign-up needed",
+    "zh": "不用报名"
+   },
+   "how": "walkin",
+   "url": "https://arunnersmind.com/move-with-us/",
+   "art": "walk",
+   "tint": "teal",
+   "logo": "runnersmind.png",
+   "steps": [
+    {
+     "en": "No sign-up. Be at the store a little before 6 PM.",
+     "zh": "不用报名，6点前到店门口。"
+    },
+    {
+     "en": "Wear walking shoes and a warm layer. It will be dark.",
+     "zh": "穿走路的鞋，带件外套，天会黑。"
+    },
+    {
+     "en": "Tell the staff you are new. They start together from the store.",
+     "zh": "告诉店员你是第一次来，大家一起从店里出发。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the walking group? It is my first time.",
+    "zh": "你好，这里是健走小组吗？我第一次来。"
+   },
+   "source": "https://arunnersmind.com/move-with-us/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-run",
+   "cat": "workout",
+   "title": {
+    "en": "Thursday fun run",
+    "zh": "周四轻松跑"
+   },
+   "place": "A Runner’s Mind",
+   "addr": "1111 Howard Ave, Burlingame",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "start": "18:30",
+   "end": "19:30",
+   "lat": 37.5781,
+   "lng": -122.3441,
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Friendly group run. Pick 3.5 or 5 miles.",
+    "zh": "轻松团跑，可选3.5或5英里。"
+   },
+   "catch": {
+    "en": "None found. Holiday weeks can change.",
+    "zh": "没发现条件，节日那周可能有变。"
+   },
+   "tip": {
+    "en": "No sign-up needed",
+    "zh": "不用报名"
+   },
+   "how": "walkin",
+   "url": "https://arunnersmind.com/move-with-us/",
+   "art": "run",
+   "tint": "tomato",
+   "logo": "runnersmind.png",
+   "steps": [
+    {
+     "en": "No sign-up. Be at the store a little before 6:30 PM.",
+     "zh": "不用报名，6:30前到店门口。"
+    },
+    {
+     "en": "Wear running shoes and something bright. It will be dark.",
+     "zh": "穿跑鞋和亮色衣服，天会黑。"
+    },
+    {
+     "en": "Choose the 3.5-mile group for an easy first time.",
+     "zh": "第一次可以选3.5英里。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the fun run? It is my first time.",
+    "zh": "你好，这里是团跑吗？我第一次来。"
+   },
+   "source": "https://arunnersmind.com/move-with-us/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-cantor",
+   "cat": "art",
+   "title": {
+    "en": "Stanford art museum",
+    "zh": "斯坦福艺术博物馆"
+   },
+   "place": "Cantor Arts Center",
+   "addr": "328 Lomita Dr, Stanford",
+   "dates": [],
+   "spots": [
+    {
+     "addr": "328 Lomita Dr, Stanford",
+     "lat": 37.433,
+     "lng": -122.1708
+    }
+   ],
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Big art museum with a Rodin sculpture garden. Always free.",
+    "zh": "很大的艺术馆，还有罗丹雕塑园，一直免费。"
+   },
+   "catch": {
+    "en": "It is not open every day. Check the hours before you go. Parking is free on weekends.",
+    "zh": "不是每天都开，去之前先看时间。周末停车免费。"
+   },
+   "tip": {
+    "en": "Check the hours first",
+    "zh": "先看开放时间"
+   },
+   "how": "walkin",
+   "url": "https://museum.stanford.edu/",
+   "art": "museum",
+   "tint": "cream",
+   "steps": [
+    {
+     "en": "Open the museum page and check it is open that day.",
+     "zh": "打开官网，看当天开不开门。"
+    },
+    {
+     "en": "No ticket needed to visit on your own.",
+     "zh": "自己去参观不用买票。"
+    },
+    {
+     "en": "Go to Lomita Drive at Museum Way on the Stanford campus.",
+     "zh": "去斯坦福校园的 Lomita Drive 和 Museum Way 路口。"
+    }
+   ],
+   "guess": true,
+   "source": "https://museum.stanford.edu/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "pen-history",
+   "cat": "art",
+   "title": {
+    "en": "Free museum Friday",
+    "zh": "免费博物馆星期五"
+   },
+   "place": "San Mateo County History Museum",
+   "addr": "2200 Broadway, Redwood City",
+   "dates": [
+    "2027-01-01",
+    "2027-02-05"
+   ],
+   "start": "10:00",
+   "end": "16:00",
+   "lat": 37.4869,
+   "lng": -122.2296,
+   "worth": 8,
+   "free": "free",
+   "what": {
+    "en": "Local history in an old courthouse. Free on the first Friday of each month.",
+    "zh": "老法院里的本地历史馆，每月第一个星期五免费。"
+   },
+   "catch": {
+    "en": "January 1 is a holiday. Call before you go that day.",
+    "zh": "1月1日是节日，当天去之前先打电话。"
+   },
+   "tip": {
+    "en": "Call first on Jan 1",
+    "zh": "1月1日先打电话"
+   },
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
+   "source": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
+   "checked": "2026-12-28",
+   "art": "painting",
+   "tint": "sun",
+   "steps": [
+    {
+     "en": "Going on January 1? Call the museum first, because it is a holiday.",
+     "zh": "1月1日去的话，先打电话确认，因为是节日。"
+    },
+    {
+     "en": "Go between 10 AM and 4 PM. No ticket is needed.",
+     "zh": "上午10点到下午4点之间去，不用票。"
+    },
+    {
+     "en": "Tell the front desk you are here for the free Friday.",
+     "zh": "告诉前台你来参加免费星期五。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free First Friday.",
+    "zh": "你好，我来参加免费星期五。"
+   },
+   "guess": true
   }
  ]
 }
