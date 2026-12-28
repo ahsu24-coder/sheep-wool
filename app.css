@@ -131,3 +131,4 @@ input,textarea{font:600 18px -apple-system,Inter,system-ui,sans-serif;width:100%
 
 .how2{margin:20px 0 14px}.how2 h3{font:800 19px/1.2 var(--r);margin-bottom:10px}.how2 ol{list-style:none;counter-reset:s;margin:0;padding:0}.how2 li{counter-increment:s;display:flex;gap:12px;padding:0 0 14px;position:relative}.how2 li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--mint);color:var(--mintink);font:800 15px/28px var(--r);text-align:center;z-index:1}.how2 li:not(:last-child)::after{content:'';position:absolute;inset:28px auto 0 13px;width:2px;background:var(--mint)}.how2 li span{font-size:17px;line-height:1.4;padding-top:2px}.how2 .fine{margin:0}
 .say{background:var(--mint);color:var(--mintink);border-radius:18px;padding:14px 16px;margin:14px 0}.say small{display:block;font-size:14px}.say p{font:800 21px/1.3 var(--r);margin:4px 0}
+.stick{z-index:3}

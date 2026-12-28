@@ -49,7 +49,7 @@ const fmt=(s,o)=>new Intl.DateTimeFormat(loc(),{timeZone:'UTC',...o}).format(new
 const clock=t=>{let[h,m]=t.split(':').map(Number);if(h===23&&m===59){h=24;m=0}return zh()?`${h}:${String(m).padStart(2,'0')}`:`${h%12||12}${m?':'+String(m).padStart(2,'0'):''} ${h>=12&&h<24?'PM':'AM'}`};
 const dayName=x=>x.in===0?T().today:x.in===1?T().tom:fmt(x.next,{weekday:'short',month:'short',day:'numeric'});
 const miles=x=>{if(x.lat==null)return null;const r=Math.PI/180,a=Math.sin((x.lat-S.p.lat)*r/2)**2+Math.cos(x.lat*r)*Math.cos(S.p.lat*r)*Math.sin((x.lng-S.p.lng)*r/2)**2;return 7918*Math.asin(Math.sqrt(a))};
-const dist=x=>{if(x.mi==null)return'';const m=x.mi<10?x.mi.toFixed(1):Math.round(x.mi),w=Math.max(1,Math.round(x.mi*25));return`${T().mi(m)}${w<=35?' · '+T().walk(w):''}`},far1=x=>x.mi==null?'':T().mi(x.mi<10?x.mi.toFixed(1):Math.round(x.mi));
+const dist=x=>{if(x.mi==null)return'';if(x.tba)return T().tba+' · '+T().tbaS;const m=x.mi<10?x.mi.toFixed(1):Math.round(x.mi),w=Math.max(1,Math.round(x.mi*25));return`${T().mi(m)}${w<=35?' · '+T().walk(w):''}`},far1=x=>x.mi==null?'':x.tba?T().tba:T().mi(x.mi<10?x.mi.toFixed(1):Math.round(x.mi));
 function ready(){
   if(!feed)return[];const n=now(),t0=dn(n.d);
   return feed.items.map(x=>{const ds=(x.dates||[]).filter(d=>d>n.d||(d===n.d&&(x.end||x.start||'23:59')>n.t));
@@ -95,7 +95,7 @@ const gptB=c=>`<a class="btn ${c}" data-a="gpt" href="https://chatgpt.com/?hints
 const gpt=()=>`<div class="ask"><p class="r">${T().gptH}</p><p>${T().gptS}</p><div class="row">${gptB('go')}</div></div>`;
 function results(){
   const t=T(),t0=dn(now().d),q0=terms(),we=week();
-  let xs=pool().filter(x=>inCat(x,F.cat)&&(!F.only||x.free==='free')&&(F.far==='999'||(x.mi!=null&&x.mi<=+F.far))&&(!q0.length||hit(x,q0)));
+  let xs=pool().filter(x=>inCat(x,F.cat)&&(!F.only||x.free==='free')&&(F.far==='999'||(x.mi!=null&&!x.tba&&x.mi<=+F.far))&&(!q0.length||hit(x,q0)));
   if(F.day!=='any')xs=xs.map(x=>{const d=x.ds.find(v=>F.day==='we'?we.includes(v):v===F.day);return d?{...x,next:d,in:dn(d)-t0}:null}).filter(Boolean);
   return`<div class="sh res"><h2>${t.count(xs.length)}</h2><button class="txt" data-a="clear">${t.clear}</button></div>${xs.length?`<div class="grid">${xs.map(card).join('')}</div>`:F.q.trim()?`<p class="stamp">${t.noneQ}</p>`:empty(t.none,t.noneS,'clear',t.clear)}${F.q.trim()?gpt():''}`;
 }
@@ -158,7 +158,7 @@ item(o){
   const x=get(o.id),t=T();if(!x)return null;const how=own(t.how,x.how)?x.how:'walkin',dt=x.next?x.next.replaceAll('-',''):'',tm=v=>dt+'T'+v.replace(':','')+'00',end=x.end||(x.start?String(Math.min(23,+x.start.slice(0,2)+1)).padStart(2,'0')+x.start.slice(2):'');
   const to=q(x.place+', '+(x.addr||'')),map=`https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=${to}`,a=(i,h,l)=>`<a href="${h}" target="_blank" rel="noopener">${ic(i)}${l}</a>`;
   const more=x.ds.filter(d=>d!==x.next).slice(0,4).map(d=>esc(fmt(d,{month:'short',day:'numeric'}))).join(zh()?'、':', ');
-  const quick=[x.mi!=null&&how!=='walkin'&&a('dir',map,t.dir),x.mi!=null&&a('car',`https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]=${+x.lat}&dropoff[longitude]=${+x.lng}&dropoff[nickname]=${q(x.place)}`,t.uber),dt&&x.start&&a('cal',`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(L(x.title))}&dates=${tm(x.start)}/${tm(end)}&ctz=${q(feed.tz)}&location=${to}&details=${q(x.url)}`,t.cal)].filter(Boolean).join('');
+  const quick=[x.mi!=null&&!x.tba&&how!=='walkin'&&a('dir',map,t.dir),x.mi!=null&&!x.tba&&a('car',`https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]=${+x.lat}&dropoff[longitude]=${+x.lng}&dropoff[nickname]=${q(x.place)}`,t.uber),dt&&x.start&&a('cal',`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(L(x.title))}&dates=${tm(x.start)}/${tm(end)}&ctz=${q(feed.tz)}&location=${to}&details=${q(x.url)}`,t.cal)].filter(Boolean).join('');
   const day=x.wt?esc(L(x.wt)):x.next?(x.in===0?t.today:x.in===1?t.tom:esc(fmt(x.next,{weekday:'short',month:'short',day:'numeric'}))):t.anyT,hrs=x.next&&x.start?clock(x.start)+(x.end?t.to+clock(x.end):''):'',m=dist(x).split(' · ');
   const cell=(b,s)=>`<div><b>${b}</b><span>${s}</span></div>`,go=how==='walkin'&&!x.wt&&x.mi!=null;
   return wrap(`<h2>${esc(L(x.title))}</h2><p class="at">${logo(x)}${esc(x.place)}</p><div class="facts">${cell(day,hrs||(x.next?'':t.anyS))}${x.mi!=null?cell(m[0],m[1]||t.awayS):''}${+x.worth?cell('$'+ +x.worth,t.worthS):''}</div>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:32:00-08:00",
+ "updated": "2026-12-28T16:02:00-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -4675,6 +4675,1081 @@
     "zh": "你好，我来参加免费星期五。"
    },
    "guess": true
+  },
+  {
+   "id": "lu-yogamatcha",
+   "cat": "yoga",
+   "title": {
+    "en": "Free yoga + matcha",
+    "zh": "免费瑜伽和抹茶"
+   },
+   "place": "Alta Yoga + Matcha",
+   "addr": "San Francisco. They email the address.",
+   "dates": [
+    "2027-01-03"
+   ],
+   "start": "09:00",
+   "end": "18:00",
+   "worth": 40,
+   "free": "free",
+   "what": {
+    "en": "A 45-minute yoga class with matcha or coffee and light bites.",
+    "zh": "45分钟瑜伽课，送抹茶或咖啡，还有小点心。"
+   },
+   "catch": {
+    "en": "They must approve you. Alta is a research company and will talk about paid studies. You can say no. The place is not announced yet.",
+    "zh": "要等批准。Alta 是研究公司，会介绍有偿研究，可以拒绝。地点还没公布。"
+   },
+   "tip": {
+    "en": "They must approve you",
+    "zh": "要等批准"
+   },
+   "how": "luma",
+   "url": "https://luma.com/nf9dxthd",
+   "source": "https://luma.com/nf9dxthd",
+   "checked": "2026-12-28",
+   "art": "lotus",
+   "tint": "mint",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Request to Join and pick a time. The 11:00 AM class is full.",
+     "zh": "点 Request to Join（申请参加），选时间。11:00 的课已满。"
+    },
+    {
+     "en": "Wait for the email. It should give you the address.",
+     "zh": "等邮件，里面应该会写地址。"
+    },
+    {
+     "en": "Wear comfortable clothes. Ask if you need your own mat.",
+     "zh": "穿舒服的衣服，问一下要不要自带瑜伽垫。"
+    },
+    {
+     "en": "If they ask you to join a study, you can say no.",
+     "zh": "如果邀请你参加研究，可以拒绝。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.7749,
+   "lng": -122.4194,
+   "guess": true,
+   "tba": true
+  },
+  {
+   "id": "lu-stitch",
+   "cat": "fun",
+   "title": {
+    "en": "Sunday knitting circle",
+    "zh": "周日编织小组"
+   },
+   "place": "Better Half Coffee",
+   "addr": "1448 Pacific Ave, San Francisco",
+   "dates": [
+    "2027-01-03"
+   ],
+   "start": "13:00",
+   "end": "15:00",
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Knit or crochet with neighbors. Beginners are welcome.",
+    "zh": "和邻居一起织毛线，新手也欢迎。"
+   },
+   "catch": {
+    "en": "5 spots were left on December 28. Bring your own yarn. Coffee costs money.",
+    "zh": "12月28日还剩5个名额。自己带毛线，咖啡要付钱。"
+   },
+   "tip": {
+    "en": "Bring your own yarn",
+    "zh": "自带毛线"
+   },
+   "how": "luma",
+   "url": "https://luma.com/65rp4xzb",
+   "source": "https://luma.com/65rp4xzb",
+   "checked": "2026-12-28",
+   "art": "basket",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Register. Type your name and email. Pick the $0 ticket.",
+     "zh": "点 Register（报名），填姓名和邮箱，选 $0 的票。"
+    },
+    {
+     "en": "Bring yarn and a hook or needles.",
+     "zh": "带毛线和钩针或棒针。"
+    },
+    {
+     "en": "Buy a coffee only if you want one.",
+     "zh": "咖啡想喝再买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the stitching group? It is my first time.",
+    "zh": "你好，这里是编织小组吗？我第一次来。"
+   },
+   "lat": 37.7956,
+   "lng": -122.4191
+  },
+  {
+   "id": "lu-tarot",
+   "cat": "fun",
+   "title": {
+    "en": "Moodboards + tarot",
+    "zh": "愿望拼贴和塔罗"
+   },
+   "place": "Apollo Innovation Commons",
+   "addr": "870 Market St, Suite 900, San Francisco",
+   "dates": [
+    "2026-12-31"
+   ],
+   "start": "13:00",
+   "end": "15:00",
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Make a picture board for 2027 and get your tarot year card.",
+    "zh": "做2027愿望拼贴，看你的年度塔罗牌。"
+   },
+   "catch": {
+    "en": "They ask for your date of birth for the card. You do not have to share it.",
+    "zh": "塔罗牌要用生日，不想给可以不给。"
+   },
+   "tip": {
+    "en": "Bring printed pictures",
+    "zh": "带打印的图片"
+   },
+   "how": "luma",
+   "url": "https://luma.com/qeik3575",
+   "source": "https://luma.com/qeik3575",
+   "checked": "2026-12-28",
+   "art": "sparkles",
+   "tint": "navy",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Register. Type your name and email. Pick the $0 ticket.",
+     "zh": "点 Register（报名），填姓名和邮箱，选 $0 的票。"
+    },
+    {
+     "en": "Print some pictures you like, or make the board on your phone or laptop.",
+     "zh": "打印几张喜欢的图片，或用手机、电脑做。"
+    },
+    {
+     "en": "Go to Suite 900. You may bring a friend.",
+     "zh": "去900室，可以带朋友。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.785,
+   "lng": -122.4071
+  },
+  {
+   "id": "lu-innout",
+   "cat": "workout",
+   "title": {
+    "en": "1-mile run, then burgers",
+    "zh": "跑1英里，再吃汉堡"
+   },
+   "place": "In-N-Out Friends Run Club",
+   "addr": "372 Gellert Blvd, Daly City",
+   "dates": [
+    "2027-01-06"
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Very easy run and new friends. They do it every first Wednesday.",
+    "zh": "很轻松的跑步，认识新朋友，每月第一个周三都有。"
+   },
+   "catch": {
+    "en": "The run is free. The page does not say who pays for burgers, so plan to buy your own.",
+    "zh": "跑步免费。页面没写汉堡谁付钱，准备自己买。"
+   },
+   "tip": {
+    "en": "Plan to buy your burger",
+    "zh": "汉堡可能要自己买"
+   },
+   "how": "luma",
+   "url": "https://luma.com/ae3oa4t3",
+   "source": "https://luma.com/ae3oa4t3",
+   "checked": "2026-12-28",
+   "art": "burger",
+   "tint": "sun",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Register. Type your name and email. Pick the $0 ticket.",
+     "zh": "点 Register（报名），填姓名和邮箱，选 $0 的票。"
+    },
+    {
+     "en": "Come at 6 PM. The run starts at 6:30.",
+     "zh": "6点到，6:30开始跑。"
+    },
+    {
+     "en": "Wear running shoes. Walking is fine too.",
+     "zh": "穿跑鞋，用走的也可以。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.6658,
+   "lng": -122.4694
+  },
+  {
+   "id": "lu-gallery",
+   "cat": "art",
+   "title": {
+    "en": "Gallery opening night",
+    "zh": "画廊开幕夜"
+   },
+   "place": "No Destination Gallery",
+   "addr": "818 Hyde St, San Francisco",
+   "dates": [
+    "2027-01-07"
+   ],
+   "start": "18:00",
+   "end": "21:00",
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Photos from a van trip across the US, with music.",
+    "zh": "一趟穿越美国的房车旅行照片，还有音乐。"
+   },
+   "catch": {
+    "en": "Luma says 5 PM, but the text says 6 PM. Go after 6.",
+    "zh": "Luma 写5点，正文写6点，6点后去。"
+   },
+   "tip": {
+    "en": "Go after 6 PM",
+    "zh": "6点后去"
+   },
+   "how": "luma",
+   "url": "https://luma.com/mbfkyya6",
+   "source": "https://luma.com/mbfkyya6",
+   "checked": "2026-12-28",
+   "art": "painting",
+   "tint": "teal",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Register. Type your name and email. Pick the $0 ticket.",
+     "zh": "点 Register（报名），填姓名和邮箱，选 $0 的票。"
+    },
+    {
+     "en": "Go after 6 PM to 818 Hyde St.",
+     "zh": "6点后去 818 Hyde St。"
+    },
+    {
+     "en": "Walk in and look around. You do not have to buy.",
+     "zh": "进去随便看，不用买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.7885,
+   "lng": -122.4167
+  },
+  {
+   "id": "lu-girlsrun",
+   "cat": "workout",
+   "title": {
+    "en": "Girls-only morning run",
+    "zh": "女生晨跑"
+   },
+   "place": "No BFs Allowed Run",
+   "addr": "924 Mason St, San Francisco",
+   "dates": [
+    "2027-01-08"
+   ],
+   "start": "07:30",
+   "end": "08:30",
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Flat 2-mile run at Crissy Field. Walking breaks are fine.",
+    "zh": "在 Crissy Field 平路跑2英里，中途可以走。"
+   },
+   "catch": {
+    "en": "Girls only. It is every other Friday.",
+    "zh": "只限女生，每两周的周五一次。"
+   },
+   "tip": {
+    "en": "Girls only",
+    "zh": "只限女生"
+   },
+   "how": "luma",
+   "url": "https://luma.com/nok56oca",
+   "source": "https://luma.com/nok56oca",
+   "checked": "2026-12-28",
+   "art": "run",
+   "tint": "pink",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Register. Type your name and email. Pick the $0 ticket.",
+     "zh": "点 Register（报名），填姓名和邮箱，选 $0 的票。"
+    },
+    {
+     "en": "Meet at the Movement gym before 7:30 AM.",
+     "zh": "早上7:30前在 Movement 健身房集合。"
+    },
+    {
+     "en": "Wear a warm layer. It is cold by the water.",
+     "zh": "穿暖一点，海边很冷。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the girls’ run? It is my first time.",
+    "zh": "你好，这里是女生晨跑吗？我第一次来。"
+   },
+   "lat": 37.8042,
+   "lng": -122.4682
+  },
+  {
+   "id": "lu-inthemix",
+   "cat": "fun",
+   "title": {
+    "en": "Live music and dance night",
+    "zh": "现场音乐和舞蹈夜"
+   },
+   "place": "The Faight Collective",
+   "addr": "475 Haight St, San Francisco",
+   "dates": [
+    "2027-01-08"
+   ],
+   "start": "17:00",
+   "end": "20:00",
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Bands, singers, dancers and a DJ, plus a small gallery.",
+    "zh": "乐队、歌手、舞者和 DJ，还有小展厅。"
+   },
+   "catch": {
+    "en": "They must approve you. Doors close at 5:15 PM. If you miss it and do not cancel, they will not let you come again.",
+    "zh": "要等批准。5:15 关门。不来又不取消，以后就不能参加。"
+   },
+   "tip": {
+    "en": "Doors close at 5:15 PM",
+    "zh": "5:15 关门"
+   },
+   "how": "luma",
+   "url": "https://luma.com/INTHEMIX",
+   "source": "https://luma.com/INTHEMIX",
+   "checked": "2026-12-28",
+   "art": "disco",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Request to Join. Type your name and email.",
+     "zh": "点 Request to Join（申请参加），填姓名和邮箱。"
+    },
+    {
+     "en": "Wait for the approval email. Only go if they say yes.",
+     "zh": "等批准邮件，批准了再去。"
+    },
+    {
+     "en": "Be there at 5 PM. The door closes at 5:15.",
+     "zh": "5点准时到，5:15 关门。"
+    },
+    {
+     "en": "Cannot go? Open Luma and cancel.",
+     "zh": "不能去的话，在 Luma 上取消。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.772,
+   "lng": -122.43
+  },
+  {
+   "id": "lu-citywalk",
+   "cat": "workout",
+   "title": {
+    "en": "Morning walk or run + bites",
+    "zh": "晨走或晨跑，送点心"
+   },
+   "place": "Stifel + MBC BioLabs",
+   "addr": "52 Post St, San Francisco",
+   "dates": [
+    "2027-01-13"
+   ],
+   "start": "07:30",
+   "end": "09:30",
+   "worth": 12,
+   "free": "free",
+   "what": {
+    "en": "Walk 2 to 3 miles or run 4 to 5, past Chinatown and the bay. Coffee and bites after.",
+    "zh": "走2到3英里或跑4到5英里，经过唐人街和海边，之后有咖啡点心。"
+   },
+   "catch": {
+    "en": "Run by a bank and a biotech lab. Many guests work in health companies, but locals are welcome.",
+    "zh": "由银行和生物实验室主办，很多人是医疗行业的，本地人也欢迎。"
+   },
+   "tip": {
+    "en": "Locals are welcome",
+    "zh": "本地人也欢迎"
+   },
+   "how": "luma",
+   "url": "https://luma.com/mbc-v6v3",
+   "source": "https://luma.com/mbc-v6v3",
+   "checked": "2026-12-28",
+   "art": "shoes",
+   "tint": "mint",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Register. Type your name and email. Pick the $0 ticket.",
+     "zh": "点 Register（报名），填姓名和邮箱，选 $0 的票。"
+    },
+    {
+     "en": "Come to 52 Post St before 7:30 AM. You can leave your bag there.",
+     "zh": "7:30前到 52 Post St，可以存包。"
+    },
+    {
+     "en": "Tell them if you want the walk or the run.",
+     "zh": "告诉他们你想走还是跑。"
+    },
+    {
+     "en": "Stay for coffee and bites at the end.",
+     "zh": "结束后留下来喝咖啡吃点心。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the walk, please.",
+    "zh": "你好，我来参加健走。"
+   },
+   "lat": 37.7892,
+   "lng": -122.4031
+  },
+  {
+   "id": "lu-sunrise",
+   "cat": "workout",
+   "title": {
+    "en": "Sunrise run + iced coffee",
+    "zh": "日出跑，送冰咖啡"
+   },
+   "place": "Lume Health",
+   "addr": "Bay Front Park, San Francisco",
+   "dates": [
+    "2027-01-14"
+   ],
+   "start": "07:00",
+   "end": "08:00",
+   "worth": 12,
+   "free": "free",
+   "what": {
+    "en": "Easy 3-mile run by the water, with free iced coffee and snacks.",
+    "zh": "水边轻松跑3英里，送冰咖啡和零食。"
+   },
+   "catch": {
+    "en": "Choose the Standard ticket. The cortisol test costs $40 or more.",
+    "zh": "选 Standard 票，皮质醇检测要 $40 以上。"
+   },
+   "tip": {
+    "en": "Skip the paid test",
+    "zh": "不要选付费检测"
+   },
+   "how": "luma",
+   "url": "https://luma.com/1y31rgfq",
+   "source": "https://luma.com/1y31rgfq",
+   "checked": "2026-12-28",
+   "art": "sunset",
+   "tint": "tomato",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Pick Standard, which is $0. Do not pick Cortisol Tests.",
+     "zh": "选 Standard（$0），不要选 Cortisol Tests。"
+    },
+    {
+     "en": "Meet at Bay Front Park at 7 AM. Wear a warm layer.",
+     "zh": "早上7点在 Bay Front Park 集合，穿暖一点。"
+    },
+    {
+     "en": "You can run less than 3 miles.",
+     "zh": "不用跑满3英里。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.7692,
+   "lng": -122.3857
+  },
+  {
+   "id": "lu-vision",
+   "cat": "fun",
+   "title": {
+    "en": "Make a 2027 vision board",
+    "zh": "做2027愿景板"
+   },
+   "place": "The Yard Coffee",
+   "addr": "1018 Main St, Redwood City",
+   "dates": [
+    "2027-01-16"
+   ],
+   "start": "11:00",
+   "end": "14:00",
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Cut, paste and plan your year. They bring the worksheets.",
+    "zh": "剪贴拼图，计划新的一年，材料由主办方准备。"
+   },
+   "catch": {
+    "en": "3 spots were left on December 28, and they must approve you. Coffee costs money.",
+    "zh": "12月28日还剩3个名额，要等批准。咖啡要付钱。"
+   },
+   "tip": {
+    "en": "Only 3 spots left",
+    "zh": "只剩3个名额"
+   },
+   "how": "luma",
+   "url": "https://luma.com/6lbo8dex",
+   "source": "https://luma.com/6lbo8dex",
+   "checked": "2026-12-28",
+   "art": "palette",
+   "tint": "sun",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Request to Join. Type your name and email.",
+     "zh": "点 Request to Join（申请参加），填姓名和邮箱。"
+    },
+    {
+     "en": "Wait for the approval email. Only go if they say yes.",
+     "zh": "等批准邮件，批准了再去。"
+    },
+    {
+     "en": "Bring old magazines if you have some.",
+     "zh": "有旧杂志就带上。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.4836,
+   "lng": -122.2264
+  },
+  {
+   "id": "lu-mocha",
+   "cat": "food",
+   "title": {
+    "en": "Pizza, coffee and snacks",
+    "zh": "披萨、咖啡和零食"
+   },
+   "place": "Aayu Mocha Monday",
+   "addr": "201 Spear St, San Francisco",
+   "dates": [
+    "2027-01-18"
+   ],
+   "start": "18:00",
+   "end": "21:00",
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Taste date and chocolate bites, with coffee and pizza. Take a mini one home.",
+    "zh": "试吃椰枣巧克力球，有咖啡和披萨，还能带一份小的回家。"
+   },
+   "catch": {
+    "en": "They must approve you. Many guests work in tech.",
+    "zh": "要等批准，很多客人是科技行业的。"
+   },
+   "tip": {
+    "en": "They must approve you",
+    "zh": "要等批准"
+   },
+   "how": "luma",
+   "url": "https://luma.com/0lzi6xwn",
+   "source": "https://luma.com/0lzi6xwn",
+   "checked": "2026-12-28",
+   "art": "cookie",
+   "tint": "cream",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Request to Join. Type your name and email.",
+     "zh": "点 Request to Join（申请参加），填姓名和邮箱。"
+    },
+    {
+     "en": "Wait for the approval email. Only go if they say yes.",
+     "zh": "等批准邮件，批准了再去。"
+    },
+    {
+     "en": "The email gives you the exact spot.",
+     "zh": "邮件里会写具体地点。"
+    },
+    {
+     "en": "Has dates, nuts and chocolate. Ask if you have an allergy.",
+     "zh": "有椰枣、坚果和巧克力，过敏的话先问。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Luma. Is this the right place?",
+    "zh": "你好，我在 Luma 上报名了，是这里吗？"
+   },
+   "lat": 37.7915,
+   "lng": -122.3921
+  },
+  {
+   "id": "pf-castro",
+   "cat": "art",
+   "title": {
+    "en": "First Friday art walk",
+    "zh": "周五画廊漫步"
+   },
+   "place": "Castro Art Walk",
+   "addr": "2324 Market St, San Francisco",
+   "dates": [
+    "2027-01-01"
+   ],
+   "start": "17:00",
+   "end": "20:00",
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Walk between Castro galleries and shops on your own.",
+    "zh": "自己逛 Castro 的画廊和小店。"
+   },
+   "catch": {
+    "en": "It is New Year’s Day, so some shops may be closed.",
+    "zh": "当天是元旦，有些店可能不开。"
+   },
+   "tip": {
+    "en": "Some shops may be closed",
+    "zh": "有些店可能不开"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/mTtjRMnDbE6mhQlduHBR",
+   "source": "https://partiful.com/e/mTtjRMnDbE6mhQlduHBR",
+   "checked": "2026-12-28",
+   "art": "palette",
+   "tint": "pink",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap RSVP, then type your name, phone number and the code they text you.",
+     "zh": "点 RSVP（报名），填名字、手机号和短信验证码。"
+    },
+    {
+     "en": "Start at Art House SF, 2324 Market St, Suite B.",
+     "zh": "从 Art House SF（2324 Market St, B）开始。"
+    },
+    {
+     "en": "Go in and look. You do not have to buy.",
+     "zh": "进去随便看，不用买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this part of the Art Walk?",
+    "zh": "你好，这里是 Art Walk 的一站吗？"
+   },
+   "lat": 37.7637,
+   "lng": -122.4335
+  },
+  {
+   "id": "pf-ybcaparty",
+   "cat": "art",
+   "title": {
+    "en": "Art Week opening party",
+    "zh": "艺术周开幕派对"
+   },
+   "place": "Yerba Buena Center for the Arts",
+   "addr": "701 Mission St, San Francisco",
+   "dates": [
+    "2027-01-16"
+   ],
+   "start": "17:00",
+   "end": "21:00",
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "A big party for art week. The galleries stay free until January 24.",
+    "zh": "艺术周大派对，展厅免费到1月24日。"
+   },
+   "catch": {
+    "en": "Free only if you RSVP. The page does not say if there is food.",
+    "zh": "要报名才免费，页面没写有没有吃的。"
+   },
+   "tip": {
+    "en": "RSVP to get in free",
+    "zh": "报名才免费"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/7XNSVOusQYpNDOV4MfOU",
+   "source": "https://partiful.com/e/7XNSVOusQYpNDOV4MfOU",
+   "checked": "2026-12-28",
+   "art": "party",
+   "tint": "navy",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap RSVP, then type your name, phone number and the code they text you.",
+     "zh": "点 RSVP（报名），填名字、手机号和短信验证码。"
+    },
+    {
+     "en": "Go to 701 Mission St after 5 PM and show your RSVP.",
+     "zh": "5点后去 701 Mission St，出示报名。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Partiful. Is this the right place?",
+    "zh": "你好，我在 Partiful 上报名了，是这里吗？"
+   },
+   "lat": 37.7857,
+   "lng": -122.401
+  },
+  {
+   "id": "pf-doodle",
+   "cat": "fun",
+   "title": {
+    "en": "Drawing night",
+    "zh": "画画之夜"
+   },
+   "place": "SF Doodle Club",
+   "addr": "620 Treat Ave, San Francisco",
+   "dates": [
+    "2027-01-20",
+    "2027-02-03"
+   ],
+   "start": "18:00",
+   "end": "21:00",
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "Draw with others at Southern Pacific Brewing. All levels.",
+    "zh": "在 Southern Pacific 酒馆和大家一起画画，不限水平。"
+   },
+   "catch": {
+    "en": "21 or older. Bring your own paper and pens. They like it if you buy a drink or food.",
+    "zh": "需满21岁，自带纸笔。希望你点杯饮料或吃的。"
+   },
+   "tip": {
+    "en": "21+, bring your own pens",
+    "zh": "21岁以上，自带笔"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/Gge22RPRo0u17QjwmpOp",
+   "source": "https://partiful.com/e/Gge22RPRo0u17QjwmpOp",
+   "checked": "2026-12-28",
+   "art": "painting",
+   "tint": "cream",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap RSVP, then type your name, phone number and the code they text you.",
+     "zh": "点 RSVP（报名），填名字、手机号和短信验证码。"
+    },
+    {
+     "en": "Do it by January 19 for the January 20 night.",
+     "zh": "1月20日那场，1月19日前报名。"
+    },
+    {
+     "en": "Bring ID, paper and pens.",
+     "zh": "带身份证件、纸和笔。"
+    },
+    {
+     "en": "Look for the \"SF Doodle Club\" sign on a table.",
+     "zh": "找桌上写着“SF Doodle Club”的牌子。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the Doodle Club?",
+    "zh": "你好，这里是 Doodle Club 吗？"
+   },
+   "lat": 37.7601,
+   "lng": -122.414
+  },
+  {
+   "id": "pf-atrium",
+   "cat": "art",
+   "title": {
+    "en": "Art fair opening night",
+    "zh": "艺术博览会开幕夜"
+   },
+   "place": "Minnesota Street Project",
+   "addr": "1275 Minnesota St, San Francisco",
+   "dates": [
+    "2027-01-21"
+   ],
+   "start": "18:00",
+   "end": "21:00",
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Many galleries in one building. The fair runs until January 24.",
+    "zh": "一栋楼里很多画廊，展会到1月24日。"
+   },
+   "catch": {
+    "en": "Register to get in free.",
+    "zh": "要登记才免费。"
+   },
+   "tip": {
+    "en": "Register to get in free",
+    "zh": "登记才免费"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/D8QuDp301Ogrx8LkW2Ul",
+   "source": "https://partiful.com/e/D8QuDp301Ogrx8LkW2Ul",
+   "checked": "2026-12-28",
+   "art": "museum",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap RSVP, then type your name, phone number and the code they text you.",
+     "zh": "点 RSVP（报名），填名字、手机号和短信验证码。"
+    },
+    {
+     "en": "Check the page for a second link to register for the fair.",
+     "zh": "看页面上有没有另外的登记链接。"
+    },
+    {
+     "en": "Show your sign-up at the door.",
+     "zh": "在门口出示登记。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Partiful. Is this the right place?",
+    "zh": "你好，我在 Partiful 上报名了，是这里吗？"
+   },
+   "lat": 37.7543,
+   "lng": -122.3893,
+   "guess": true
+  },
+  {
+   "id": "pf-lny",
+   "cat": "fun",
+   "title": {
+    "en": "Lunar New Year parade + market",
+    "zh": "春节游行和夜市"
+   },
+   "place": "Balboa Street",
+   "addr": "Balboa St, Richmond District, San Francisco",
+   "dates": [
+    "2027-01-23"
+   ],
+   "start": "15:00",
+   "end": "20:00",
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Parade at 4:30 PM, magic show at 6:30, and a night market.",
+    "zh": "4:30 游行，6:30 魔术表演，还有夜市。"
+   },
+   "catch": {
+    "en": "Free to enter. Food costs money.",
+    "zh": "免费进场，吃的要付钱。"
+   },
+   "tip": {
+    "en": "Food costs money",
+    "zh": "吃的要付钱"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/Na2koCQ6jaHw1x3YLcVX",
+   "source": "https://partiful.com/e/Na2koCQ6jaHw1x3YLcVX",
+   "checked": "2026-12-28",
+   "art": "party",
+   "tint": "tomato",
+   "steps": [
+    {
+     "en": "You can just go. Tap the green button to RSVP if you want updates.",
+     "zh": "可以直接去。想收通知就点绿色按钮报名。"
+    },
+    {
+     "en": "Be on Balboa Street by 4:15 PM for a good spot. The parade is 4:30 to 5:30.",
+     "zh": "4:15 前到 Balboa Street 占个好位置，游行 4:30 到 5:30。"
+    },
+    {
+     "en": "Eat first, or bring money for the food stalls.",
+     "zh": "先吃饭，或者带钱买小吃。"
+    }
+   ],
+   "say": {
+    "en": "Hi, where does the parade start?",
+    "zh": "你好，游行从哪里开始？"
+   },
+   "lat": 37.7759,
+   "lng": -122.4975
+  },
+  {
+   "id": "pf-flower",
+   "cat": "fun",
+   "title": {
+    "en": "New Year flower market",
+    "zh": "年宵花市"
+   },
+   "place": "Chinatown Flower Market Fair",
+   "addr": "Grant Ave & Clay St, San Francisco",
+   "dates": [
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "start": "10:00",
+   "end": "18:00",
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "More than 120 stalls with flowers, oranges and New Year candy.",
+    "zh": "120多个摊位，卖鲜花、柑橘和年糖。"
+   },
+   "catch": {
+    "en": "Free to look. Flowers and candy cost money.",
+    "zh": "逛免费，买花买糖要付钱。"
+   },
+   "tip": {
+    "en": "Free to look around",
+    "zh": "逛一逛免费"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/QVZfcIHuJc5AkDyCpDLE",
+   "source": "https://partiful.com/e/QVZfcIHuJc5AkDyCpDLE",
+   "checked": "2026-12-28",
+   "art": "flower",
+   "tint": "tomato",
+   "steps": [
+    {
+     "en": "You can just go. No ticket is needed.",
+     "zh": "直接去就行，不用票。"
+    },
+    {
+     "en": "Start at Grant Avenue and Clay Street, and walk to Broadway.",
+     "zh": "从 Grant Ave 和 Clay St 路口走到 Broadway。"
+    },
+    {
+     "en": "The green button opens the event page with the details.",
+     "zh": "绿色按钮会打开活动页面，看详情。"
+    }
+   ],
+   "say": {
+    "en": "Hi, how much is this?",
+    "zh": "你好，这个多少钱？"
+   },
+   "lat": 37.7945,
+   "lng": -122.4064
+  },
+  {
+   "id": "pf-vinyl",
+   "cat": "yoga",
+   "title": {
+    "en": "Yoga in a record store",
+    "zh": "唱片店里的瑜伽"
+   },
+   "place": "Up The Creek Records",
+   "addr": "2042 Mount Diablo Blvd, Walnut Creek",
+   "dates": [
+    "2027-01-31"
+   ],
+   "start": "13:00",
+   "end": "14:00",
+   "worth": 20,
+   "free": "donate",
+   "what": {
+    "en": "Easy yoga while a rock album plays on vinyl.",
+    "zh": "听着黑胶摇滚唱片做简单瑜伽。"
+   },
+   "catch": {
+    "en": "Pay what you can on Venmo. Only 15 spots. Bring your own mat.",
+    "zh": "用 Venmo 随意付款，只有15个名额，自带瑜伽垫。"
+   },
+   "tip": {
+    "en": "Pay what you can",
+    "zh": "随意付款"
+   },
+   "how": "partiful",
+   "url": "https://partiful.com/e/b3U1RNnlWl4pdRXHDlCz",
+   "source": "https://partiful.com/e/b3U1RNnlWl4pdRXHDlCz",
+   "checked": "2026-12-28",
+   "art": "lotus",
+   "tint": "navy",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Partiful.",
+     "zh": "点绿色按钮，打开 Partiful 活动页。"
+    },
+    {
+     "en": "Tap RSVP, then type your name, phone number and the code they text you.",
+     "zh": "点 RSVP（报名），填名字、手机号和短信验证码。"
+    },
+    {
+     "en": "Fill in the safety form linked on the page.",
+     "zh": "填页面上的安全表格。"
+    },
+    {
+     "en": "Bring your mat. Be there at least 5 minutes early, or they may give your spot away.",
+     "zh": "带瑜伽垫，至少提前5分钟到，不然名额会给别人。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up on Partiful. Is this the right place?",
+    "zh": "你好，我在 Partiful 上报名了，是这里吗？"
+   },
+   "lat": 37.897,
+   "lng": -122.0684
   }
  ]
 }
