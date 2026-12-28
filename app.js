@@ -73,9 +73,10 @@ const total=()=>live(S.wool).reduce((s,[,v])=>s+(+v.v||0),0);
 // ---- pieces
 const heart=id=>`<button class="ht" data-a="save" data-id="${esc(id)}" aria-pressed="${has(S.saved,id)}" aria-label="${T().save}">${ic('saved')}</button>`;
 const tint=x=>'t-'+(TINT.includes(x.tint)?x.tint:CATS[x.cat][1]),pic=n=>`<img src="art/${/^[a-z]+$/.test(n)?n:'gift'}.webp" alt="" width="256" height="256" decoding="async">`,art=x=>pic(x.art||CATS[x.cat][0]);
+const logo=x=>/^[a-z0-9-]+\.(png|svg)$/.test(x.logo)?`<img class="lg" src="logos/${x.logo}" alt="" decoding="async">`:'',who=x=>`<p class="who">${esc(x.place)}</p>`;
 const val=x=>+x.worth>=1?`<span class="val">${T().sv(+x.worth)}</span>`:'';
-const card=x=>`<article class="card"><div class="ph ${tint(x)}">${art(x)}${val(x)}</div><div class="tx"><h3><button class="open" data-a="open" data-id="${esc(x.id)}">${esc(L(x.title))}</button></h3><p>${[when(x),far1(x)].filter(Boolean).join(' · ')}</p><p class="tip">${esc(L(x.tip)||x.place)}</p></div>${heart(x.id)}</article>`;
-const mini=x=>`<article class="card mini"><div class="ph ${tint(x)}">${art(x)}</div><div class="tx"><h3><button class="open" data-a="open" data-id="${esc(x.id)}">${esc(L(x.title))}</button></h3><p>${esc(x.place)}</p></div></article>`;
+const card=x=>`<article class="card"><div class="ph ${tint(x)}">${art(x)}${logo(x)}${val(x)}</div><div class="tx"><h3><button class="open" data-a="open" data-id="${esc(x.id)}">${esc(L(x.title))}</button></h3>${who(x)}<p>${[when(x),far1(x)].filter(Boolean).join(' · ')}</p><p class="tip">${esc(L(x.tip)||T().noTip)}</p></div>${heart(x.id)}</article>`;
+const mini=x=>`<article class="card mini"><div class="ph ${tint(x)}">${art(x)}${logo(x)}</div><div class="tx"><h3><button class="open" data-a="open" data-id="${esc(x.id)}">${esc(L(x.title))}</button></h3>${who(x)}</div></article>`;
 const row=(k,h,xs,s,f)=>xs.length?`<section><div class="sh"><div><h2>${h}</h2>${s?`<p>${s}</p>`:''}</div>${k?`<button class="all" data-a="cat" data-v="${k}" aria-label="${T().all} ${h}">${ic('next')}</button>`:''}</div><div class="rail">${xs.map(f||card).join('')}</div></section>`:'';
 const empty=(h,s,a,b)=>`<div class="empty"><div class="puf">${sheep(0,1)}</div><p class="r">${h}</p><p>${s}</p>${a?`<button class="btn go" data-a="${a}">${b}</button>`:''}</div>`;
 const foot=()=>`<footer class="foot"><div class="seg" role="group" aria-label="Language / 语言"><button data-a="lang" data-v="en" aria-pressed="${!zh()}">English</button><button data-a="lang" data-v="zh" lang="zh-Hans" aria-pressed="${zh()}">简体中文</button></div><p>${T().foot}</p></footer>`;
@@ -85,11 +86,18 @@ const week=()=>{const t0=dn(now().d),wd=new Date(t0*864e5).getUTCDay();return(wd
 const pool=()=>{const skip={};for(const[,v]of live(S.hidden))skip[v.c]=(skip[v.c]||0)+1;
   const pts=x=>(x.in??0)*100+(x.mi??12)*(x.next?6:20)+(x.free==='buy'?400:0)-(likes().includes(x.cat)?60:0)+((skip[x.cat]||0)>=3?1000:0);
   return ready().filter(x=>!has(S.hidden,x.id)).sort((a,b)=>pts(a)-pts(b))};
+// Search over the checked list: every word must fit, filler words like "free" are ignored
+const terms=()=>F.q.toLowerCase().replace(/免费的?|附近的?/g,' ').split(/[\s,.!?，。]+/).filter(w=>w&&!/^(free|the|a|an|for|in|near|me|and|or|to|of|class|classes|places?)$/.test(w)).map(w=>w.length>3?w.replace(/s$/,''):w);
+const hit=(x,ws)=>{const h=[x.title.en,x.title.zh,x.place,L(x.what),x.what.en,x.what.zh,x.addr,WORDS.en.cats[x.cat],WORDS.zh.cats[x.cat],WORDS.en.cats[x.kind],WORDS.zh.cats[x.kind]].join(' ').toLowerCase();return ws.every(w=>h.includes(w))};
+// Web search costs nothing here: it opens ChatGPT with the question filled in. Only the zip code goes along, never the address
+const gptQ=()=>{const t=T();return t.gptQ(F.q.trim(),S.p.zip,likes().map(k=>t.cats[k]).filter(Boolean).join(zh()?'、':', '))};
+const gptB=c=>`<a class="btn ${c}" data-a="gpt" href="https://chatgpt.com/?hints=search&q=${q(gptQ())}" target="_blank" rel="noopener">${T().gptB}</a>`;
+const gpt=()=>`<div class="ask"><p class="r">${T().gptH}</p><p>${T().gptS}</p><div class="row">${gptB('go')}</div></div>`;
 function results(){
-  const t=T(),t0=dn(now().d),q0=F.q.trim().toLowerCase(),we=week();
-  let xs=pool().filter(x=>inCat(x,F.cat)&&(!F.only||x.free==='free')&&(F.far==='999'||(x.mi!=null&&x.mi<=+F.far))&&(!q0||[x.title.en,x.title.zh,x.place,x.what.en,x.what.zh,t.cats[x.cat],t.cats[x.kind]].join(' ').toLowerCase().includes(q0)));
+  const t=T(),t0=dn(now().d),q0=terms(),we=week();
+  let xs=pool().filter(x=>inCat(x,F.cat)&&(!F.only||x.free==='free')&&(F.far==='999'||(x.mi!=null&&x.mi<=+F.far))&&(!q0.length||hit(x,q0)));
   if(F.day!=='any')xs=xs.map(x=>{const d=x.ds.find(v=>F.day==='we'?we.includes(v):v===F.day);return d?{...x,next:d,in:dn(d)-t0}:null}).filter(Boolean);
-  return`<div class="sh res"><h2>${t.count(xs.length)}</h2><button class="txt" data-a="clear">${t.clear}</button></div>${xs.length?`<div class="grid">${xs.map(card).join('')}</div>`:empty(t.none,t.noneS,'clear',t.clear)}`;
+  return`<div class="sh res"><h2>${t.count(xs.length)}</h2><button class="txt" data-a="clear">${t.clear}</button></div>${xs.length?`<div class="grid">${xs.map(card).join('')}</div>`:F.q.trim()?`<p class="stamp">${t.noneQ}</p>`:empty(t.none,t.noneS,'clear',t.clear)}${F.q.trim()?gpt():''}`;
 }
 function home(){
   const t=T(),xs=pool(),near=xs.some(x=>x.mi!=null),dated=xs.filter(x=>x.next);
@@ -97,7 +105,7 @@ function home(){
   const rest=dated.filter(x=>x!==hero),n={},soon=rest.filter(x=>x.in<7&&(n[x.cat]=(n[x.cat]||0)+1)<=3).slice(0,8),left=rest.filter(x=>!soon.includes(x)),c=k=>left.filter(x=>x.cat===k),kind=k=>xs.filter(x=>x.kind===k);
   const past=live(S.saved).filter(([i,v])=>v.d&&v.t&&v.d<now().d).slice(0,1).map(([i,v])=>`<div class="ask"><p class="r">${t.went}</p><p>${esc(L(v.t))}</p><div class="row"><button class="btn go" data-a="went" data-id="${esc(i)}">${t.yes}</button><button class="btn" data-a="nope" data-id="${esc(i)}">${t.nope}</button></div></div>`).join('');
   const fd=found().filter(x=>!has(S.hidden,x.id)),active=[...c('yoga'),...c('workout')].sort((a,b)=>a.in-b.in);
-  return`${installCard()}${past}${near?'':noList()}${hero?`<article class="hero ${tint(hero)}"><div><small><img src="icon.svg" alt="">${t.pick}</small><h2><button class="open" data-a="open" data-id="${esc(hero.id)}">${esc(L(hero.title))}</button></h2><p>${[when(hero),far1(hero)].filter(Boolean).join('<br>')}</p><span class="btn">${t.look}</span></div>${art(hero)}</article>`:''}
+  return`${installCard()}${past}${near?'':noList()}${hero?`<article class="hero ${tint(hero)}"><div><small><img src="icon.svg" alt="">${t.pick}</small><h2><button class="open" data-a="open" data-id="${esc(hero.id)}">${esc(L(hero.title))}</button></h2>${who(hero)}<p class="wh">${[when(hero),far1(hero)].filter(Boolean).join('<br>')}</p><span class="btn">${t.look}</span></div>${art(hero)}</article>`:''}
 ${row('',t.found,fd,t.foundS)}${row('',t.soon,soon)}${row('trial',t.trialH,kind('trial'),t.trialS)}${row('app',t.appH,kind('app'),t.appS)}${row('food',t.foodH,c('food'))}${row('workout',t.moveH,active)}${row('fun',t.funH,c('fun'))}${row('art',t.artH,c('art'))}${row('bday',t.bday,xs.filter(x=>x.cat==='bday'),t.bdayS,mini)}
 ${note&&near?`<p class="stamp">${esc(note)}</p>`:''}<p class="stamp">${Date.now()-new Date(feed.updated)>1728e5?t.old:t.stamp(new Intl.DateTimeFormat(loc(),{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(feed.updated)))}</p>`;
 }
@@ -117,7 +125,7 @@ addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;if(feed)draw
 const installCard=()=>SITE&&!INST&&!noInst&&(IOS||bip)?`<div class="inst"><img src="icon.svg" alt=""><div><p class="r">${T().inst}</p><p>${IOS?T().instI:T().instA}</p>${bip?`<button class="btn go" data-a="install">${T().instB}</button>`:''}</div><button class="x" data-a="noinst" aria-label="${T().close}">${ic('x')}</button></div>`:'';
 function noList(){
   const t=T(),g=s=>`https://www.google.com/search?q=${q(s+' near '+S.p.zip+' this week')}`,a=(h,l)=>`<a class="btn" href="${h}" target="_blank" rel="noopener">${l}</a>`;
-  return`<div class="ask"><p class="r">${t.nz(esc(S.p.zip))}</p><p>${asking?t.asking:t.nzS} ${esc(note)}</p><div class="row">${sample&&!asking?`<button class="btn go" data-a="ask">${t.ask}</button>`:SITE?`<button class="btn go" data-a="reqz">${t.reqz}</button>`:''}${a('https://partiful.com/explore','Partiful')+a('https://luma.com/discover','Luma')+a(g('free food event'),t.cats.food)+a(g('free yoga or pilates class'),t.cats.yoga)}</div></div>`;
+  return`<div class="ask"><p class="r">${t.nz(esc(S.p.zip))}</p><p>${asking?t.asking:t.nzS} ${esc(note)}</p><div class="row">${sample&&!asking?`<button class="btn go" data-a="ask">${t.ask}</button>`:gptB('go')}${SITE?`<button class="btn" data-a="reqz">${t.reqz}</button>`:''}${a('https://partiful.com/explore','Partiful')+a('https://luma.com/discover','Luma')+a(g('free food event'),t.cats.food)+a(g('free yoga or pilates class'),t.cats.yoga)}</div></div>`;
 }
 function savedView(){
   const t=T(),xs=[...ready(),...found()].filter(x=>has(S.saved,x.id)).sort((a,b)=>(a.in??999)-(b.in??999));
@@ -151,7 +159,7 @@ item(o){
   const quick=[x.mi!=null&&how!=='walkin'&&a('dir',map,t.dir),x.mi!=null&&a('car',`https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]=${+x.lat}&dropoff[longitude]=${+x.lng}&dropoff[nickname]=${q(x.place)}`,t.uber),dt&&x.start&&a('cal',`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${q(L(x.title))}&dates=${tm(x.start)}/${tm(end)}&ctz=${q(feed.tz)}&location=${to}&details=${q(x.url)}`,t.cal)].filter(Boolean).join('');
   const day=x.wt?esc(L(x.wt)):x.next?(x.in===0?t.today:x.in===1?t.tom:esc(fmt(x.next,{weekday:'short',month:'short',day:'numeric'}))):t.anyT,hrs=x.next&&x.start?clock(x.start)+(x.end?t.to+clock(x.end):''):'',m=dist(x).split(' · ');
   const cell=(b,s)=>`<div><b>${b}</b><span>${s}</span></div>`,go=how==='walkin'&&!x.wt&&x.mi!=null;
-  return wrap(`<h2>${esc(L(x.title))}</h2><p class="at">${esc(x.place)}</p><div class="facts">${cell(day,hrs||(x.next?'':t.anyS))}${x.mi!=null?cell(m[0],m[1]||t.awayS):''}${+x.worth?cell('$'+ +x.worth,t.worthS):''}</div>
+  return wrap(`<h2>${esc(L(x.title))}</h2><p class="at">${logo(x)}${esc(x.place)}</p><div class="facts">${cell(day,hrs||(x.next?'':t.anyS))}${x.mi!=null?cell(m[0],m[1]||t.awayS):''}${+x.worth?cell('$'+ +x.worth,t.worthS):''}</div>
 ${x.wt?'':`<p class="lead">${esc(L(x.what))}</p>`}<div class="catch"><b>${t.catch}</b><p>${esc(L(x.catch))}</p></div>${x.addr?`<p class="addr">${ic('pin')}<span>${esc(x.addr)}${x.more&&x.mi!=null?`<small>${t.nearest}</small>`:''}${more?`<small>${t.also} ${more}</small>`:''}</span></p>`:''}${quick?`<div class="quick">${quick}</div>`:''}
 <div class="lnk"><a href="${url(x.source)}" target="_blank" rel="noopener">${t.src}${x.checked?' · '+t.chk(esc(fmt(x.checked,{month:'short',day:'numeric'}))):''}</a><button data-a="skip" data-id="${esc(x.id)}">${t.skip}</button></div>
 <div class="stick">${go?`<a class="btn go" href="${map}" target="_blank" rel="noopener">${t.goThere}</a>`:url(x.url)?`<a class="btn go" href="${url(x.url)}" target="_blank" rel="noopener">${t.how[how]}</a>`:''}<button class="btn" data-a="got" data-id="${esc(x.id)}">${t.got}</button></div>`,`<div class="cover ${tint(x)}">${art(x)}${heart(x.id)}</div>`)},
@@ -198,8 +206,11 @@ async function setPlace(s,err){
   if(s===S.p.addr)return true;
   err(T().looking);
   try{
-    const v=[S.p.lng-.4,S.p.lat+.4,S.p.lng+.4,S.p.lat-.4].map(n=>n.toFixed(2)).join(),r=await fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=us&viewbox='+v+'&q='+q(s));
-    if(!r.ok)throw 0;const x=(await r.json())[0];if(!x||!isFinite(x.lat)||!isFinite(x.lon)){err(T().badaddr);return false}
+    // Near the current place first (so "1200 Polk St" finds the one in her city), then anywhere in the US
+    const w=s.replace(/[,\s]*(?:#\s*\w+|\b(?:apt|apartment|unit|ste|suite|rm|room)\b\.?\s*#?\s*(?:\w*\d\w*|[a-z])\b)/ig,'').trim()||s,ask=async x=>{const r=await fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=us'+x+'&q='+q(w));if(!r.ok)throw 0;return(await r.json())[0]},
+      box=[S.p.lng-.18,S.p.lat+.18,S.p.lng+.18,S.p.lat-.18].map(n=>n.toFixed(2)).join();
+    let x=await ask('&bounded=1&viewbox='+box);if(!x){await new Promise(f=>setTimeout(f,1200));x=await ask('')}
+    if(!x||!isFinite(x.lat)||!isFinite(x.lon)){err(T().badaddr);return false}
     const a=x.address||{},st=[a.house_number,a.road].filter(Boolean).join(' ')||String(x.display_name||s).split(',')[0];
     await setPoint(+x.lat,+x.lon,st.slice(0,60));toast([st,a.city||a.town||a.village].filter(Boolean).join(', '));return true;
   }catch(e){err(T().zerr2);return false}
@@ -214,6 +225,7 @@ skip(b){const id=b.dataset.id,x=get(id),was=S.saved[id];S.hidden[id]={u:Date.now
 got(b){const x=get(b.dataset.id);show({k:'got',id:b.dataset.id,t:L(x?.title),v:+x?.worth||0})},
 went(b){const v=S.saved[b.dataset.id];show({k:'got',id:b.dataset.id,t:L(v?.t),v:+v?.v||0})},
 nope(b){S.saved[b.dataset.id]={u:Date.now(),x:1};keep();draw()},
+gpt(){try{navigator.clipboard.writeText(gptQ()).then(()=>toast(T().gptC),()=>{})}catch(e){}},
 other:()=>show({k:'got',t:'',v:''}),where:()=>show({k:'where'}),likes:()=>show({k:'likes'}),move:()=>show({k:'move'}),
 day(b){F.day=F.day===b.dataset.v?'any':b.dataset.v;if(sheet)hide();draw()},days:()=>show({k:'days'}),near(){F.far=F.far==='999'?'1.2':'999';draw()},free(){F.only=!F.only;draw()},cat(b){const v=b.dataset.v,far=!b.classList.contains('cat');F.cat=F.cat===v?'all':v;draw();const c=document.querySelector(`.cat[data-v=${v}]`);c?.scrollIntoView({block:'nearest',inline:'center'});if(far)scrollTo(0,0)},clear(){F={cat:'all',day:'any',far:'999',only:false,q:''};draw();scrollTo(0,0)},home(){location.hash='free'},retry(){feedErr=false;draw();loadFeed()},pet(b){b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop');toast(T().baa)},locate(b){const err=m=>{const p=$('zerr');if(p)p.textContent=m};err(T().looking);navigator.geolocation.getCurrentPosition(async g=>{try{await setPoint(+g.coords.latitude.toFixed(3),+g.coords.longitude.toFixed(3),'@');placed()}catch(e){err(T().zerr)}},()=>err(T().nogps),{timeout:12000,maximumAge:6e5})},
 lang(b){S.p={...S.p,lang:b.dataset.v,u:Date.now()};note='';keep();draw()},

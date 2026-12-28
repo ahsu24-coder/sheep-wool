@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:25:00-08:00",
+ "updated": "2026-12-28T15:14:00-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -115,7 +115,8 @@
    "tip": {
     "en": "Small samples",
     "zh": "小份试吃"
-   }
+   },
+   "logo": "ferry.png"
   },
   {
    "id": "rye-hotdog",
@@ -230,7 +231,8 @@
    "tip": {
     "en": "Small class, book early",
     "zh": "名额少，早点约"
-   }
+   },
+   "logo": "yogagarden.png"
   },
   {
    "id": "sfp-yoga",
@@ -435,8 +437,8 @@
    "id": "un-yoga-0",
    "cat": "yoga",
    "title": {
-    "en": "Lunch yoga at UN Plaza",
-    "zh": "UN 广场午间瑜伽"
+    "en": "Lunch yoga class",
+    "zh": "午间瑜伽课"
    },
    "place": "UN Plaza",
    "addr": "UN Plaza, San Francisco",
@@ -478,8 +480,8 @@
    "id": "un-yoga-1",
    "cat": "yoga",
    "title": {
-    "en": "Thursday yoga at UN Plaza",
-    "zh": "UN 广场周四瑜伽"
+    "en": "Thursday yoga class",
+    "zh": "周四瑜伽课"
    },
    "place": "UN Plaza",
    "addr": "UN Plaza, San Francisco",
@@ -518,8 +520,8 @@
    "id": "ggp-yoga",
    "cat": "yoga",
    "title": {
-    "en": "Yoga in Golden Gate Park",
-    "zh": "金门公园瑜伽"
+    "en": "Saturday park yoga",
+    "zh": "周六公园瑜伽"
    },
    "place": "Garfield Statue, Golden Gate Park",
    "addr": "240 John F Kennedy Dr, San Francisco",
@@ -588,7 +590,8 @@
    "tip": {
     "en": "Email by Jan 7",
     "zh": "1月7日前发邮件"
-   }
+   },
+   "logo": "alemany.png"
   },
   {
    "id": "beach-yoga",
@@ -643,8 +646,8 @@
     "zh": "7天内随便上课，不用信用卡。"
    },
    "catch": {
-    "en": "Only if you have never been to CorePower. One time only.",
-    "zh": "只限从没去过 CorePower 的人，只能用一次。"
+    "en": "Only if you have never been to CorePower. One time only, at studios that take part. The 7 days start at your first class.",
+    "zh": "只限从没去过 CorePower 的人，只能用一次，要门店参加活动。从第一节课开始算7天。"
    },
    "how": "app",
    "url": "https://www.corepoweryoga.com/free-week",
@@ -664,7 +667,8 @@
      "lat": 37.7925,
      "lng": -122.4229
     }
-   ]
+   ],
+   "logo": "corepower.png"
   },
   {
    "id": "clubpilates",
@@ -714,7 +718,8 @@
      "lat": 38.0927,
      "lng": -122.5561
     }
-   ]
+   ],
+   "logo": "clubpilates.png"
   },
   {
    "id": "purebarre",
@@ -754,7 +759,8 @@
      "lat": 37.7516,
      "lng": -122.4277
     }
-   ]
+   ],
+   "logo": "purebarre.png"
   },
   {
    "id": "runnersmind",
@@ -793,7 +799,8 @@
    "tip": {
     "en": "Call the store first",
     "zh": "先打电话问店"
-   }
+   },
+   "logo": "runnersmind.png"
   },
   {
    "id": "walkclub",
@@ -829,7 +836,8 @@
    "tip": {
     "en": "Buy your own coffee",
     "zh": "咖啡自费"
-   }
+   },
+   "logo": "flywheel.png"
   },
   {
    "id": "bagelhike",
@@ -1060,8 +1068,8 @@
    "id": "parkwalk",
    "cat": "fun",
    "title": {
-    "en": "Golden Gate Park tour",
-    "zh": "金门公园导览"
+    "en": "Guided park walk",
+    "zh": "公园导览"
    },
    "place": "Conservatory of Flowers",
    "addr": "100 John F Kennedy Dr, San Francisco",
@@ -1096,8 +1104,8 @@
    "id": "botanical",
    "cat": "art",
    "title": {
-    "en": "Botanical Garden day",
-    "zh": "植物园免费日"
+    "en": "Free garden day",
+    "zh": "免费入园日"
    },
    "place": "SF Botanical Garden",
    "addr": "1199 9th Ave, San Francisco",
@@ -1127,14 +1135,15 @@
    "tip": {
     "en": "Last entry 4 PM",
     "zh": "下午4点停止入园"
-   }
+   },
+   "logo": "botanical.png"
   },
   {
    "id": "asianart",
    "cat": "art",
    "title": {
-    "en": "Asian Art Museum",
-    "zh": "亚洲艺术博物馆"
+    "en": "Free museum Sunday",
+    "zh": "周日免费参观"
    },
    "place": "Asian Art Museum",
    "addr": "200 Larkin St, San Francisco",
@@ -1164,14 +1173,15 @@
    "tip": {
     "en": "Special shows cost extra",
     "zh": "特展另收费"
-   }
+   },
+   "logo": "asianart.png"
   },
   {
    "id": "ybca",
    "cat": "art",
    "title": {
-    "en": "YBCA art galleries",
-    "zh": "YBCA 艺术展厅"
+    "en": "Free art galleries",
+    "zh": "免费艺术展厅"
    },
    "place": "Yerba Buena Center for the Arts",
    "addr": "701 Mission St, San Francisco",
@@ -1205,14 +1215,15 @@
    "tip": {
     "en": "Galleries only",
     "zh": "只含展厅"
-   }
+   },
+   "logo": "ybca.png"
   },
   {
    "id": "deyoung",
    "cat": "art",
    "title": {
-    "en": "de Young Museum",
-    "zh": "de Young 博物馆"
+    "en": "Free museum Saturday",
+    "zh": "周六免费参观"
    },
    "place": "de Young Museum",
    "addr": "50 Hagiwara Tea Garden Dr, San Francisco",
@@ -1246,14 +1257,15 @@
    "tip": {
     "en": "Bring ID with address",
     "zh": "带有地址的证件"
-   }
+   },
+   "logo": "famsf.png"
   },
   {
    "id": "legion",
    "cat": "art",
    "title": {
-    "en": "Legion of Honor",
-    "zh": "荣勋宫博物馆"
+    "en": "Free museum Saturday",
+    "zh": "周六免费参观"
    },
    "place": "Legion of Honor",
    "addr": "100 34th Ave, San Francisco",
@@ -1287,14 +1299,15 @@
    "tip": {
     "en": "Bring ID with address",
     "zh": "带有地址的证件"
-   }
+   },
+   "logo": "famsf.png"
   },
   {
    "id": "moad",
    "cat": "art",
    "title": {
-    "en": "MoAD free museum day",
-    "zh": "非裔侨民博物馆"
+    "en": "Free museum day",
+    "zh": "免费参观日"
    },
    "place": "Museum of the African Diaspora",
    "addr": "685 Mission St, San Francisco",
@@ -1320,7 +1333,8 @@
    "start": "11:00",
    "end": "17:00",
    "art": "painting",
-   "tint": "sun"
+   "tint": "sun",
+   "logo": "moad.png"
   },
   {
    "id": "bd-sephora",
@@ -1351,7 +1365,15 @@
    "tip": {
     "en": "Free in store",
     "zh": "到店领免费"
-   }
+   },
+   "logo": "sephora.png",
+   "spots": [
+    {
+     "addr": "Embarcadero Center, San Francisco",
+     "lat": 37.7946,
+     "lng": -122.3987
+    }
+   ]
   },
   {
    "id": "bd-boudin",
@@ -1370,19 +1392,27 @@
     "zh": "加入免费会员并填写生日。"
    },
    "catch": {
-    "en": "Join at least a week before your birthday.",
-    "zh": "至少提前一周加入。"
+    "en": "Add your birthday when you join. Use it before your birthday month ends.",
+    "zh": "加入时填好生日，要在生日当月用完。"
    },
    "how": "app",
-   "url": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
-   "source": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
+   "url": "https://boudinbakery.com/faq/restaurant-loyalty/",
+   "source": "https://boudinbakery.com/faq/restaurant-loyalty/",
    "checked": "2026-12-28",
    "art": "croissant",
    "tint": "sky",
    "tip": {
-    "en": "Join 1 week before",
-    "zh": "提前一周加入"
-   }
+    "en": "Use it that month",
+    "zh": "生日当月用"
+   },
+   "logo": "boudin.png",
+   "spots": [
+    {
+     "addr": "160 Jefferson St, San Francisco",
+     "lat": 37.8085,
+     "lng": -122.4148
+    }
+   ]
   },
   {
    "id": "bd-melt",
@@ -1413,69 +1443,15 @@
    "tip": {
     "en": "Join 1 week before",
     "zh": "提前一周加入"
-   }
-  },
-  {
-   "id": "bd-coffeebean",
-   "cat": "bday",
-   "title": {
-    "en": "Drink or treat",
-    "zh": "饮料或点心"
    },
-   "place": "The Coffee Bean & Tea Leaf",
-   "addr": "Check your nearest store",
-   "dates": [],
-   "worth": 7,
-   "free": "free",
-   "what": {
-    "en": "Join the free rewards program and add your birthday.",
-    "zh": "加入免费会员并填写生日。"
-   },
-   "catch": {
-    "en": "Needs the app. Check for a store near you.",
-    "zh": "需要下载 App，先看附近有没有店。"
-   },
-   "how": "app",
-   "url": "https://hip2save.com/deals/free-birthday-stuff/",
-   "source": "https://hip2save.com/deals/free-birthday-stuff/",
-   "checked": "2026-12-28",
-   "art": "coffee",
-   "tint": "sun",
-   "tip": {
-    "en": "Needs the app",
-    "zh": "要用 App"
-   }
-  },
-  {
-   "id": "bd-baskin",
-   "cat": "bday",
-   "title": {
-    "en": "Ice cream scoop",
-    "zh": "冰淇淋一球"
-   },
-   "place": "Baskin-Robbins",
-   "addr": "Check your nearest store",
-   "dates": [],
-   "worth": 4,
-   "free": "free",
-   "what": {
-    "en": "Join the free rewards program and add your birthday.",
-    "zh": "加入免费会员并填写生日。"
-   },
-   "catch": {
-    "en": "You have 14 days to use it.",
-    "zh": "14天内使用。"
-   },
-   "how": "app",
-   "url": "https://hip2save.com/deals/free-birthday-stuff/",
-   "source": "https://hip2save.com/deals/free-birthday-stuff/",
-   "checked": "2026-12-28",
-   "art": "icecream",
-   "tint": "lilac",
-   "tip": {
-    "en": "Use within 14 days",
-    "zh": "14天内用"
-   }
+   "logo": "themelt.png",
+   "spots": [
+    {
+     "addr": "455 Market St, San Francisco",
+     "lat": 37.7908,
+     "lng": -122.3985
+    }
+   ]
   },
   {
    "id": "bd-bundt",
@@ -1494,19 +1470,27 @@
     "zh": "加入免费会员并填写生日。"
    },
    "catch": {
-    "en": "The coupon comes about 1 week before.",
-    "zh": "优惠券大约提前1周发。"
+    "en": "Join the free rewards program before your birthday. The page does not say how early.",
+    "zh": "生日前加入免费会员，页面没写要提前多久。"
    },
    "how": "app",
-   "url": "https://hip2save.com/deals/free-birthday-stuff/",
-   "source": "https://hip2save.com/deals/free-birthday-stuff/",
+   "url": "https://www.nothingbundtcakes.com/eclub/",
+   "source": "https://www.nothingbundtcakes.com/eclub/",
    "checked": "2026-12-28",
    "art": "cupcake",
    "tint": "teal",
    "tip": {
-    "en": "Join 1 week before",
-    "zh": "提前一周加入"
-   }
+    "en": "Join first",
+    "zh": "要先加入"
+   },
+   "logo": "bundt.png",
+   "spots": [
+    {
+     "addr": "221 Lake Merced Blvd, Daly City",
+     "lat": 37.6998,
+     "lng": -122.4838
+    }
+   ]
   },
   {
    "id": "bd-insomnia",
@@ -1519,14 +1503,14 @@
    "addr": "Check your nearest store",
    "dates": [],
    "worth": 5,
-   "free": "free",
+   "free": "check",
    "what": {
     "en": "Join the free rewards program and add your birthday.",
     "zh": "加入免费会员并填写生日。"
    },
    "catch": {
-    "en": "Add your birthday in the rewards account.",
-    "zh": "要在会员账号里填生日。"
+    "en": "Reported by a coupon site. The store page does not show the rules, so check the app first.",
+    "zh": "来自优惠网站，官网没写条件，先看 App。"
    },
    "how": "app",
    "url": "https://hip2save.com/deals/free-birthday-stuff/",
@@ -1535,9 +1519,22 @@
    "art": "cookie",
    "tint": "sky",
    "tip": {
-    "en": "Join first",
-    "zh": "要先加入"
-   }
+    "en": "Check the app first",
+    "zh": "先看 App"
+   },
+   "logo": "insomnia.png",
+   "spots": [
+    {
+     "addr": "500 Harrison St, San Francisco",
+     "lat": 37.7861,
+     "lng": -122.3932
+    },
+    {
+     "addr": "2 Varela Ave, San Francisco",
+     "lat": 37.7207,
+     "lng": -122.4766
+    }
+   ]
   },
   {
    "id": "crunch",
@@ -1557,12 +1554,12 @@
     "zh": "全天使用健身房，还送一次教练指导。可以问能不能上团课。"
    },
    "catch": {
-    "en": "The page gives no other rules. Expect a sales talk about joining.",
-    "zh": "页面没写其他条件。可能会有人推销会员。"
+    "en": "Only if you have never been to Crunch. Bring your state ID. You cannot book classes ahead with this pass. Expect a sales talk about joining.",
+    "zh": "只限从没去过 Crunch 的人，要带州身份证件。这张票不能提前预约课程。可能会有人推销会员。"
    },
    "tip": {
-    "en": "One visit",
-    "zh": "只限一次"
+    "en": "Bring your ID",
+    "zh": "带上身份证件"
    },
    "how": "app",
    "url": "https://www.crunch.com/locations/polk-st",
@@ -1591,7 +1588,8 @@
      "lat": 37.7832,
      "lng": -122.3973
     }
-   ]
+   ],
+   "logo": "crunch.png"
   },
   {
    "id": "orangetheory",
@@ -1605,18 +1603,18 @@
    "addr": "Pick a studio when you sign up",
    "dates": [],
    "worth": 35,
-   "free": "free",
+   "free": "check",
    "what": {
     "en": "A coached class with running, rowing and weights.",
     "zh": "教练带练：跑步、划船和力量。"
    },
    "catch": {
-    "en": "First time only. You must live or work within 5 miles. They ask for a card, and may charge you if you cancel less than 8 hours before.",
-    "zh": "只限第一次，而且要住在或工作在5英里内。要登记银行卡，开课前8小时内取消可能收费。"
+    "en": "Their site says the first class is free, but the rules say \"free or discounted\". Check that it says $0 before you book. First time only, 18+. Bring proof that you live or work within 5 miles. They ask for a card, and charge you if you cancel less than 8 hours before.",
+    "zh": "官网写首课免费，但条款写的是“免费或打折”。预约前先看清楚是不是 $0。只限第一次，18岁以上。要带证明，说明住在或工作在5英里内。要登记银行卡，开课前8小时内取消会收费。"
    },
    "tip": {
-    "en": "They ask for a card",
-    "zh": "要登记银行卡"
+    "en": "Ask: is it $0 here?",
+    "zh": "先问是不是免费"
    },
    "how": "app",
    "url": "https://orangetheory.com/en-us/book-a-class1",
@@ -1636,7 +1634,8 @@
      "lat": 37.8051,
      "lng": -122.4192
     }
-   ]
+   ],
+   "logo": "orangetheory.png"
   },
   {
    "id": "livefit",
@@ -1650,7 +1649,7 @@
    "addr": "Pick a studio when you sign up",
    "dates": [],
    "worth": 25,
-   "free": "free",
+   "free": "check",
    "what": {
     "en": "Small local gym with 8 places in the city. Ask for a free pass.",
     "zh": "本地小健身房，市内有8家。可以要一张免费体验票。"
@@ -1660,8 +1659,8 @@
     "zh": "页面没写能用多久，先打电话问。"
    },
    "tip": {
-    "en": "Ask for the pass",
-    "zh": "要自己开口要"
+    "en": "Ask for the pass first",
+    "zh": "先问清楚再去"
    },
    "how": "web",
    "url": "https://livefitgym.com/signup/",
@@ -1700,7 +1699,8 @@
      "lat": 37.7826,
      "lng": -122.4587
     }
-   ]
+   ],
+   "logo": "livefit.png"
   },
   {
    "id": "planetfitness",
@@ -1714,18 +1714,18 @@
    "addr": "Pick a studio when you sign up",
    "dates": [],
    "worth": 15,
-   "free": "free",
+   "free": "check",
    "what": {
     "en": "One free day in the gym. Get the pass in the app or at the front desk.",
     "zh": "免费用一天健身房。在 App 或前台领取。"
    },
    "catch": {
-    "en": "At gyms that take part.",
-    "zh": "只限参加活动的门店。"
+    "en": "Only gyms that take part. The San Francisco page does not show this pass, so call first. Bring your ID.",
+    "zh": "只限参加活动的门店。旧金山店的页面没有写这张票，先打电话问。带上身份证件。"
    },
    "tip": {
-    "en": "Get it in the app",
-    "zh": "在 App 里领"
+    "en": "Call this gym first",
+    "zh": "先打电话问"
    },
    "how": "app",
    "url": "https://www.planetfitness.com/daypass",
@@ -1740,7 +1740,8 @@
      "lat": 37.7892,
      "lng": -122.4037
     }
-   ]
+   ],
+   "logo": "planetfitness.png"
   },
   {
    "id": "abmma",
@@ -1779,7 +1780,8 @@
      "lat": 37.7235,
      "lng": -122.401
     }
-   ]
+   ],
+   "logo": "abmma.png"
   },
   {
    "id": "app-tacobell",
@@ -1829,7 +1831,8 @@
      "lat": 37.7811,
      "lng": -122.464
     }
-   ]
+   ],
+   "logo": "tacobell.svg"
   },
   {
    "id": "app-chipotle",
@@ -1849,8 +1852,8 @@
     "zh": "加入会员就送。"
    },
    "catch": {
-    "en": "You must buy at least $5 of food.",
-    "zh": "要买满 $5。"
+    "en": "You must buy at least $5 of food. Use it soon: it may end after about 7 days.",
+    "zh": "要买满 $5。尽快用，可能大约7天就过期。"
    },
    "tip": {
     "en": "Spend $5 first",
@@ -1889,7 +1892,8 @@
      "lat": 37.7823,
      "lng": -122.4467
     }
-   ]
+   ],
+   "logo": "chipotle.png"
   },
   {
    "id": "app-mcd",
@@ -1922,15 +1926,16 @@
    "checked": "2026-12-28",
    "art": "fries",
    "tint": "sun",
-   "us": true
+   "us": true,
+   "logo": "mcdonalds.svg"
   },
   {
    "id": "app-kura",
    "cat": "food",
    "kind": "app",
    "title": {
-    "en": "Free drink at Kura Sushi",
-    "zh": "藏寿司免费饮料"
+    "en": "Free soft drink",
+    "zh": "免费软饮"
    },
    "place": "Kura Revolving Sushi Bar",
    "addr": "Find a place near you in the app",
@@ -1962,7 +1967,8 @@
      "lat": 37.7283,
      "lng": -122.4768
     }
-   ]
+   ],
+   "logo": "kurasushi.png"
   },
   {
    "id": "app-stk",
@@ -1982,8 +1988,8 @@
     "zh": "加入免费会员，下次去可以用。"
    },
    "catch": {
-    "en": "Dine in only, one per table, within 60 days. This is an expensive restaurant, and the page does not say if you must order more.",
-    "zh": "只限堂食，每桌一份，60天内用。这家店比较贵，页面没写是否要点其他菜。"
+    "en": "Dine in only, one per table, within 60 days. Not on some holidays. This is an expensive restaurant, and the page does not say if you must order more.",
+    "zh": "只限堂食，每桌一份，60天内用，部分节日不能用。这家店比较贵，页面没写是否要点其他菜。"
    },
    "tip": {
     "en": "Next visit, dine in",
@@ -2002,7 +2008,8 @@
      "lat": 37.7937,
      "lng": -122.395
     }
-   ]
+   ],
+   "logo": "stk.png"
   },
   {
    "id": "app-benihana",
@@ -2042,7 +2049,8 @@
      "lat": 37.7851,
      "lng": -122.4307
     }
-   ]
+   ],
+   "logo": "benihana.png"
   },
   {
    "id": "app-melt",
@@ -2081,7 +2089,8 @@
      "lat": 37.7908,
      "lng": -122.3985
     }
-   ]
+   ],
+   "logo": "themelt.png"
   },
   {
    "id": "app-philz",
@@ -2114,7 +2123,8 @@
    "checked": "2026-12-28",
    "art": "coffee",
    "tint": "cream",
-   "us": true
+   "us": true,
+   "logo": "philz.png"
   },
   {
    "id": "bd-benihana",
@@ -2153,7 +2163,8 @@
      "lat": 37.7851,
      "lng": -122.4307
     }
-   ]
+   ],
+   "logo": "benihana.png"
   },
   {
    "id": "bd-starbucks",
@@ -2185,7 +2196,8 @@
    "checked": "2026-12-28",
    "art": "coffee",
    "tint": "mint",
-   "us": true
+   "us": true,
+   "logo": "starbucks.svg"
   },
   {
    "id": "bd-peets",
@@ -2217,7 +2229,8 @@
    "checked": "2026-12-28",
    "art": "boba",
    "tint": "pink",
-   "us": true
+   "us": true,
+   "logo": "peets.png"
   },
   {
    "id": "bd-amc",
@@ -2249,39 +2262,355 @@
    "checked": "2026-12-28",
    "art": "popcorn",
    "tint": "tomato",
-   "us": true
+   "us": true,
+   "logo": "amc.png",
+   "spots": [
+    {
+     "addr": "1881 Post St, San Francisco",
+     "lat": 37.7851,
+     "lng": -122.4325
+    },
+    {
+     "addr": "135 4th St, San Francisco",
+     "lat": 37.7845,
+     "lng": -122.4037
+    }
+   ]
   },
   {
    "id": "bd-benjerry",
    "cat": "bday",
    "title": {
-    "en": "Ice cream treat",
-    "zh": "冰淇淋"
+    "en": "Birthday ice cream",
+    "zh": "生日冰淇淋优惠"
    },
    "place": "Ben & Jerry’s",
    "addr": "Find a place near you in the app",
    "dates": [],
    "worth": 6,
-   "free": "free",
+   "free": "check",
    "what": {
     "en": "Join the free rewards program and add your birthday.",
     "zh": "加入免费会员并填上生日。"
    },
    "catch": {
-    "en": "Join Flavor Fanatics before your birthday.",
-    "zh": "生日前加入 Flavor Fanatics。"
+    "en": "The gift can change each month, so read the email first. Join before your birthday month starts. Shops that take part only.",
+    "zh": "每个月的礼物可能不同，先看邮件。要在生日月开始前加入，只限参加活动的门店。"
    },
    "tip": {
-    "en": "Join first",
-    "zh": "要先加入"
+    "en": "Join the month before",
+    "zh": "提前一个月加入"
    },
    "how": "app",
-   "url": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
-   "source": "https://dothebay.com/p/birthday-freebies-in-the-bay-area",
+   "url": "https://www.benjerry.com/scoop-shops/flavor-fanatics/terms-and-conditions",
+   "source": "https://www.benjerry.com/scoop-shops/flavor-fanatics/terms-and-conditions",
    "checked": "2026-12-28",
    "art": "cone",
    "tint": "sky",
-   "us": true
+   "us": true,
+   "logo": "benjerry.png",
+   "spots": [
+    {
+     "addr": "The Embarcadero, San Francisco",
+     "lat": 37.8089,
+     "lng": -122.4117
+    }
+   ]
+  },
+  {
+   "id": "app-boudin",
+   "cat": "food",
+   "kind": "app",
+   "title": {
+    "en": "Sourdough loaf, every month",
+    "zh": "每月一个酸面包"
+   },
+   "place": "Boudin Bakery",
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "worth": 9,
+   "free": "buy",
+   "what": {
+    "en": "Join the free rewards program and get a one-pound loaf each month.",
+    "zh": "加入免费会员，每月送一个一磅重的酸面包。"
+   },
+   "catch": {
+    "en": "It starts the month after you join. Buy something for at least $1 first, every month. Pick it up in the restaurant that same month.",
+    "zh": "加入后的下个月开始。每月要先消费至少 $1，当月到店领取。"
+   },
+   "tip": {
+    "en": "Spend $1 first",
+    "zh": "要先买满 $1"
+   },
+   "how": "app",
+   "url": "https://boudinbakery.com/faq/restaurant-loyalty/",
+   "source": "https://boudinbakery.com/faq/restaurant-loyalty/",
+   "checked": "2026-12-28",
+   "art": "bagel",
+   "tint": "cream",
+   "logo": "boudin.png",
+   "spots": [
+    {
+     "addr": "160 Jefferson St, San Francisco",
+     "lat": 37.8085,
+     "lng": -122.4148
+    }
+   ]
+  },
+  {
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "how": "app",
+   "checked": "2026-12-28",
+   "us": true,
+   "id": "app-pb",
+   "cat": "food",
+   "kind": "app",
+   "title": {
+    "en": "Free pastry",
+    "zh": "免费面包点心"
+   },
+   "place": "Paris Baguette",
+   "worth": 4,
+   "free": "buy",
+   "what": {
+    "en": "Join in the app and get a pastry with your next purchase.",
+    "zh": "在 App 里加入，下次消费送一个面包点心。"
+   },
+   "catch": {
+    "en": "New members only. You must buy something. The page gives no minimum.",
+    "zh": "只限新会员，要买东西，页面没写最低消费。"
+   },
+   "tip": {
+    "en": "Buy something small first",
+    "zh": "要先买点东西"
+   },
+   "url": "https://parisbaguette.com/rewards/",
+   "source": "https://parisbaguette.com/rewards/",
+   "art": "croissant",
+   "tint": "sky",
+   "logo": "parisbaguette.png",
+   "spots": [
+    {
+     "addr": "550 Market St, San Francisco",
+     "lat": 37.7899,
+     "lng": -122.4009
+    },
+    {
+     "addr": "3995 Alemany Blvd, San Francisco",
+     "lat": 37.7103,
+     "lng": -122.4678
+    }
+   ]
+  },
+  {
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "how": "app",
+   "checked": "2026-12-28",
+   "us": true,
+   "id": "bd-pb",
+   "cat": "bday",
+   "title": {
+    "en": "Slice of cake",
+    "zh": "一块蛋糕"
+   },
+   "place": "Paris Baguette",
+   "worth": 7,
+   "free": "buy",
+   "what": {
+    "en": "Join the free rewards program and add your birthday.",
+    "zh": "加入免费会员并填上生日。"
+   },
+   "catch": {
+    "en": "Only if you have bought something there before. Use it in your birthday week.",
+    "zh": "之前要在店里消费过，生日那一周用。"
+   },
+   "tip": {
+    "en": "Buy once first",
+    "zh": "要先消费一次"
+   },
+   "url": "https://parisbaguette.com/rewards/",
+   "source": "https://parisbaguette.com/rewards/",
+   "art": "cake",
+   "tint": "sky",
+   "logo": "parisbaguette.png",
+   "spots": [
+    {
+     "addr": "550 Market St, San Francisco",
+     "lat": 37.7899,
+     "lng": -122.4009
+    },
+    {
+     "addr": "3995 Alemany Blvd, San Francisco",
+     "lat": 37.7103,
+     "lng": -122.4678
+    }
+   ]
+  },
+  {
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "how": "app",
+   "checked": "2026-12-28",
+   "us": true,
+   "id": "app-baskin",
+   "cat": "food",
+   "kind": "app",
+   "title": {
+    "en": "Free ice cream scoop",
+    "zh": "免费冰淇淋一球"
+   },
+   "place": "Baskin-Robbins",
+   "worth": 4,
+   "free": "buy",
+   "what": {
+    "en": "Join in the app. The free scoop comes after your first purchase.",
+    "zh": "在 App 里加入，第一次消费后送一球。"
+   },
+   "catch": {
+    "en": "You must buy something first. The page does not say how much. The closest shop we found is in El Cerrito.",
+    "zh": "要先消费一次，页面没写金额。我们找到最近的店在 El Cerrito。"
+   },
+   "tip": {
+    "en": "Buy something first",
+    "zh": "要先消费一次"
+   },
+   "url": "https://www.baskinrobbins.com/en/rewards",
+   "source": "https://www.baskinrobbins.com/en/rewards",
+   "art": "icecream",
+   "tint": "pink",
+   "logo": "baskin.png",
+   "spots": [
+    {
+     "addr": "10598 San Pablo Ave, El Cerrito",
+     "lat": 37.9113,
+     "lng": -122.308
+    }
+   ]
+  },
+  {
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "how": "app",
+   "checked": "2026-12-28",
+   "us": true,
+   "id": "app-ikea",
+   "cat": "food",
+   "kind": "app",
+   "title": {
+    "en": "Coffee or tea, every visit",
+    "zh": "每次去都有免费咖啡或茶"
+   },
+   "place": "IKEA",
+   "worth": 2,
+   "free": "free",
+   "what": {
+    "en": "IKEA Family members get a free cup of coffee or tea each time they visit.",
+    "zh": "宜家会员每次到店都可以免费喝一杯咖啡或茶。"
+   },
+   "catch": {
+    "en": "Join IKEA Family first. It costs nothing. New members also get $20 off a first store purchase, for 90 days, if they say yes to emails.",
+    "zh": "先加入宜家会员，免费。新会员同意收邮件，还送第一次到店购物减 $20，90天内有效。"
+   },
+   "tip": {
+    "en": "Join for free first",
+    "zh": "先免费加入会员"
+   },
+   "url": "https://www.ikea.com/us/en/ikea-family/",
+   "source": "https://www.ikea.com/us/en/ikea-family/",
+   "art": "tea",
+   "tint": "sun",
+   "logo": "ikea.png",
+   "spots": [
+    {
+     "addr": "945 Market St, San Francisco",
+     "lat": 37.7831,
+     "lng": -122.4088
+    }
+   ]
+  },
+  {
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "how": "app",
+   "checked": "2026-12-28",
+   "us": true,
+   "id": "app-krispy",
+   "cat": "food",
+   "kind": "app",
+   "title": {
+    "en": "Free doughnut",
+    "zh": "免费甜甜圈"
+   },
+   "place": "Krispy Kreme",
+   "worth": 2,
+   "free": "buy",
+   "what": {
+    "en": "Join the rewards program and get a doughnut.",
+    "zh": "加入会员，送一个甜甜圈。"
+   },
+   "catch": {
+    "en": "You must buy something. The closest shop we found is in Daly City.",
+    "zh": "要买东西。我们找到最近的店在 Daly City。"
+   },
+   "tip": {
+    "en": "Buy something first",
+    "zh": "要先买点东西"
+   },
+   "url": "https://www.krispykreme.com/rewards",
+   "source": "https://www.krispykreme.com/rewards",
+   "art": "donut",
+   "tint": "mint",
+   "spots": [
+    {
+     "addr": "1575 Sullivan Ave, Daly City",
+     "lat": 37.6888,
+     "lng": -122.4715
+    }
+   ],
+   "logo": "krispykreme.png"
+  },
+  {
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "how": "app",
+   "checked": "2026-12-28",
+   "us": true,
+   "id": "app-wetzels",
+   "cat": "food",
+   "kind": "app",
+   "title": {
+    "en": "Buy 1 pretzel, get 1 free",
+    "zh": "椒盐卷饼买一送一"
+   },
+   "place": "Wetzel’s Pretzels",
+   "worth": 6,
+   "free": "buy",
+   "what": {
+    "en": "Members get one free Original or Sinful Cinnamon pretzel when they buy one.",
+    "zh": "会员买一个原味或肉桂味，再送一个。"
+   },
+   "catch": {
+    "en": "You must buy one pretzel. Joining is free, 18 or older.",
+    "zh": "要买一个。加入免费，需满18岁。"
+   },
+   "tip": {
+    "en": "Buy one first",
+    "zh": "要先买一个"
+   },
+   "url": "https://www.wetzels.com/rewards",
+   "source": "https://www.wetzels.com/rewards",
+   "art": "pretzel",
+   "tint": "lilac",
+   "spots": [
+    {
+     "addr": "251 Geary St, San Francisco",
+     "lat": 37.7866,
+     "lng": -122.4075
+    }
+   ],
+   "logo": "wetzels.png"
   }
  ]
 }
