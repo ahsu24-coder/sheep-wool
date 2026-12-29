@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:10:31-08:00",
+ "updated": "2026-12-28T17:12:20-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -7396,6 +7396,66 @@
     "zh": "你好，这里是免费尊巴课吗？"
    },
    "guess": true
+  },
+  {
+   "id": "st-capoeira",
+   "cat": "fun",
+   "title": {
+    "en": "First capoeira class",
+    "zh": "卡波耶拉首课"
+   },
+   "place": "ABADA-Capoeira",
+   "addr": "3221 22nd St, San Francisco",
+   "dates": [
+    "2027-01-05",
+    "2027-02-02"
+   ],
+   "start": "18:00",
+   "end": "19:30",
+   "lat": 37.7553,
+   "lng": -122.4196,
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "A Brazilian dance and martial art with live music. For beginners.",
+    "zh": "巴西的舞蹈加武术，配现场音乐，适合新手。"
+   },
+   "catch": {
+    "en": "Free for new adults on the first Tuesday of each month only.",
+    "zh": "只有每月第一个周二，新学员免费。"
+   },
+   "tip": {
+    "en": "First Tuesday, new only",
+    "zh": "第一个周二，限新学员"
+   },
+   "how": "web",
+   "url": "https://www.abada.org/adult-capoeira-classes/",
+   "source": "https://www.abada.org/adult-capoeira-classes/",
+   "checked": "2026-12-28",
+   "art": "cartwheel",
+   "tint": "tomato",
+   "steps": [
+    {
+     "en": "Tap the green button and fill in the adult release form.",
+     "zh": "点绿色按钮，填成人同意书（release form）。"
+    },
+    {
+     "en": "Go to the front desk by 5:45 PM and ask for the free pass.",
+     "zh": "5:45 前到前台，领免费券。"
+    },
+    {
+     "en": "Wear clothes you can move in. Bring water.",
+     "zh": "穿方便活动的衣服，带水。"
+    },
+    {
+     "en": "Do not pay online for this class. The free pass comes from the front desk.",
+     "zh": "不用在网上付钱，免费券在前台领。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am new. Can I have the free pass for the Fundamentals class?",
+    "zh": "你好，我是新学员，可以领 Fundamentals 课的免费券吗？"
+   }
   }
  ]
 }
