@@ -135,3 +135,5 @@ input,textarea{font:600 18px -apple-system,Inter,system-ui,sans-serif;width:100%
 .stick{z-index:3}
 
 .k-acc .note{color:var(--mute);font-size:16px;margin:6px 0 14px}.k-acc .note b{color:var(--ink);overflow-wrap:anywhere}.k-acc .note.sm{font-size:14px;margin:12px 2px 0}.k-acc .err{min-height:20px}.k-acc .btn{margin-top:12px}.k-acc .lead{overflow-wrap:anywhere;font-weight:700}.code{text-align:center;font:800 28px var(--r);letter-spacing:.24em}.rowi>span{min-width:0;overflow-wrap:anywhere}
+.where small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.where{min-width:0}.k-name .lead{color:var(--mute);margin:6px 0 14px}.k-name .btn{margin-top:16px}
+.where .hey{font-size:15px;font-weight:700;color:var(--go)}

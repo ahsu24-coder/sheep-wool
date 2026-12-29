@@ -22,6 +22,12 @@ const cat=c=>LIKES.includes(c)||c==='bday'?c:'fun';
 // ---- saved state: every entry has u (last change) and x (removed), so two devices can be merged
 let S={p:{u:0,zip:'94102',lat:37.779,lng:-122.419,lang:'en'},saved:{},hidden:{},wool:{},found:null};
 try{const x=JSON.parse(localStorage.getItem('wool1'));if(x&&x.p)S={...S,...x}}catch(e){}
+// A personal link looks like #z94102&n=Name. The part after # never reaches the server, and the name is kept only on the phone (and in her own backup code).
+const nameOf=x=>String(x||'').replace(/[\u2018\u2019]/g,"'").replace(/[^\p{L}\p{M}\p{N} '.-]/gu,'').trim().slice(0,20).trim();
+const LINK=location.hash.slice(1).split('&'),linkZip=(LINK.find(x=>/^z\d{5}$/.test(x))||'').slice(1);
+let linkName='';try{linkName=nameOf(decodeURIComponent((LINK.find(x=>x.startsWith('n='))||'').slice(2).replace(/\+/g,' ')))}catch(e){}
+if(linkName&&S.p.name===undefined){S.p.name=linkName;try{localStorage.setItem('wool1',JSON.stringify(S))}catch(e){}}
+const nm=()=>nameOf(S.p.name);
 let feed=null,feedErr=false,F={cat:'all',day:'any',far:'999',only:false,q:''},tab='free',sheet=null,doc=null,db=null,canSync=false,synced=false,busy=false,again=false,sample=null,asking=false,note='',zips=null,asked=false,cele=null;
 const T=()=>WORDS[S.p.lang]||WORDS.en,zh=()=>S.p.lang==='zh',loc=()=>zh()?'zh-CN':'en-US';
 const L=o=>o&&typeof o==='object'?(o[S.p.lang]||o.en||''):(o||''),has=(o,id)=>own(o,id)&&!o[id].x,live=o=>Object.entries(o).filter(([,v])=>v&&!v.x);
@@ -34,7 +40,7 @@ const spot=()=>S.p.addr==='@'?T().here:S.p.addr||T().near(S.p.zip);
 function merge(r){
   if(!r||typeof r!=='object')return;
   for(const k of['saved','hidden','wool'])for(const[i,v]of Object.entries(r[k]||{}))if(v&&typeof v==='object'&&(!own(S[k],i)||(+v.u||0)>(+S[k][i].u||0)))S[k][i]=v;
-  if(r.p&&(+r.p.u||0)>S.p.u&&/^\d{5}$/.test(r.p.zip)&&isFinite(r.p.lat)&&isFinite(r.p.lng))S.p={...r.p,lang:r.p.lang==='zh'?'zh':'en'};
+  if(r.p&&(+r.p.u||0)>S.p.u&&/^\d{5}$/.test(r.p.zip)&&isFinite(r.p.lat)&&isFinite(r.p.lng))S.p={...r.p,name:r.p.name??S.p.name,lang:r.p.lang==='zh'?'zh':'en'};
 }
 async function push(){
   if(!doc||!canSync)return;if(busy){again=true;return}
@@ -141,7 +147,7 @@ function home(){
   const far=x=>x.mi>12&&!x.kind&&x.cat!=='bday',rest=[...dated.filter(x=>x!==hero&&!far(x)),...xs.filter(x=>!x.next&&!x.kind&&x.cat!=='bday'&&!far(x))],n={},soon=rest.filter(x=>x.next&&x.in<7&&(n[x.cat]=(n[x.cat]||0)+1)<=3).slice(0,8),left=rest.filter(x=>!soon.includes(x)),c=k=>left.filter(x=>x.cat===k),kind=k=>xs.filter(x=>x.kind===k);
   const past=live(S.saved).filter(([i,v])=>v.d&&v.t&&v.d<now().d).slice(0,1).map(([i,v])=>`<div class="ask"><p class="r">${t.went}</p><p>${esc(L(v.t))}</p><div class="row"><button class="btn go" data-a="went" data-id="${esc(i)}">${t.yes}</button><button class="btn" data-a="nope" data-id="${esc(i)}">${t.nope}</button></div></div>`).join('');
   const fd=found().filter(x=>!has(S.hidden,x.id)),active=[...c('yoga'),...c('workout')].sort((a,b)=>a.in-b.in);
-  return`${installCard()}${past}${near?'':noList()}${hero?`<article class="hero ${tint(hero)}"><div><small><img src="icon.svg" alt="">${t.pick}</small><h2><button class="open" data-a="open" data-id="${esc(hero.id)}">${esc(L(hero.title))}</button></h2>${who(hero)}<p class="wh">${[when(hero),far1(hero)].filter(Boolean).join('<br>')}</p><span class="btn">${t.look}</span></div>${art(hero)}</article>`:''}
+  return`${installCard()}${past}${near?'':noList()}${hero?`<article class="hero ${tint(hero)}"><div><small><img src="icon.svg" alt="">${nm()?t.pickN(esc(nm())):t.pick}</small><h2><button class="open" data-a="open" data-id="${esc(hero.id)}">${esc(L(hero.title))}</button></h2>${who(hero)}<p class="wh">${[when(hero),far1(hero)].filter(Boolean).join('<br>')}</p><span class="btn">${t.look}</span></div>${art(hero)}</article>`:''}
 ${row('',t.found,fd,t.foundS)}${row('',t.soon,soon)}${row('trial',t.trialH,kind('trial'),t.trialS)}${row('app',t.appH,kind('app'),t.appS)}${row('food',t.foodH,c('food'))}${row('workout',t.moveH,active)}${row('fun',t.funH,c('fun'))}${row('art',t.artH,c('art'))}${row('',t.farH,xs.filter(x=>far(x)&&x!==hero).slice(0,14),t.farS)}${row('bday',t.bday,xs.filter(x=>x.cat==='bday'),t.bdayS,mini)}
 ${note&&near?`<p class="stamp">${esc(note)}</p>`:''}<p class="stamp">${Date.now()-new Date(feed.updated)>1728e5?t.old:t.stamp(new Intl.DateTimeFormat(loc(),{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(feed.updated)))}</p>`;
 }
@@ -150,12 +156,14 @@ const list=()=>!feed?(feedErr?empty(T().err,T().errS,'retry',T().retry):skel()):
 const pills=()=>{const t=T(),d=now().d,p=(a,v,on,l,m='')=>`<button class="pil" data-a="${a}" data-v="${v}" aria-pressed="${on}">${l}${m}</button>`,own1=!['any','we',d].includes(F.day);return`<div class="rail pils" role="group">${p('day',d,F.day===d,t.today)+p('day','we',F.day==='we',t.we)+p('days','',own1,own1?esc(fmt(F.day,{weekday:'short',month:'short',day:'numeric'})):t.pickday,ic('down'))+p('near','',F.far!=='999',t.walkable)+p('free','',F.only,t.onlyS)}</div>`};
 function discover(){
   const t=T();
-  return`<header class="top"><img src="icon.svg" alt=""><button class="where" data-a="where"><small>Cutting Sheep Wool</small><b><span>${esc(spot())}</span>${ic('down')}</b></button><a class="pill" href="#wool" aria-label="${t.woolT}">${ic('wool')}${usd(total())}</a></header>
+  return`<header class="top"><img src="icon.svg" alt=""><button class="where" data-a="where"><small${nm()?' class="hey"':""}>${nm()?t.hey(esc(nm())):'Cutting Sheep Wool'}</small><b><span>${esc(spot())}</span>${ic('down')}</b></button><a class="pill" href="#wool" aria-label="${t.woolT}">${ic('wool')}${usd(total())}</a></header>
 <label class="find">${ic('find')}<input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="${t.find}" aria-label="${t.find}" value="${esc(F.q)}"></label><div id="gpt">${gpt()}</div>
 <div class="rail cats" role="group">${Object.entries(CATS).map(([k,[a]])=>`<button class="cat" data-a="cat" data-v="${k}" aria-pressed="${F.cat===k}"><i>${pic(a)}</i>${t.cats[k]}</button>`).join('')}</div>${pills()}<div id="list">${list()}</div>`;
 }
 // ---- installed-app extras, only on the standalone site (it has a manifest link)
-const SITE=!!document.querySelector('link[rel=manifest]'),IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),INST=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const SITE=!!document.querySelector('meta[name=app-version]'),IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),INST=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+// An iPhone gives the Home Screen app its own empty storage. Without a manifest it opens the exact link that was on screen, so the name after # comes along; other phones share storage and get the manifest.
+if(SITE&&!IOS){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.append(l)}
 let bip=null,noInst=false;try{noInst=!!localStorage.getItem('noinst')}catch(e){}
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;if(feed)draw()});
 const installCard=()=>SITE&&!INST&&!noInst&&(IOS||bip)?`<div class="inst"><img src="icon.svg" alt=""><div><p class="r">${T().inst}</p><p>${IOS?T().instI:T().instA}</p>${bip?`<button class="btn go" data-a="install">${T().instB}</button>`:''}</div><button class="x" data-a="noinst" aria-label="${T().close}">${ic('x')}</button></div>`:'';
@@ -170,9 +178,9 @@ function savedView(){
 const scene=(tot,x='')=>`<div class="scene"><i class="cl"></i><i class="cl c2"></i><i class="hill"></i>${x}<button class="pet" data-a="pet" aria-label="${T().pet}">${sheep(tot)}</button></div>`;
 function woolView(){
   const t=T(),xs=live(S.wool).sort((a,b)=>b[1].at-a[1].at),tot=total(),d=new Date(),mon=xs.reduce((s,[,v])=>{const e=new Date(v.at);return s+(e.getMonth()===d.getMonth()&&e.getFullYear()===d.getFullYear()?+v.v||0:0)},0),lv=LV.filter(x=>tot>=x).length-1,nx=LV[lv+1];
-  return`<div class="wgrid"><div>${scene(tot,`<h1>${t.woolT}</h1><b class="sum">${usd(tot)}</b><p>${t.total}</p>`)}<div class="box prog"><div class="lv"><b>${t.lv[lv]}</b><span>${nx?t.next(Math.ceil(nx-tot),t.lv[lv+1]):t.max}</span></div><div class="bar"><i style="width:${nx?Math.max(4,Math.min(100,tot/nx*100)):100}%"></i></div><div class="two"><div><b>${usd(mon)}</b><span>${t.mon}</span></div><div><b>${xs.length}</b><span>${t.cnt}</span></div></div></div></div>
+  return`<div class="wgrid"><div>${scene(tot,`<h1>${nm()?t.woolN(esc(nm())):t.woolT}</h1><b class="sum">${usd(tot)}</b><p>${t.total}</p>`)}<div class="box prog"><div class="lv"><b>${t.lv[lv]}</b><span>${nx?t.next(Math.ceil(nx-tot),t.lv[lv+1]):t.max}</span></div><div class="bar"><i style="width:${nx?Math.max(4,Math.min(100,tot/nx*100)):100}%"></i></div><div class="two"><div><b>${usd(mon)}</b><span>${t.mon}</span></div><div><b>${xs.length}</b><span>${t.cnt}</span></div></div></div></div>
 <div><section><div class="sh"><h2>${t.hist}</h2><button class="txt" data-a="other">${t.other}</button></div><div class="group">${xs.map(([k,v])=>`<div class="rowi"><span>${esc(v.t)}<small>${esc(new Intl.DateTimeFormat(loc(),{month:'short',day:'numeric'}).format(new Date(+v.at||0)))}</small></span><strong>${usd(+v.v||0)}</strong><button class="x" data-a="del" data-id="${esc(k)}" aria-label="${t.del}">${ic('x')}</button></div>`).join('')||`<div class="rowi"><span>${t.noW}<small>${t.noWS}</small></span></div>`}</div></section>
-<section><div class="sh"><h2>${t.set}</h2></div><div class="group">${SITE&&ACC.url?`<button class="rowi" data-a="acc">${ic('user')}<span>${me?esc(me.email):t.aRow}<small>${me?(synced?t.aOk:t.aOff):t.aRowS}</small></span>${ic('next')}</button>`:''}<button class="rowi" data-a="likes">${ic('saved')}<span>${t.likes}</span>${ic('next')}</button><button class="rowi" data-a="where">${ic('pin')}<span>${esc(spot())}</span>${ic('next')}</button>${me?'':`<button class="rowi" data-a="move">${ic('phone')}<span>${t.move}<small>${synced?t.sync:t.local}</small></span>${ic('next')}</button>`}</div></section></div></div>`;
+<section><div class="sh"><h2>${t.set}</h2></div><div class="group">${SITE&&ACC.url?`<button class="rowi" data-a="acc">${ic('user')}<span>${me?esc(me.email):t.aRow}<small>${me?(synced?t.aOk:t.aOff):t.aRowS}</small></span>${ic('next')}</button>`:''}<button class="rowi" data-a="name">${ic('user')}<span>${nm()?esc(nm())+`<small>${t.nameL}</small>`:t.nameAdd}</span>${ic('next')}</button><button class="rowi" data-a="likes">${ic('saved')}<span>${t.likes}</span>${ic('next')}</button><button class="rowi" data-a="where">${ic('pin')}<span>${esc(spot())}</span>${ic('next')}</button>${me?'':`<button class="rowi" data-a="move">${ic('phone')}<span>${t.move}<small>${synced?t.sync:t.local}</small></span>${ic('next')}</button>`}</div></section></div></div>`;
 }
 function draw(){
   document.documentElement.lang=zh()?'zh-Hans':'en';const t=T(),n=live(S.saved).filter(([i])=>get(i)).length;
@@ -204,17 +212,17 @@ ${x.wt?'':`<p class="lead">${esc(L(x.what))}</p>`}<div class="catch"><b>${t.catc
 where(o){const t=T();return wrap(`<form data-f="where"><h2>${t.where}</h2>${place(o,o.zip??(S.p.addr&&S.p.addr!=='@'?S.p.addr:S.p.zip))}<button class="btn go full">${t.show}</button></form>`)},
 days(){const t=T(),t0=dn(now().d),xs=pool().filter(x=>inCat(x,F.cat));return wrap(`<h2>${t.pickday}</h2><div class="cal">${Array.from({length:14},(_,i)=>{const d=iso(t0+i),n=xs.filter(x=>x.ds.includes(d)).length;return`<button data-a="day" data-v="${d}" aria-pressed="${F.day===d}"${n?'':' disabled'}><span>${esc(fmt(d,{weekday:'short'}))}</span><b>${+d.slice(8)}</b><small>${n?t.n(n):'–'}</small></button>`}).join('')}</div>`)},
 likes(o){return wrap(`<h2>${T().like}</h2>${chips(o.l??likes(),'lk')}<button class="btn go full" data-a="lksave">${T().done}</button>`)},
-hello(o){const t=T();return o.step===2?`<div class="in hi"><form data-f="hello2"><h2>${t.like}</h2><p class="lead">${t.likeS}</p>${chips(o.l??likes(),'lk')}<button class="btn go full">${t.show}</button></form></div>`:`${scene(150)}<div class="in hi"><form data-f="hello"><h2>${t.hi}</h2><p class="lead">${t.hiS}</p>${place(o,o.zip??(linkZip||(S.p.u?S.p.zip:'')))}<button class="btn go full">${t.start}</button></form></div>`},
+hello(o){const t=T();return o.step===2?`<div class="in hi"><form data-f="hello2"><h2>${t.like}</h2><p class="lead">${t.likeS}</p>${chips(o.l??likes(),'lk')}<button class="btn go full">${t.show}</button></form></div>`:`${scene(150)}<div class="in hi"><form data-f="hello"><h2>${nm()?t.hey(esc(nm())):t.hi}</h2><p class="lead">${nm()?t.hi+(zh()?'。':'. '):''}${t.hiS}</p>${place(o,o.zip??(linkZip||(S.p.u?S.p.zip:'')))}<button class="btn go full">${t.start}</button></form></div>`},
 got(o){const t=T();return wrap(`<form data-f="got"><h2>${t.gotH}</h2><label class="l" for="g-t">${t.what}</label><input id="g-t" maxlength="80" required value="${esc(o.t||'')}"><label class="l" for="g-v">${t.gotS}</label><div class="step"><button type="button" data-a="amt" data-v="-5" aria-label="-$5">−</button><input id="g-v" type="text" inputmode="decimal" required value="${esc(o.v===''||o.v==null?'10':o.v)}"><button type="button" data-a="amt" data-v="5" aria-label="+$5">+</button></div><button class="btn go full">${t.add}</button></form>`)},
 yay(o){const t=T();return`<div class="grab"></div><button class="cls" data-a="close" aria-label="${t.close}">${ic('x')}</button>${scene(total(),`<b class="sum">+${usd(o.v)}</b>${Array.from({length:14},(_,i)=>{const a=i/14*6.283;return`<i class="puff" style="--x:${Math.round(Math.cos(a)*(120+i%3*30))}px;--y:${Math.round(Math.sin(a)*(100+i%4*24))}px;animation-delay:${i%5*70}ms"></i>`}).join('')}`)}<div class="in mid"><h2>${t.yay}</h2><p class="lead">${t.tot(usd(total()))}</p><button class="btn go full" data-a="close">${t.done}</button></div>`},
 acc(o){const t=T();
   if(me)return wrap(`<h2>${t.aMe}</h2><p class="lead">${esc(me.email)}</p><p class="note">${synced?t.aOk:t.aOff}. ${t.aKeep}</p><button class="btn full" data-a="out">${t.aOut}</button>`);
   if(o.email)return wrap(`<form data-f="acc2"><h2>${t.aH2}</h2><p class="note">${t.aS2(esc(o.email))}</p><label class="l" for="a-c">${t.aCodeL}</label><input id="a-c" class="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]*" maxlength="12" required><p class="err" id="zerr" role="alert"></p><button class="btn go full">${t.aGo}</button><div class="lnk"><button type="button" data-a="again">${t.aAgain}</button><button type="button" data-a="other2">${t.aOther}</button></div></form>`);
   return wrap(`<form data-f="acc"><h2>${t.aH}</h2><p class="note">${t.aS}</p><label class="l" for="a-e">${t.aMail}</label><input id="a-e" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="200" required value="${esc(o.typed||'')}"><p class="err" id="zerr" role="alert"></p><button class="btn go full">${t.aSendB}</button><p class="note sm">${t.aPriv}</p></form>`)},
+name(o){const t=T();return wrap(`<form data-f="name"><h2>${t.nameH}</h2><p class="lead">${t.nameS}</p><label class="l" for="n-n">${t.nameL}</label><input id="n-n" maxlength="20" autocomplete="given-name" enterkeyhint="done" value="${esc(o.v??nm())}"><button class="btn go full">${t.nameOk}</button></form>`)},
 move(){const t=T();return wrap(`<h2>${t.move}</h2><p class="lead">${t.moveS}</p><textarea id="code" rows="4" aria-label="${t.move}"></textarea><div class="stick" style="position:static"><button class="btn" data-a="copy">${t.copy}</button><button class="btn go" data-a="load">${t.load}</button></div>`)}};
-const linkZip=(location.hash.match(/^#z(\d{5})$/)||[])[1]||'';
 const D=$('sheet');
-function show(o){const h=SH[o.k](o);if(h==null){hide();return}clearTimeout(bye);D.classList.remove('bye');sheet=o;D.className='k-'+o.k;D.innerHTML=h;document.body.classList.add('lock');if(!D.open)D.showModal();D.scrollTop=0;if(!/^(got|where|acc)$/.test(o.k))D.focus?.()}
+function show(o){const h=SH[o.k](o);if(h==null){hide();return}clearTimeout(bye);D.classList.remove('bye');sheet=o;D.className='k-'+o.k;D.innerHTML=h;document.body.classList.add('lock');if(!D.open)D.showModal();D.scrollTop=0;if(!/^(got|where|acc|name)$/.test(o.k))D.focus?.()}
 function redo(o){const y=D.scrollTop;sheet=o;D.innerHTML=SH[o.k](o);D.scrollTop=y}
 let bye=0;function hide(now){if(!D.open)return;clearTimeout(bye);if(now||matchMedia('(prefers-reduced-motion:reduce)').matches){D.close();return}D.classList.add('bye');bye=setTimeout(()=>D.close(),190)}
 D.tabIndex=-1;D.style.outline='none';
@@ -268,7 +276,7 @@ got(b){const x=get(b.dataset.id);show({k:'got',id:b.dataset.id,t:L(x?.title),v:+
 went(b){const v=S.saved[b.dataset.id];show({k:'got',id:b.dataset.id,t:L(v?.t),v:+v?.v||0})},
 nope(b){S.saved[b.dataset.id]={u:Date.now(),x:1};keep();draw()},
 gpt(){try{navigator.clipboard.writeText(gptQ()).then(()=>toast(T().gptC),()=>{})}catch(e){}},
-other:()=>show({k:'got',t:'',v:''}),where:()=>show({k:'where'}),likes:()=>show({k:'likes'}),move:()=>show({k:'move'}),acc:()=>show({k:'acc'}),again:()=>sendCode(sheet.email,m=>{const p=$('zerr');if(p)p.textContent=m}),other2(){const typed=sheet.email;ls('wool-code',null);show({k:'acc',typed})},out(){signOut();hide();draw();toast(T().aBye)},
+other:()=>show({k:'got',t:'',v:''}),where:()=>show({k:'where'}),likes:()=>show({k:'likes'}),name:()=>show({k:'name'}),move:()=>show({k:'move'}),acc:()=>show({k:'acc'}),again:()=>sendCode(sheet.email,m=>{const p=$('zerr');if(p)p.textContent=m}),other2(){const typed=sheet.email;ls('wool-code',null);show({k:'acc',typed})},out(){signOut();hide();draw();toast(T().aBye)},
 day(b){F.day=F.day===b.dataset.v?'any':b.dataset.v;if(sheet)hide();draw()},days:()=>show({k:'days'}),near(){F.far=F.far==='999'?'1.2':'999';draw()},free(){F.only=!F.only;draw()},cat(b){const v=b.dataset.v,far=!b.classList.contains('cat');F.cat=F.cat===v?'all':v;draw();const c=document.querySelector(`.cat[data-v=${v}]`);c?.scrollIntoView({block:'nearest',inline:'center'});if(far)scrollTo(0,0)},clear(){F={cat:'all',day:'any',far:'999',only:false,q:''};draw();scrollTo(0,0)},home(){location.hash='free'},retry(){feedErr=false;draw();loadFeed()},pet(b){b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop');toast(T().baa)},locate(b){const err=m=>{const p=$('zerr');if(p)p.textContent=m};err(T().looking);navigator.geolocation.getCurrentPosition(async g=>{try{await setPoint(+g.coords.latitude.toFixed(3),+g.coords.longitude.toFixed(3),'@');placed()}catch(e){err(T().zerr)}},()=>err(T().nogps),{timeout:12000,maximumAge:6e5})},
 lang(b){S.p={...S.p,lang:b.dataset.v,u:Date.now()};note='';keep();draw()},
 lk(b){const l=[...(sheet.l??likes())],i=l.indexOf(b.dataset.v);i<0?l.push(b.dataset.v):l.splice(i,1);sheet.l=l;b.setAttribute('aria-pressed',i<0)},
@@ -295,13 +303,16 @@ document.addEventListener('submit',async e=>{
   if((k==='where'||k==='hello')&&await setPlace($('zip').value.trim(),err))placed();
   if(k==='hello2'){S.p={...S.p,likes:sheet.l??likes(),seen:1,u:Date.now()};keep();hide();draw()}
   if(k==='acc')await sendCode($('a-e').value.trim().toLowerCase(),err);if(k==='acc2')await useCode(sheet.email,$('a-c').value.replace(/\D/g,''),err);
+  if(k==='name'){S.p={...S.p,name:nameOf($('n-n').value),u:Date.now()};keep();hide();route()}
   if(k==='got'){const at=Date.now(),v=Math.min(9999,Math.max(0,parseFloat($('g-v').value.replace(',','.'))||0)),id=sheet.id;S.wool['w'+at.toString(36)+Math.random().toString(36).slice(2,6)]={u:at,at,t:$('g-t').value.trim(),v,i:id||''};if(id&&has(S.saved,id))S.saved[id]={u:at,x:1};keep();draw();show({k:'yay',v})}
 });
 // After a place is set: the welcome goes on to its second step, the place sheet closes
 function placed(){keep();if(sheet?.k==='hello'){show({k:'hello',step:2});draw();return}hide();if(tab!=='free')location.hash='free';draw();scrollTo(0,0)}
 document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('list').innerHTML=list();$('gpt').innerHTML=gpt()}});
 function enter(){const m=$('main');m.classList.remove('enter');void m.offsetWidth;m.classList.add('enter')}
-function route(){const h=location.hash.slice(1),t=['saved','wool'].includes(h)?h:'free';const n=t!==tab;tab=t;draw();if(n){scrollTo(0,0);enter()}}
+function route(){const ps=location.hash.slice(1).split('&'),h=INST&&ps.length>1?'':ps[0],t=['saved','wool'].includes(h)?h:'free';
+  if(SITE&&IOS&&!INST){const x='#'+[t,linkZip&&'z'+linkZip,nm()&&'n='+encodeURIComponent(nm())].filter(Boolean).join('&');if(nm()&&location.hash!==x)history.replaceState(null,'',x)}
+  const n=t!==tab;tab=t;draw();if(n){scrollTo(0,0);enter()}}
 addEventListener('hashchange',route);
 // ---- start
 window.claude?.hot?.snapshot?.(()=>({F,s:sheet&&sheet.k!=='yay'?{...sheet,...($('zip')?{zip:$('zip').value}:{}),...($('g-t')?{t:$('g-t').value,v:$('g-v').value}:{})}:null}));
