@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:02:00-08:00",
+ "updated": "2026-12-28T16:56:31-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -5750,6 +5750,877 @@
    },
    "lat": 37.897,
    "lng": -122.0684
+  },
+  {
+   "id": "lib-qigong",
+   "cat": "workout",
+   "title": {
+    "en": "Qigong class in Mandarin",
+    "zh": "气功课，有普通话"
+   },
+   "place": "Marina Library",
+   "addr": "1890 Chestnut St, San Francisco",
+   "dates": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16"
+   ],
+   "start": "08:30",
+   "end": "09:15",
+   "lat": 37.8014,
+   "lng": -122.4342,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Slow, easy moves outdoors. The teacher speaks English and Mandarin.",
+    "zh": "户外慢动作，很轻松。老师说英语和普通话。"
+   },
+   "catch": {
+    "en": "It is outside. If it rains, there is no class.",
+    "zh": "在户外上课，下雨就取消。"
+   },
+   "tip": {
+    "en": "No class if it rains",
+    "zh": "下雨取消"
+   },
+   "how": "walkin",
+   "url": "https://sfpl.org/events/2027/01/02/activity-wild-goose-qigong-chunfu-cai",
+   "source": "https://sfpl.org/events/2027/01/02/activity-wild-goose-qigong-chunfu-cai",
+   "checked": "2026-12-28",
+   "art": "tree",
+   "tint": "mint",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Just go. You do not need to sign up or have a library card.",
+     "zh": "直接去，不用报名，也不用借书证。"
+    },
+    {
+     "en": "The library is closed at that time. Use the path next to the playground to get to the back courtyard.",
+     "zh": "那时图书馆还没开门。从游乐场旁边的小路走到后院。"
+    },
+    {
+     "en": "Wear warm, comfortable clothes. Be there by 8:25 AM.",
+     "zh": "穿暖和舒服的衣服，8:25 前到。"
+    },
+    {
+     "en": "Raining? Stay home, or call 415-355-2823.",
+     "zh": "下雨就别去，或打电话 415-355-2823 问。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the qigong class? I speak Mandarin.",
+    "zh": "你好，这里是气功课吗？我说普通话。"
+   }
+  },
+  {
+   "id": "lib-yoga-nb",
+   "cat": "yoga",
+   "title": {
+    "en": "Gentle yoga in North Beach",
+    "zh": "North Beach 舒缓瑜伽"
+   },
+   "place": "North Beach Library",
+   "addr": "850 Columbus Ave, San Francisco",
+   "dates": [
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13"
+   ],
+   "start": "13:15",
+   "end": "14:15",
+   "lat": 37.8025,
+   "lng": -122.4131,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Easy one-hour yoga with breathing. New people are welcome.",
+    "zh": "一小时轻松瑜伽和呼吸练习，新手也可以。"
+   },
+   "catch": {
+    "en": "You must reserve. Space is small.",
+    "zh": "必须预约，名额不多。"
+   },
+   "tip": {
+    "en": "Reserve first",
+    "zh": "要先预约"
+   },
+   "how": "web",
+   "url": "https://sfpl.org/events/2027/01/06/workshop-yoga-manisha",
+   "source": "https://sfpl.org/events/2027/01/06/workshop-yoga-manisha",
+   "checked": "2026-12-28",
+   "art": "lotus",
+   "tint": "lilac",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Email nbemgr@sfpl.org or call (415) 355-5626. You can copy the English sentence below.",
+     "zh": "发邮件到 nbemgr@sfpl.org，或打 (415) 355-5626。可以用下面的英文句子。"
+    },
+    {
+     "en": "Wait until they say you have a spot.",
+     "zh": "等他们确认有名额。"
+    },
+    {
+     "en": "Go to the Community Room at 1:10 PM.",
+     "zh": "1:10 到 Community Room（活动室）。"
+    },
+    {
+     "en": "Bring a yoga mat if you have one.",
+     "zh": "有瑜伽垫就带上。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I would like to reserve a spot for Yoga with Manisha this Wednesday.",
+    "zh": "你好，我想预约这周三 Manisha 的瑜伽课。"
+   }
+  },
+  {
+   "id": "lib-yoga-mb",
+   "cat": "yoga",
+   "title": {
+    "en": "Saturday morning yoga",
+    "zh": "周六早上瑜伽"
+   },
+   "place": "Mission Bay Library",
+   "addr": "960 4th St, San Francisco",
+   "dates": [
+    "2027-01-09"
+   ],
+   "start": "10:00",
+   "end": "11:00",
+   "lat": 37.7754,
+   "lng": -122.3932,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Gentle yoga for all levels. No sign-up.",
+    "zh": "舒缓瑜伽，什么水平都行，不用报名。"
+   },
+   "catch": {
+    "en": "They only lend a few mats.",
+    "zh": "可以借的瑜伽垫不多。"
+   },
+   "tip": {
+    "en": "Bring a mat if you can",
+    "zh": "最好自带瑜伽垫"
+   },
+   "how": "walkin",
+   "url": "https://sfpl.org/events/2027/01/09/activity-gentle-yoga-daniela",
+   "source": "https://sfpl.org/events/2027/01/09/activity-gentle-yoga-daniela",
+   "checked": "2026-12-28",
+   "art": "blossom",
+   "tint": "sky",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Just go. You do not need to sign up or have a library card.",
+     "zh": "直接去，不用报名，也不用借书证。"
+    },
+    {
+     "en": "Go to the Program Room by 9:50 AM.",
+     "zh": "9:50 前到 Program Room（活动室）。"
+    },
+    {
+     "en": "Bring a yoga mat if you have one. They lend a few.",
+     "zh": "有瑜伽垫就带上，图书馆能借几张。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free class. Where is it?",
+    "zh": "你好，我来上免费课，请问在哪里？"
+   }
+  },
+  {
+   "id": "lib-taichi-ggv",
+   "cat": "workout",
+   "title": {
+    "en": "Saturday tai chi",
+    "zh": "周六太极"
+   },
+   "place": "Golden Gate Valley Library",
+   "addr": "1801 Green St, San Francisco",
+   "dates": [
+    "2027-01-02"
+   ],
+   "start": "13:30",
+   "end": "14:30",
+   "lat": 37.7968,
+   "lng": -122.429,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "A calm one-hour tai chi class with Richard Fong.",
+    "zh": "Richard Fong 老师的一小时太极课。"
+   },
+   "catch": {
+    "en": "Windows and doors stay open, so it can be cold.",
+    "zh": "门窗会打开，可能有点冷。"
+   },
+   "tip": {
+    "en": "Bring a warm layer",
+    "zh": "带件外套"
+   },
+   "how": "walkin",
+   "url": "https://sfpl.org/events/2027/01/02/activity-tai-chi-wellness",
+   "source": "https://sfpl.org/events/2027/01/02/activity-tai-chi-wellness",
+   "checked": "2026-12-28",
+   "art": "tea",
+   "tint": "teal",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Just go. You do not need to sign up or have a library card.",
+     "zh": "直接去，不用报名，也不用借书证。"
+    },
+    {
+     "en": "Go to the program room by 1:25 PM.",
+     "zh": "1:25 前到活动室。"
+    },
+    {
+     "en": "Wear flat shoes and a warm layer.",
+     "zh": "穿平底鞋，带件外套。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free class. Where is it?",
+    "zh": "你好，我来上免费课，请问在哪里？"
+   }
+  },
+  {
+   "id": "lib-taichi-pre",
+   "cat": "workout",
+   "title": {
+    "en": "Tai chi for beginners",
+    "zh": "新手太极"
+   },
+   "place": "Presidio Library",
+   "addr": "3150 Sacramento St, San Francisco",
+   "dates": [
+    "2027-01-04",
+    "2027-01-11"
+   ],
+   "start": "13:30",
+   "end": "14:15",
+   "lat": 37.7889,
+   "lng": -122.4449,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Learn tai chi from zero with Patrick Lau. Every week.",
+    "zh": "跟 Patrick Lau 从零学太极，每周都有。"
+   },
+   "catch": {
+    "en": "The class right after it, at 2:15, is for advanced people.",
+    "zh": "2:15 的下一节是高级班。"
+   },
+   "tip": {
+    "en": "Go to the 1:30 class",
+    "zh": "去 1:30 那节"
+   },
+   "how": "walkin",
+   "url": "https://sfpl.org/events/2027/01/04/activity-beginners-tai-chi-patrick-lau",
+   "source": "https://sfpl.org/events/2027/01/04/activity-beginners-tai-chi-patrick-lau",
+   "checked": "2026-12-28",
+   "art": "sunflower",
+   "tint": "cream",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Just go. You do not need to sign up or have a library card.",
+     "zh": "直接去，不用报名，也不用借书证。"
+    },
+    {
+     "en": "Go to the Meeting Room by 1:25 PM.",
+     "zh": "1:25 前到 Meeting Room（会议室）。"
+    },
+    {
+     "en": "Wear flat shoes and comfortable clothes.",
+     "zh": "穿平底鞋和舒服的衣服。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free class. Where is it?",
+    "zh": "你好，我来上免费课，请问在哪里？"
+   }
+  },
+  {
+   "id": "lib-breath",
+   "cat": "yoga",
+   "title": {
+    "en": "Breathing + meditation",
+    "zh": "呼吸和冥想"
+   },
+   "place": "Richmond Library",
+   "addr": "351 9th Ave, San Francisco",
+   "dates": [
+    "2027-01-07"
+   ],
+   "start": "11:00",
+   "end": "12:00",
+   "lat": 37.7819,
+   "lng": -122.4681,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Easy breathing to relax, then slow qigong moves.",
+    "zh": "轻松的呼吸放松，再做慢慢的气功动作。"
+   },
+   "catch": {
+    "en": "Taught in English.",
+    "zh": "用英语上课。"
+   },
+   "tip": {
+    "en": "No sign-up",
+    "zh": "不用报名"
+   },
+   "how": "walkin",
+   "url": "https://sfpl.org/events/2027/01/07/workshop-breath-meditation-don-narin",
+   "source": "https://sfpl.org/events/2027/01/07/workshop-breath-meditation-don-narin",
+   "checked": "2026-12-28",
+   "art": "hibiscus",
+   "tint": "pink",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Just go. You do not need to sign up or have a library card.",
+     "zh": "直接去，不用报名，也不用借书证。"
+    },
+    {
+     "en": "Go to the Meeting Room by 10:55 AM.",
+     "zh": "10:55 前到 Meeting Room（会议室）。"
+    },
+    {
+     "en": "Wear comfortable clothes.",
+     "zh": "穿舒服的衣服。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the free class. Where is it?",
+    "zh": "你好，我来上免费课，请问在哪里？"
+   }
+  },
+  {
+   "id": "lib-yoga-ing",
+   "cat": "yoga",
+   "title": {
+    "en": "Yoga after work",
+    "zh": "下班后瑜伽"
+   },
+   "place": "Ingleside Library",
+   "addr": "1298 Ocean Ave, San Francisco",
+   "dates": [
+    "2027-01-06"
+   ],
+   "start": "18:00",
+   "end": "19:00",
+   "lat": 37.7242,
+   "lng": -122.4563,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "One hour of yoga in the evening, for all levels.",
+    "zh": "晚上一小时瑜伽，什么水平都行。"
+   },
+   "catch": {
+    "en": "You must call to reserve. Space is small.",
+    "zh": "必须打电话预约，名额不多。"
+   },
+   "tip": {
+    "en": "Call to reserve",
+    "zh": "要打电话预约"
+   },
+   "how": "web",
+   "url": "https://sfpl.org/events/2027/01/06/workshop-yoga-tendwell-collective",
+   "source": "https://sfpl.org/events/2027/01/06/workshop-yoga-tendwell-collective",
+   "checked": "2026-12-28",
+   "art": "lotus",
+   "tint": "sun",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Call (415) 355-2898 and ask for a spot. You can read the English sentence below.",
+     "zh": "打 (415) 355-2898 预约，可以照着念下面的英文。"
+    },
+    {
+     "en": "Go to the Meeting Room by 5:55 PM.",
+     "zh": "5:55 前到 Meeting Room（会议室）。"
+    },
+    {
+     "en": "Bring a yoga mat if you have one. They lend a few.",
+     "zh": "有瑜伽垫就带上，图书馆能借几张。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I would like to reserve a spot for yoga on January 6, please.",
+    "zh": "你好，我想预约1月6日的瑜伽课。"
+   }
+  },
+  {
+   "id": "lib-knit",
+   "cat": "fun",
+   "title": {
+    "en": "Learn to knit",
+    "zh": "学织毛线"
+   },
+   "place": "Noe Valley Library",
+   "addr": "451 Jersey St, San Francisco",
+   "dates": [
+    "2027-01-02"
+   ],
+   "start": "10:00",
+   "end": "12:00",
+   "lat": 37.7502,
+   "lng": -122.4351,
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "A friendly knitting group. They have some yarn and tools to practice with.",
+    "zh": "友好的编织小组，有一些毛线和工具可以练习。"
+   },
+   "catch": {
+    "en": "It is on the first Saturday of each month. Yarn is limited.",
+    "zh": "每月第一个周六。毛线有限。"
+   },
+   "tip": {
+    "en": "Some yarn is provided",
+    "zh": "提供一些毛线"
+   },
+   "how": "walkin",
+   "url": "https://sfpl.org/events/2027/01/02/activity-noe-valley-knitting-circle",
+   "source": "https://sfpl.org/events/2027/01/02/activity-noe-valley-knitting-circle",
+   "checked": "2026-12-28",
+   "art": "basket",
+   "tint": "tomato",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "Just go. You do not need to sign up or have a library card.",
+     "zh": "直接去，不用报名，也不用借书证。"
+    },
+    {
+     "en": "Go to the Meeting Room any time from 10 AM.",
+     "zh": "10点后到 Meeting Room（会议室）。"
+    },
+    {
+     "en": "For your own project, bring your own yarn and needles.",
+     "zh": "想织自己的东西，就自带毛线和针。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am new. Can you show me how to start?",
+    "zh": "你好，我是新手，可以教我怎么开始吗？"
+   }
+  },
+  {
+   "id": "lib-passes",
+   "cat": "art",
+   "title": {
+    "en": "Library museum passes",
+    "zh": "借书证换博物馆票"
+   },
+   "place": "SF Public Library",
+   "addr": "100 Larkin St, San Francisco",
+   "dates": [],
+   "lat": 37.779,
+   "lng": -122.4157,
+   "worth": 25,
+   "free": "check",
+   "what": {
+    "en": "A free library card gets you passes to more than 12 museums and attractions.",
+    "zh": "免费借书证可以预约十多个博物馆和景点的票。"
+   },
+   "catch": {
+    "en": "Only for people who live in San Francisco. Some passes are free, some are only a discount. You can hold 2 at a time.",
+    "zh": "只限旧金山居民。有的票免费，有的只是打折。一次最多约2张。"
+   },
+   "tip": {
+    "en": "Need an SF library card",
+    "zh": "要有旧金山借书证"
+   },
+   "how": "web",
+   "url": "https://sfpl.libanswers.com/faq/97385",
+   "source": "https://sfpl.libanswers.com/faq/97385",
+   "checked": "2026-12-28",
+   "art": "ticket",
+   "tint": "navy",
+   "logo": "sfpl.png",
+   "steps": [
+    {
+     "en": "No card yet? Apply at sfpl.org, then go to any library with your photo ID to pick it up. It is free.",
+     "zh": "没有借书证？在 sfpl.org 申请，再带身份证件去任何分馆领取，免费。"
+    },
+    {
+     "en": "Open sfpl.discoverandgo.net. Type your card number and PIN.",
+     "zh": "打开 sfpl.discoverandgo.net，输入卡号和 PIN 密码。"
+    },
+    {
+     "en": "Pick a museum and a date. Check that the pass says free, not a discount.",
+     "zh": "选博物馆和日期，看清楚是免费还是打折。"
+    },
+    {
+     "en": "Only print or download it when you are sure. After that you cannot cancel.",
+     "zh": "确定要去再打印或下载，之后不能取消。"
+    },
+    {
+     "en": "Bring the pass and your ID. It works only for you, on that day.",
+     "zh": "带上票和身份证件，只限本人当天使用。"
+    },
+    {
+     "en": "New dates open on the 1st of each month.",
+     "zh": "每月1日放出新的日期。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I would like to get a free library card, please.",
+    "zh": "你好，我想办一张免费借书证。"
+   }
+  },
+  {
+   "id": "act-vuori-sf",
+   "cat": "yoga",
+   "title": {
+    "en": "Mat Pilates at Vuori",
+    "zh": "Vuori 店里垫上普拉提"
+   },
+   "place": "Vuori Union Street",
+   "addr": "2090 Union St, San Francisco",
+   "dates": [
+    "2027-01-09"
+   ],
+   "start": "07:45",
+   "end": "10:00",
+   "lat": 37.7974,
+   "lng": -122.4336,
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "One-hour Pilates class with a Solidcore teacher. Drinks and snacks after.",
+    "zh": "Solidcore 老师带一小时普拉提，课后有茶点。"
+   },
+   "catch": {
+    "en": "Class is 8 to 9 AM. You must RSVP and bring a mat.",
+    "zh": "8点到9点上课，要报名，自带垫子。"
+   },
+   "tip": {
+    "en": "RSVP and bring a mat",
+    "zh": "要报名，自带垫子"
+   },
+   "how": "web",
+   "url": "https://vuoriclothing.com/pages/events",
+   "source": "https://vuoriclothing.com/pages/events",
+   "checked": "2026-12-28",
+   "art": "ballet",
+   "tint": "pink",
+   "logo": "vuori.png",
+   "steps": [
+    {
+     "en": "Tap the green button. Find “Union St” and tap RSVP.",
+     "zh": "点绿色按钮，找到“Union St”，点 RSVP（报名）。"
+    },
+    {
+     "en": "Check that it says $0 before you finish.",
+     "zh": "完成前看清楚是 $0。"
+    },
+    {
+     "en": "Bring a yoga mat and water.",
+     "zh": "带瑜伽垫和水。"
+    },
+    {
+     "en": "Shopping after class is your choice. You do not have to buy.",
+     "zh": "下课后可以逛店，不用买。"
+    },
+    {
+     "en": "Be there at 7:45 AM to check in.",
+     "zh": "7:45 到店签到。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up for the free class today.",
+    "zh": "你好，我报名了今天的免费课。"
+   },
+   "guess": true
+  },
+  {
+   "id": "act-vuori-stan",
+   "cat": "yoga",
+   "title": {
+    "en": "Mat Pilates at Stanford",
+    "zh": "斯坦福垫上普拉提"
+   },
+   "place": "Vuori Stanford",
+   "addr": "1101 Stanford Shopping Center, Palo Alto",
+   "dates": [
+    "2027-01-17"
+   ],
+   "start": "09:00",
+   "end": "10:00",
+   "lat": 37.4433,
+   "lng": -122.1719,
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "One-hour Pilates class with JETSET, inside the store.",
+    "zh": "JETSET 老师在店里带一小时普拉提。"
+   },
+   "catch": {
+    "en": "You must RSVP and bring a mat.",
+    "zh": "要报名，自带垫子。"
+   },
+   "tip": {
+    "en": "RSVP and bring a mat",
+    "zh": "要报名，自带垫子"
+   },
+   "how": "web",
+   "url": "https://vuoriclothing.com/pages/events",
+   "source": "https://vuoriclothing.com/pages/events",
+   "checked": "2026-12-28",
+   "art": "ballet",
+   "tint": "sky",
+   "logo": "vuori.png",
+   "steps": [
+    {
+     "en": "Tap the green button. Find “Stanford” and tap RSVP.",
+     "zh": "点绿色按钮，找到“Stanford”，点 RSVP（报名）。"
+    },
+    {
+     "en": "Check that it says $0 before you finish.",
+     "zh": "完成前看清楚是 $0。"
+    },
+    {
+     "en": "Bring a yoga mat and water.",
+     "zh": "带瑜伽垫和水。"
+    },
+    {
+     "en": "Shopping after class is your choice. You do not have to buy.",
+     "zh": "下课后可以逛店，不用买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up for the free class today.",
+    "zh": "你好，我报名了今天的免费课。"
+   },
+   "guess": true
+  },
+  {
+   "id": "act-vuori-wc",
+   "cat": "yoga",
+   "title": {
+    "en": "Fast mat Pilates",
+    "zh": "快节奏垫上普拉提"
+   },
+   "place": "Vuori Broadway Plaza",
+   "addr": "1277 Broadway Plaza, Walnut Creek",
+   "dates": [
+    "2027-01-16"
+   ],
+   "start": "08:00",
+   "end": "09:00",
+   "lat": 37.8949,
+   "lng": -122.0587,
+   "worth": 30,
+   "free": "free",
+   "what": {
+    "en": "High-energy Pilates class with BodyRok.",
+    "zh": "BodyRok 老师带的高强度普拉提。"
+   },
+   "catch": {
+    "en": "You must RSVP and bring a mat. It is a harder class.",
+    "zh": "要报名，自带垫子。这节课比较累。"
+   },
+   "tip": {
+    "en": "RSVP and bring a mat",
+    "zh": "要报名，自带垫子"
+   },
+   "how": "web",
+   "url": "https://vuoriclothing.com/pages/events",
+   "source": "https://vuoriclothing.com/pages/events",
+   "checked": "2026-12-28",
+   "art": "muscle",
+   "tint": "lilac",
+   "logo": "vuori.png",
+   "steps": [
+    {
+     "en": "Tap the green button. Find “Broadway Plaza” and tap RSVP.",
+     "zh": "点绿色按钮，找到“Broadway Plaza”，点 RSVP（报名）。"
+    },
+    {
+     "en": "Check that it says $0 before you finish.",
+     "zh": "完成前看清楚是 $0。"
+    },
+    {
+     "en": "Bring a yoga mat and water.",
+     "zh": "带瑜伽垫和水。"
+    },
+    {
+     "en": "Shopping after class is your choice. You do not have to buy.",
+     "zh": "下课后可以逛店，不用买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up for the free class today.",
+    "zh": "你好，我报名了今天的免费课。"
+   },
+   "guess": true
+  },
+  {
+   "id": "app-noahs",
+   "cat": "food",
+   "title": {
+    "en": "Free bagel + cream cheese",
+    "zh": "免费贝果加奶油奶酪"
+   },
+   "place": "Noah’s NY Bagels",
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "worth": 5,
+   "free": "buy",
+   "what": {
+    "en": "Join Noah’s Rewards and get one free bagel with cream cheese. Members also get a free coffee with an app order.",
+    "zh": "加入 Noah’s 会员，送一个贝果加奶油奶酪。会员用 App 下单还送咖啡。"
+   },
+   "catch": {
+    "en": "You must buy one more thing. The bagel ends 14 days after you join. The coffee is app or web orders only.",
+    "zh": "要另外买一样东西。贝果14天内有效。咖啡只限 App 或网上下单。"
+   },
+   "tip": {
+    "en": "Buy one more thing",
+    "zh": "要另买一样东西"
+   },
+   "how": "app",
+   "url": "https://www.noahs.com/rewards",
+   "source": "https://www.noahs.com/rewards",
+   "checked": "2026-12-28",
+   "art": "bagel",
+   "tint": "sun",
+   "logo": "noahs.png",
+   "steps": [
+    {
+     "en": "Tap the green button and join. It is free.",
+     "zh": "点绿色按钮，免费加入会员。"
+    },
+    {
+     "en": "Open the Noah’s app and find the bagel reward. Use it within 14 days.",
+     "zh": "打开 Noah’s App，找到贝果奖励，14天内用。"
+    },
+    {
+     "en": "Add one cheap thing you want, then add the reward.",
+     "zh": "加一样便宜的东西，再加上奖励。"
+    },
+    {
+     "en": "Check the total before you pay. Only the other thing should cost money.",
+     "zh": "付款前看总价，应该只收另一样的钱。"
+    },
+    {
+     "en": "Another day, order in the app and add the free coffee. You cannot use both in one order.",
+     "zh": "改天用 App 点单，加上免费咖啡。两个奖励不能一起用。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free bagel reward. Can I use it here?",
+    "zh": "你好，我有免费贝果奖励，这里可以用吗？"
+   },
+   "kind": "app",
+   "spots": [
+    {
+     "addr": "2075 Chestnut St, San Francisco",
+     "lat": 37.8005,
+     "lng": -122.4374
+    },
+    {
+     "addr": "100 Bush St, San Francisco",
+     "lat": 37.7912,
+     "lng": -122.3998
+    },
+    {
+     "addr": "2300 16th St, San Francisco",
+     "lat": 37.7666,
+     "lng": -122.4103
+    },
+    {
+     "addr": "1521 Sloat Blvd, San Francisco",
+     "lat": 37.7343,
+     "lng": -122.4892
+    }
+   ],
+   "guess": true
+  },
+  {
+   "id": "bd-noahs",
+   "cat": "bday",
+   "title": {
+    "en": "Free egg sandwich",
+    "zh": "免费鸡蛋三明治"
+   },
+   "place": "Noah’s NY Bagels",
+   "addr": "Find a place near you in the app",
+   "dates": [],
+   "worth": 8,
+   "free": "buy",
+   "what": {
+    "en": "Members get one free egg sandwich for their birthday.",
+    "zh": "会员生日送一个鸡蛋三明治。"
+   },
+   "catch": {
+    "en": "You must buy one more thing. It ends 14 days after you get it.",
+    "zh": "要另外买一样东西，收到后14天内有效。"
+   },
+   "tip": {
+    "en": "Buy one more thing",
+    "zh": "要另买一样东西"
+   },
+   "how": "app",
+   "url": "https://www.noahs.com/rewards",
+   "source": "https://www.noahs.com/rewards",
+   "checked": "2026-12-28",
+   "art": "cake",
+   "tint": "cream",
+   "logo": "noahs.png",
+   "steps": [
+    {
+     "en": "Join Noah’s Rewards before your birthday and add your birthday.",
+     "zh": "生日前加入 Noah’s 会员，填上生日。"
+    },
+    {
+     "en": "Look in the app near your birthday for the free sandwich.",
+     "zh": "生日前后在 App 里找免费三明治。"
+    },
+    {
+     "en": "Buy one small thing and use the reward within 14 days.",
+     "zh": "买一样小东西，14天内用掉奖励。"
+    },
+    {
+     "en": "Extra egg or toppings cost money.",
+     "zh": "加蛋、加料要付钱。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free birthday sandwich in the app.",
+    "zh": "你好，我 App 里有免费的生日三明治。"
+   },
+   "spots": [
+    {
+     "addr": "2075 Chestnut St, San Francisco",
+     "lat": 37.8005,
+     "lng": -122.4374
+    },
+    {
+     "addr": "100 Bush St, San Francisco",
+     "lat": 37.7912,
+     "lng": -122.3998
+    },
+    {
+     "addr": "2300 16th St, San Francisco",
+     "lat": 37.7666,
+     "lng": -122.4103
+    },
+    {
+     "addr": "1521 Sloat Blvd, San Francisco",
+     "lat": 37.7343,
+     "lng": -122.4892
+    }
+   ],
+   "guess": true
   }
  ]
 }
