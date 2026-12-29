@@ -13,7 +13,7 @@ wool:'<path d="M7 18a4 4 0 0 1-2.500-7A4 4 0 0 1 9 6.200a4.200 4.200 0 0 1 6.500
 pin:'<path d="M12 21s7-6 7-11.500a7 7 0 0 0-14 0C5 15 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.300"/>',
 time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',money:'<circle cx="12" cy="12" r="9"/><path d="M14.800 9.300c-.5-1-1.500-1.400-2.800-1.400-1.600 0-2.700.8-2.700 2 0 2.800 5.600 1.400 5.600 4.200 0 1.300-1.200 2.100-2.900 2.100-1.500 0-2.600-.6-3-1.700M12 6.300v11.400"/>',
 cal:'<path d="M4 6h16v14H4zM4 10.500h16M8 3.500V7M16 3.500V7"/>',car:'<path d="M3.500 16.500v-4l2-5.500h13l2 5.500v4zM3.500 12.500h17M6 16.500V19M18 16.500V19"/>',dir:'<path d="M20.500 3.500 3.500 10.500l7 3 3 7z"/>',
-find:'<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>',gps:'<circle cx="12" cy="12" r="6.500"/><circle cx="12" cy="12" r="2"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/>',down:'<path d="m7 10 5 5 5-5"/>',next:'<path d="m9.500 6 6 6-6 6"/>',x:'<path d="M7 7l10 10M17 7 7 17"/>',plus:'<path d="M12 5v14M5 12h14"/>',phone:'<path d="M7 3h10v18H7zM11 18h2"/>',ok:'<path d="m5 12.500 4.500 4.500L19 7.500"/>'};
+find:'<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>',gps:'<circle cx="12" cy="12" r="6.500"/><circle cx="12" cy="12" r="2"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/>',down:'<path d="m7 10 5 5 5-5"/>',spark:'<path d="M12 3l2 6.5L20.500 11.500 14 13.500 12 20l-2-6.500L3.500 11.500 10 9.500z"/>',next:'<path d="m9.500 6 6 6-6 6"/>',x:'<path d="M7 7l10 10M17 7 7 17"/>',plus:'<path d="M12 5v14M5 12h14"/>',phone:'<path d="M7 3h10v18H7zM11 18h2"/>',ok:'<path d="m5 12.500 4.500 4.500L19 7.500"/>'};
 const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ART[k]}</svg>`;
 const LV=[0,50,150,400,1000],CATS={trial:['ballet','lilac'],app:['phone','sky'],food:['taco','sun'],yoga:['lotus','mint'],workout:['lift','tomato'],fun:['mirrorball','pink'],art:['museum','teal'],bday:['birthday','cream']},LIKES=['food','yoga','workout','fun','art'],TINT=['sun','tomato','mint','sky','lilac','pink','teal','cream','navy'];
 const $=i=>document.getElementById(i),tidy=s=>String(s??'').replace(/[\u2018\u2019\u02bc\uff07]/g,"'"),esc=s=>tidy(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -92,12 +92,12 @@ const hit=(x,ws)=>{const h=[x.title.en,x.title.zh,x.place,L(x.what),x.what.en,x.
 // Web search costs nothing here: it opens ChatGPT with the question filled in. Only the zip code goes along, never the address
 const gptQ=()=>{const t=T();return t.gptQ(F.q.trim(),S.p.zip,likes().map(k=>t.cats[k]).filter(Boolean).join(zh()?'、':', '))};
 const gptB=c=>`<a class="btn ${c}" data-a="gpt" href="https://chatgpt.com/?hints=search&q=${q(gptQ())}" target="_blank" rel="noopener">${T().gptB}</a>`;
-const gpt=()=>`<div class="ask"><p class="r">${T().gptH}</p><p>${T().gptS}</p><div class="row">${gptB('go')}</div></div>`;
+const gpt=()=>{const t=T(),w=F.q.trim();return`<a class="gpt" data-a="gpt" href="https://chatgpt.com/?hints=search&q=${q(gptQ())}" target="_blank" rel="noopener">${ic('spark')}<span><b>${w?t.gptW(esc(w)):t.gptA}</b>${w?`<small>${t.gptS}</small>`:''}</span>${ic('next')}</a>`};
 function results(){
   const t=T(),t0=dn(now().d),q0=terms(),we=week();
   let xs=pool().filter(x=>inCat(x,F.cat)&&(!F.only||x.free==='free')&&(F.far==='999'||(x.mi!=null&&!x.tba&&x.mi<=+F.far))&&(!q0.length||hit(x,q0)));
   if(F.day!=='any')xs=xs.map(x=>{const d=x.ds.find(v=>F.day==='we'?we.includes(v):v===F.day);return d?{...x,next:d,in:dn(d)-t0}:null}).filter(Boolean);
-  return`<div class="sh res"><h2>${t.count(xs.length)}</h2><button class="txt" data-a="clear">${t.clear}</button></div>${xs.length?`<div class="grid">${xs.map(card).join('')}</div>`:F.q.trim()?`<p class="stamp">${t.noneQ}</p>`:empty(t.none,t.noneS,'clear',t.clear)}${F.q.trim()?gpt():''}`;
+  return`<div class="sh res"><h2>${t.count(xs.length)}</h2><button class="txt" data-a="clear">${t.clear}</button></div>${xs.length?`<div class="grid">${xs.map(card).join('')}</div>`:F.q.trim()?`<p class="stamp">${t.noneQ}</p>`:empty(t.none,t.noneS,'clear',t.clear)}`;
 }
 function home(){
   const t=T(),xs=pool(),near=xs.some(x=>x.mi!=null),dated=xs.filter(x=>x.next);
@@ -115,7 +115,7 @@ const pills=()=>{const t=T(),d=now().d,p=(a,v,on,l,m='')=>`<button class="pil" d
 function discover(){
   const t=T();
   return`<header class="top"><img src="icon.svg" alt=""><button class="where" data-a="where"><small>Cutting Sheep Wool</small><b><span>${esc(spot())}</span>${ic('down')}</b></button><a class="pill" href="#wool" aria-label="${t.woolT}">${ic('wool')}${usd(total())}</a></header>
-<label class="find">${ic('find')}<input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="${t.find}" aria-label="${t.find}" value="${esc(F.q)}"></label>
+<label class="find">${ic('find')}<input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="${t.find}" aria-label="${t.find}" value="${esc(F.q)}"></label><div id="gpt">${gpt()}</div>
 <div class="rail cats" role="group">${Object.entries(CATS).map(([k,[a]])=>`<button class="cat" data-a="cat" data-v="${k}" aria-pressed="${F.cat===k}"><i>${pic(a)}</i>${t.cats[k]}</button>`).join('')}</div>${pills()}<div id="list">${list()}</div>`;
 }
 // ---- installed-app extras, only on the standalone site (it has a manifest link)
@@ -258,7 +258,7 @@ document.addEventListener('submit',async e=>{
 });
 // After a place is set: the welcome goes on to its second step, the place sheet closes
 function placed(){keep();if(sheet?.k==='hello'){show({k:'hello',step:2});draw();return}hide();if(tab!=='free')location.hash='free';draw();scrollTo(0,0)}
-document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('list').innerHTML=list()}});
+document.addEventListener('input',e=>{if(e.target.id==='q'){F.q=e.target.value;$('list').innerHTML=list();$('gpt').innerHTML=gpt()}});
 function enter(){const m=$('main');m.classList.remove('enter');void m.offsetWidth;m.classList.add('enter')}
 function route(){const h=location.hash.slice(1),t=['saved','wool'].includes(h)?h:'free';const n=t!==tab;tab=t;draw();if(n){scrollTo(0,0);enter()}}
 addEventListener('hashchange',route);
@@ -277,5 +277,12 @@ const loadFeed=()=>fetch('feed.json').then(r=>{if(!r.ok)throw 0;return r.text()}
     doc.onSnapshot(s=>{const was=JSON.stringify(pack());if(s.exists)merge(s.data());if(!s.metadata.fromCache&&!canSync){canSync=true;push().then(()=>{if(tab==='wool')draw()})}if(JSON.stringify(pack())!==was){store();draw();if(S.p.seen&&sheet?.k==='hello')hide()}},()=>{doc=null;synced=false});
   }catch(e){}
 })();
-if(SITE){navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)fetch('feed.json').then(r=>r.text()).then(x=>JSON.parse(tidy(x))).then(j=>{if(j.updated!==feed?.updated){feed=j;if(!sheet)draw()}}).catch(()=>{})})}
+// The site checks for a new version when it opens, when it comes back to the front, and every 10 minutes. It reloads once per version, never while a sheet is open or a search is typed. Saved things are in localStorage and stay.
+const VER=document.querySelector('meta[name=app-version]')?.content;
+async function fresh(){
+  if(document.hidden)return;
+  try{const{v}=await fetch('version.json',{cache:'no-store'}).then(r=>r.json());if(VER&&v&&v!==VER&&!sheet&&!F.q&&sessionStorage.getItem('v')!==v){sessionStorage.setItem('v',v);store();location.reload();return}}catch(e){}
+  try{const j=JSON.parse(tidy(await fetch('feed.json',{cache:'no-cache'}).then(r=>r.text())));if(feed&&j.updated!==feed.updated){feed=j;if(!sheet)draw()}}catch(e){}
+}
+if(SITE){navigator.serviceWorker?.register('sw.js',{updateViaCache:'none'}).catch(()=>{});navigator.storage?.persist?.().catch(()=>{});document.addEventListener('visibilitychange',fresh);addEventListener('pageshow',e=>{if(e.persisted)fresh()});setInterval(fresh,6e5);setTimeout(fresh,3e3)}
 }
