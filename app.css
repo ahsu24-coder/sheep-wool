@@ -76,7 +76,7 @@ h1.big{font-size:32px;padding:20px 0 16px}
 .scene h1{font-size:17px}.sum{display:block;font:800 60px/1.05 var(--r);letter-spacing:-.03em}.scene p{font-weight:600}
 .hill{position:absolute;left:-25%;right:-25%;bottom:-190px;height:270px;border-radius:50%;background:light-dark(#6fd392,#1e6b45)}
 .cl{position:absolute;top:92px;left:7%;width:64px;height:20px;border-radius:99px;background:light-dark(#fff,#ffffff26);box-shadow:16px -11px 0 -1px light-dark(#fff,#ffffff26);animation:drift 14s ease-in-out infinite alternate}.c2{top:40px;left:auto;right:5%;scale:.8;animation-duration:19s}@keyframes drift{to{transform:translateX(26px)}}
-.pet{position:relative;display:block;width:min(262px,70%);margin:4px auto 0;padding-bottom:12px}.pet svg{display:block;width:100%;animation:breathe 3.4s ease-in-out infinite;transform-origin:50% 95%}.pet.hop{animation:hop .5s var(--spring)}
+.pet{position:relative;display:block;width:min(262px,70%);margin:4px auto 0;padding-bottom:12px}.pet svg{display:block;width:100%;overflow:visible}.shp{animation:breathe 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 95%}.pet.hop .shp{animation:hop .5s var(--spring)}.duo .pet{width:min(372px,100%)}
 @keyframes breathe{50%{transform:scale(1.018,.985)}}
 .box,.group{background:var(--card);border-radius:20px;border:1px solid var(--line)}
 .prog{position:relative;padding:18px;margin-top:-14px;box-shadow:0 8px 26px #0b2a1a14}
@@ -122,7 +122,7 @@ input,textarea{font:600 18px -apple-system,Inter,system-ui,sans-serif;width:100%
 .in .btn.full{width:100%;margin-top:20px;min-height:56px;font-size:17px}
 .err{color:light-dark(#b3203f,#ff9db1);font-weight:600;font-size:15px;margin:8px 2px 0}.err:empty{margin:0}
 .step{display:grid;grid-template-columns:62px 1fr 62px;gap:10px}.step input{text-align:center;font:800 32px var(--r);min-height:66px}.step button{border-radius:18px;background:var(--fill);font:800 28px var(--r)}
-.k-yay .scene{margin:0;padding-top:30px}.k-yay .pet{animation:hop .55s 2}.k-yay .cls{background:#fff;color:#111614}.mid{text-align:center}.mid .lead{color:var(--mute);margin-top:4px}
+.k-yay .scene{margin:0;padding-top:30px}.k-yay .shp{animation:hop .55s 2,breathe 3.4s 1.1s ease-in-out infinite}.k-yay .cls{background:#fff;color:#111614}.mid{text-align:center}.mid .lead{color:var(--mute);margin-top:4px}
 @keyframes hop{40%{transform:translateY(-24px) rotate(-3deg)}}
 .puff{position:absolute;left:50%;top:42%;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:10px 4px 0 -3px #fff,-9px 5px 0 -4px #fff;animation:puff 1.2s ease-out both}@keyframes puff{from{transform:none;opacity:1}to{transform:translate(var(--x),var(--y)) scale(.5);opacity:0}}
 #toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translate(-50%,24px);background:var(--ink);color:var(--bg);padding:0 18px;min-height:48px;border-radius:99px;max-width:92vw;opacity:0;pointer-events:none;transition:.3s var(--spring);z-index:9;display:flex;gap:14px;align-items:center;font-weight:600}
@@ -138,3 +138,9 @@ input,textarea{font:600 18px -apple-system,Inter,system-ui,sans-serif;width:100%
 .where small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.where{min-width:0}.k-name .lead{color:var(--mute);margin:6px 0 14px}.k-name .btn{margin-top:16px}
 .where .hey{font-size:15px;font-weight:700;color:var(--go)}
 .k-dot .lead{color:var(--mute);margin:6px 0 12px}.k-dot .steps{margin:0 0 14px;padding-inline-start:22px}.k-dot .steps li{margin:4px 0;font-size:17px}.k-dot textarea{font-size:15px;line-height:1.45;font-weight:500;padding:14px 16px;resize:none}.k-dot .btn{margin-top:12px}.dotc{margin-top:24px}
+/* the shearer */
+.bl{transform-origin:59px -70px;animation:sn1 1.5s ease-in-out infinite}.b2{animation-name:sn2}.arm{transform-origin:17px -73px;animation:reach 3s ease-in-out infinite}.head{transform-origin:0 -86px;animation:nod 3.4s ease-in-out infinite}.bit{transform-box:fill-box;transform-origin:50% 50%;animation:bit 3s ease-in infinite}
+@keyframes sn1{0%,60%,100%{transform:rotate(12deg)}30%{transform:rotate(1deg)}}@keyframes sn2{0%,60%,100%{transform:rotate(-12deg)}30%{transform:rotate(-1deg)}}@keyframes reach{50%{transform:rotate(-5deg)}}@keyframes nod{50%{transform:rotate(3deg)}}@keyframes bit{0%,15%{transform:scale(.2);opacity:0}30%{transform:none;opacity:1}80%{transform:translate(-14px,46px) rotate(70deg);opacity:1}100%{transform:translate(-16px,50px) rotate(80deg);opacity:0}}
+.k-yay .bl{animation-duration:.36s}.k-yay .arm{animation-duration:.72s}.k-yay .bit{animation-duration:.9s}
+.scene.me{margin:0;padding:12px 0 0;height:176px;position:sticky;top:0;z-index:2}.scene.me svg{position:relative;height:164px;width:auto;display:block;margin:auto}
+.lkr .l{margin:12px 0 6px}.opts{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:3px;margin:0 -3px}.opts button{flex:none;width:64px;height:64px;border-radius:18px;background:var(--fill);display:grid;place-items:center;overflow:hidden}.opts svg{width:60px;height:60px}.opts .girl *{animation:none}.opts button:has(.sw){width:48px;height:48px;border-radius:50%}.sw{width:36px;height:36px;border-radius:50%;border:1px solid var(--line)}.opts button[aria-pressed=true]{box-shadow:0 0 0 3px var(--go)}

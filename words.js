@@ -35,6 +35,7 @@ For how to get it, tell me to open my Cutting Sheep Wool app and search for the 
 Do not sign up, book, pay, or share my name, email, phone or address. Ask me first, every time.
 
 Now tell me what you saved.`,
+lookR:'Change my look',lookH:'My look',lookL:['Hair','Hair color','Skin','Glasses','Outfit','Outfit color'],lookO:[['Short','Long','Ponytail','Bun','Long and wavy'],0,0,['No glasses','Glasses'],['Overalls','Dress','Workout clothes','Top and jeans'],0],
 noneQ:'It is not on the checked list. Try a shorter word, or ask ChatGPT above.',gptA:'Search in ChatGPT',gptW:w=>`Search "${w}" in ChatGPT`,gptS:'It gets your zip code, not your address.',gptB:'Search in ChatGPT',gptC:'Question copied. Paste it if the box is empty.',
 gptQ:(w,z,l)=>`Search the web for free things near zip code ${z} in the next 14 days${w?`: ${w}`:''}. ${l?`I like: ${l}. `:''}Only show things that are really free. For each one give the place, date, any fee or rule in the fine print, and the sign-up link. Use simple English.`},
 zh:{tabs:{free:'发现',saved:'收藏',wool:'我的羊毛'},near:z=>`${z} 附近`,any:'不限距离',within:n=>`${n} 英里内`,onlyS:'完全免费',
@@ -72,5 +73,6 @@ dotM:(u,z,l)=>`请每天旧金山时间早上9点帮我做一次"羊毛检查"�
 不要替我注册、预约、付款，也不要把我的名字、邮箱、电话或地址给别人。每次都要先问我。
 
 现在请告诉我你记下了什么。`,
+lookR:'换我的形象',lookH:'我的形象',lookL:['发型','发色','肤色','眼镜','衣服','衣服颜色'],lookO:[['短发','长发','马尾','丸子头','长卷发'],0,0,['不戴眼镜','戴眼镜'],['背带裤','裙子','运动装','上衣和牛仔裤'],0],
 noneQ:'核实过的列表里没有。换个短一点的词，或者用上面的 ChatGPT 找。',gptA:'用 ChatGPT 搜索',gptW:w=>`用 ChatGPT 搜“${w}”`,gptS:'只发送邮编，不发送地址。',gptB:'用 ChatGPT 搜索',gptC:'问题已复制。如果输入框是空的，粘贴就行。',
 gptQ:(w,z,l)=>`请上网搜索美国邮编 ${z} 附近未来14天的免费活动和福利${w?`：${w}`:''}。${l?`我喜欢：${l}。`:''}只列真正免费的。每一项写清楚地点、日期、细则里的费用或条件，以及报名链接。请用简体中文回答。`}};
