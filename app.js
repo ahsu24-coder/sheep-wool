@@ -16,7 +16,7 @@ cal:'<path d="M4 6h16v14H4zM4 10.500h16M8 3.500V7M16 3.500V7"/>',car:'<path d="M
 find:'<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>',gps:'<circle cx="12" cy="12" r="6.500"/><circle cx="12" cy="12" r="2"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/>',down:'<path d="m7 10 5 5 5-5"/>',next:'<path d="m9.500 6 6 6-6 6"/>',x:'<path d="M7 7l10 10M17 7 7 17"/>',plus:'<path d="M12 5v14M5 12h14"/>',phone:'<path d="M7 3h10v18H7zM11 18h2"/>',ok:'<path d="m5 12.500 4.500 4.500L19 7.500"/>'};
 const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ART[k]}</svg>`;
 const LV=[0,50,150,400,1000],CATS={trial:['ballet','lilac'],app:['phone','sky'],food:['taco','sun'],yoga:['lotus','mint'],workout:['lift','tomato'],fun:['mirrorball','pink'],art:['museum','teal'],bday:['birthday','cream']},LIKES=['food','yoga','workout','fun','art'],TINT=['sun','tomato','mint','sky','lilac','pink','teal','cream','navy'];
-const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const $=i=>document.getElementById(i),tidy=s=>String(s??'').replace(/[\u2018\u2019\u02bc\uff07]/g,"'"),esc=s=>tidy(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k),url=u=>/^https:\/\//.test(u)?esc(u):'',q=encodeURIComponent;
 const cat=c=>LIKES.includes(c)||c==='bday'?c:'fun';
 // ---- saved state: every entry has u (last change) and x (removed), so two devices can be merged
@@ -87,8 +87,8 @@ const pool=()=>{const skip={};for(const[,v]of live(S.hidden))skip[v.c]=(skip[v.c
   const pts=x=>(x.in??0)*100+(x.mi??12)*(x.next?6:20)+(x.free==='buy'?400:0)-(likes().includes(x.cat)?60:0)+((skip[x.cat]||0)>=3?1000:0);
   return ready().filter(x=>!has(S.hidden,x.id)).sort((a,b)=>pts(a)-pts(b))};
 // Search over the checked list: every word must fit, filler words like "free" are ignored
-const terms=()=>F.q.toLowerCase().replace(/免费的?|附近的?/g,' ').split(/[\s,.!?，。]+/).filter(w=>w&&!/^(free|the|a|an|for|in|near|me|and|or|to|of|class|classes|places?)$/.test(w)).map(w=>w.length>3?w.replace(/s$/,''):w);
-const hit=(x,ws)=>{const h=[x.title.en,x.title.zh,x.place,L(x.what),x.what.en,x.what.zh,x.addr,WORDS.en.cats[x.cat],WORDS.zh.cats[x.cat],WORDS.en.cats[x.kind],WORDS.zh.cats[x.kind]].join(' ').toLowerCase();return ws.every(w=>h.includes(w))};
+const bare=s=>tidy(s).replace(/'/g,'').toLowerCase(),terms=()=>bare(F.q).replace(/免费的?|附近的?/g,' ').split(/[\s,.!?，。]+/).filter(w=>w&&!/^(free|the|a|an|for|in|near|me|and|or|to|of|class|classes|places?)$/.test(w)).map(w=>w.length>3?w.replace(/s$/,''):w);
+const hit=(x,ws)=>{const h=[x.title.en,x.title.zh,x.place,L(x.what),x.what.en,x.what.zh,x.addr,WORDS.en.cats[x.cat],WORDS.zh.cats[x.cat],WORDS.en.cats[x.kind],WORDS.zh.cats[x.kind]].map(bare).join(' ');return ws.every(w=>h.includes(w))};
 // Web search costs nothing here: it opens ChatGPT with the question filled in. Only the zip code goes along, never the address
 const gptQ=()=>{const t=T();return t.gptQ(F.q.trim(),S.p.zip,likes().map(k=>t.cats[k]).filter(Boolean).join(zh()?'、':', '))};
 const gptB=c=>`<a class="btn ${c}" data-a="gpt" href="https://chatgpt.com/?hints=search&q=${q(gptQ())}" target="_blank" rel="noopener">${T().gptB}</a>`;
@@ -267,7 +267,7 @@ window.claude?.hot?.snapshot?.(()=>({F,s:sheet&&sheet.k!=='yay'?{...sheet,...($(
 let pendSheet=null;
 const boot=d=>{if(d?.F)F={...F,...d.F};route();pendSheet=d?.s||null;if(pendSheet&&pendSheet.k!=='item'){show(pendSheet);pendSheet=null}else if(!S.p.seen)setTimeout(()=>{if(!S.p.seen&&!D.open)show({k:'hello'})},window.claude?.use?900:0)};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
-const loadFeed=()=>fetch('feed.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{feed=j;draw();enter();if(pendSheet){show(pendSheet);pendSheet=null}}).catch(()=>{feedErr=true;draw()});loadFeed();
+const loadFeed=()=>fetch('feed.json').then(r=>{if(!r.ok)throw 0;return r.text()}).then(x=>{const j=JSON.parse(tidy(x));feed=j;draw();enter();if(pendSheet){show(pendSheet);pendSheet=null}}).catch(()=>{feedErr=true;draw()});loadFeed();
 (async()=>{
   if(!window.claude?.use)return;
   claude.use('sample').then(async s=>{if(s&&(await s.limits()).webSearch){sample=s;draw()}}).catch(()=>{});
@@ -277,5 +277,5 @@ const loadFeed=()=>fetch('feed.json').then(r=>{if(!r.ok)throw 0;return r.json()}
     doc.onSnapshot(s=>{const was=JSON.stringify(pack());if(s.exists)merge(s.data());if(!s.metadata.fromCache&&!canSync){canSync=true;push().then(()=>{if(tab==='wool')draw()})}if(JSON.stringify(pack())!==was){store();draw();if(S.p.seen&&sheet?.k==='hello')hide()}},()=>{doc=null;synced=false});
   }catch(e){}
 })();
-if(SITE){navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)fetch('feed.json').then(r=>r.json()).then(j=>{if(j.updated!==feed?.updated){feed=j;if(!sheet)draw()}}).catch(()=>{})})}
+if(SITE){navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)fetch('feed.json').then(r=>r.text()).then(x=>JSON.parse(tidy(x))).then(j=>{if(j.updated!==feed?.updated){feed=j;if(!sheet)draw()}}).catch(()=>{})})}
 }
