@@ -20,6 +20,21 @@ stamp:d=>`List updated ${d}`,old:'This list is more than 2 days old. Open each p
 tba:'Address later',tbaS:'By email',steps:'How to get it',guess:'The page does not explain every step. If something looks different, ask the staff.',say:'You can say or show this',farH:'Worth a trip',farS:'More free things around the Bay Area',
 aRow:'Sign in with email',aRowS:'Not required. Keeps your wool safe',aOk:'Wool saved to your account',aOff:'Not saved online yet. The app will try again',aH:'Keep your wool safe',aS:'Sign in with your email. No password. Your wool comes back if you get a new phone.',aMail:'Your email',aSendB:'Send me a code',aPriv:'We save your email, zip code, likes and wool. Not your street address.',aH2:'Check your email',aS2:e=>`We sent a code to <b>${e}</b>. No email? Look in spam.`,aCodeL:'Code',aGo:'Sign in',aAgain:'Send a new code',aOther:'Use another email',aMe:'You are signed in',aKeep:'Sign in with the same email on any phone to see your wool there',aOut:'Sign out',aBye:'Signed out. Your wool is still on this phone.',aIn:'Signed in. Your wool is saved.',aLater:'Signed in. Your wool will save soon.',aSend:'Sending...',aLook:'Checking...',aSoon:n=>`You can ask for a new code in ${n} seconds.`,aCode:'Type the numbers from the email.',aWrong:'That code does not work. Use the newest email, or send a new code.',aWait:'Too many tries. Wait a few minutes, then try again.',aNo:'New sign-ups are closed. Ask the person who shared this app.',aBad:'Check the email address.',aNet:'No internet. Try again.',aFail:'The email was not sent. Try again later.',
 hey:n=>`Hi, ${n}`,pickN:n=>`Picked for ${n}`,woolN:n=>`${n}'s wool`,nameAdd:'Add your name',nameL:'Your name',nameH:'What is your name?',nameS:'The sheep will say hi to you.',nameOk:'Save',
+dotH:'Let your ChatGPT Dot look for you',dotS:'It reads our list every morning and tells you about the good ones.',dotB:'Show me how',dotR:'Ask my ChatGPT Dot',dotRS:'It checks the list every morning',dotL:'Message for your Dot',dotSt:['Copy the message.','Open ChatGPT and go to your Dot.','Paste it and send. Ask your Dot to say what it saved.'],dotC:'Copy message',dotF:'The message has your zip code and what you like. It does not have your name or address. To stop, tell your Dot "stop the sheep wool check".',
+dotM:(u,z,l)=>`Please do a "sheep wool check" every day at 9 AM San Francisco time.
+
+Read this page: ${u}
+It lists free things in the San Francisco area. Look at "New", "Ends soon" and "Next 7 days".
+
+Message me only if you find something good: easy to get to from zip code ${z}${l?`, and close to what I like (${l})`:''}. Send 3 at most. For each one, tell me the name, the place, the day and time, and the catch. Use simple English.
+
+Do not send the same thing twice, unless it ends soon. If nothing is good, do not message me. If the page does not open, or its "List updated" date is more than 2 days old, tell me one time.
+
+For how to get it, tell me to open my Cutting Sheep Wool app and search for the place name.
+
+Do not sign up, book, pay, or share my name, email, phone or address. Ask me first, every time.
+
+Now tell me what you saved.`,
 noneQ:'It is not on the checked list. Try a shorter word, or ask ChatGPT above.',gptA:'Search in ChatGPT',gptW:w=>`Search "${w}" in ChatGPT`,gptS:'It gets your zip code, not your address.',gptB:'Search in ChatGPT',gptC:'Question copied. Paste it if the box is empty.',
 gptQ:(w,z,l)=>`Search the web for free things near zip code ${z} in the next 14 days${w?`: ${w}`:''}. ${l?`I like: ${l}. `:''}Only show things that are really free. For each one give the place, date, any fee or rule in the fine print, and the sign-up link. Use simple English.`},
 zh:{tabs:{free:'发现',saved:'收藏',wool:'我的羊毛'},near:z=>`${z} 附近`,any:'不限距离',within:n=>`${n} 英里内`,onlyS:'完全免费',
@@ -42,5 +57,20 @@ stamp:d=>`更新于 ${d}`,old:'列表超过2天没更新，去之前请先打开
 tba:'地址待定',tbaS:'邮件通知',steps:'怎么领',guess:'页面没有写清每一步。如果不一样，请问店员。',say:'可以直接说，或给对方看这句',farH:'值得跑一趟',farS:'湾区其他地方的免费好物',
 aRow:'用邮箱登录',aRowS:'可选，防止羊毛丢失',aOk:'羊毛已保存到你的账号',aOff:'还没保存到网上，稍后会自动再试',aH:'保护好你的羊毛',aS:'用邮箱登录，不用密码。换新手机，羊毛也能找回来。',aMail:'你的邮箱',aSendB:'发验证码给我',aPriv:'我们只保存你的邮箱、邮编、喜好和羊毛，不保存街道地址。',aH2:'查看你的邮箱',aS2:e=>`验证码已发到 <b>${e}</b>。没收到？看看垃圾邮件。`,aCodeL:'验证码',aGo:'登录',aAgain:'重新发送',aOther:'换一个邮箱',aMe:'你已登录',aKeep:'在任何手机上用同一个邮箱登录，都能看到你的羊毛',aOut:'退出登录',aBye:'已退出，羊毛还在这台手机上。',aIn:'已登录，羊毛已保存。',aLater:'已登录，羊毛稍后会保存。',aSend:'正在发送...',aLook:'正在检查...',aSoon:n=>`${n} 秒后可以重新发送。`,aCode:'请输入邮件里的数字。',aWrong:'验证码不对。请用最新的邮件，或重新发送。',aWait:'次数太多，请过几分钟再试。',aNo:'现在不能新注册，请联系分享这个 App 的人。',aBad:'请检查邮箱地址。',aNet:'没有网络，请再试一次。',aFail:'邮件没有发出，请稍后再试。',
 hey:n=>`${n}，你好`,pickN:n=>`为 ${n} 推荐`,woolN:n=>`${n} 的羊毛`,nameAdd:'加上你的名字',nameL:'你的名字',nameH:'你叫什么名字？',nameS:'小羊会跟你打招呼。',nameOk:'保存',
+dotH:'让 ChatGPT Dot 帮你找',dotS:'它每天早上看我们的清单，有好的就告诉你。',dotB:'怎么设置',dotR:'交给我的 ChatGPT Dot',dotRS:'每天早上帮你看清单',dotL:'发给 Dot 的话',dotSt:['复制下面这段话。','打开 ChatGPT，进入你的 Dot。','粘贴并发送，让 Dot 说说它记下了什么。'],dotC:'复制这段话',dotF:'这段话里有你的邮编和喜好，没有你的名字和地址。想停止，就跟 Dot 说"停止羊毛检查"。',
+dotM:(u,z,l)=>`请每天旧金山时间早上9点帮我做一次"羊毛检查"。
+
+打开这个网页：${u}
+上面是旧金山一带的免费好物。请看 "New"（新增）、"Ends soon"（快结束）和 "Next 7 days"（未来7天）。
+
+有好的才发消息给我：从邮编 ${z} 过去方便${l?`，并且接近我喜欢的（${l}）`:''}。每次最多3个。每个都告诉我名称、地点、日期时间和限制条件。请用简体中文，地点名称保留英文。
+
+同一个不要发两次，除非快结束了。没有好的就不用发。如果网页打不开，或者 "List updated" 的日期超过2天，告诉我一次就好。
+
+怎么领取，就让我打开"Cutting Sheep Wool"App，搜索地点名称。
+
+不要替我注册、预约、付款，也不要把我的名字、邮箱、电话或地址给别人。每次都要先问我。
+
+现在请告诉我你记下了什么。`,
 noneQ:'核实过的列表里没有。换个短一点的词，或者用上面的 ChatGPT 找。',gptA:'用 ChatGPT 搜索',gptW:w=>`用 ChatGPT 搜“${w}”`,gptS:'只发送邮编，不发送地址。',gptB:'用 ChatGPT 搜索',gptC:'问题已复制。如果输入框是空的，粘贴就行。',
 gptQ:(w,z,l)=>`请上网搜索美国邮编 ${z} 附近未来14天的免费活动和福利${w?`：${w}`:''}。${l?`我喜欢：${l}。`:''}只列真正免费的。每一项写清楚地点、日期、细则里的费用或条件，以及报名链接。请用简体中文回答。`}};
