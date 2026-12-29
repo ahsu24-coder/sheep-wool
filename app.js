@@ -13,7 +13,7 @@ wool:'<path d="M7 18a4 4 0 0 1-2.500-7A4 4 0 0 1 9 6.200a4.200 4.200 0 0 1 6.500
 pin:'<path d="M12 21s7-6 7-11.500a7 7 0 0 0-14 0C5 15 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.300"/>',
 time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',money:'<circle cx="12" cy="12" r="9"/><path d="M14.800 9.300c-.5-1-1.500-1.400-2.800-1.400-1.600 0-2.700.8-2.700 2 0 2.800 5.600 1.400 5.600 4.200 0 1.300-1.200 2.100-2.900 2.100-1.500 0-2.600-.6-3-1.700M12 6.300v11.400"/>',
 cal:'<path d="M4 6h16v14H4zM4 10.500h16M8 3.500V7M16 3.500V7"/>',car:'<path d="M3.500 16.500v-4l2-5.500h13l2 5.500v4zM3.500 12.500h17M6 16.500V19M18 16.500V19"/>',dir:'<path d="M20.500 3.500 3.500 10.500l7 3 3 7z"/>',
-find:'<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>',gps:'<circle cx="12" cy="12" r="6.500"/><circle cx="12" cy="12" r="2"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/>',down:'<path d="m7 10 5 5 5-5"/>',spark:'<path d="M12 3l2 6.5L20.500 11.500 14 13.500 12 20l-2-6.500L3.500 11.500 10 9.500z"/>',next:'<path d="m9.500 6 6 6-6 6"/>',x:'<path d="M7 7l10 10M17 7 7 17"/>',plus:'<path d="M12 5v14M5 12h14"/>',phone:'<path d="M7 3h10v18H7zM11 18h2"/>',ok:'<path d="m5 12.500 4.500 4.500L19 7.500"/>'};
+find:'<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>',gps:'<circle cx="12" cy="12" r="6.500"/><circle cx="12" cy="12" r="2"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/>',down:'<path d="m7 10 5 5 5-5"/>',spark:'<path d="M12 3l2 6.5L20.500 11.500 14 13.500 12 20l-2-6.500L3.500 11.500 10 9.500z"/>',next:'<path d="m9.500 6 6 6-6 6"/>',x:'<path d="M7 7l10 10M17 7 7 17"/>',plus:'<path d="M12 5v14M5 12h14"/>',user:'<circle cx="12" cy="8.500" r="4"/><path d="M4.500 20c.8-4 3.800-6 7.500-6s6.700 2 7.500 6"/>',phone:'<path d="M7 3h10v18H7zM11 18h2"/>',ok:'<path d="m5 12.500 4.500 4.500L19 7.500"/>'};
 const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ART[k]}</svg>`;
 const LV=[0,50,150,400,1000],CATS={trial:['ballet','lilac'],app:['phone','sky'],food:['taco','sun'],yoga:['lotus','mint'],workout:['lift','tomato'],fun:['mirrorball','pink'],art:['museum','teal'],bday:['birthday','cream']},LIKES=['food','yoga','workout','fun','art'],TINT=['sun','tomato','mint','sky','lilac','pink','teal','cream','navy'];
 const $=i=>document.getElementById(i),tidy=s=>String(s??'').replace(/[\u2018\u2019\u02bc\uff07]/g,"'"),esc=s=>tidy(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -38,9 +38,45 @@ function merge(r){
 }
 async function push(){
   if(!doc||!canSync)return;if(busy){again=true;return}
-  busy=true;try{await doc.set(pack());synced=true}catch(e){synced=false;if(e?.code==='invalid_argument')doc=null}
-  busy=false;if(again){again=false;push()}
+  const was=!!me+'|'+synced;busy=true;try{await doc.set(pack());synced=true}catch(e){synced=false;if(e?.code==='invalid_argument')doc=null}
+  busy=false;if(was!==!!me+'|'+synced&&tab==='wool')draw();if(again){again=false;push()}
 }
+// ---- optional sign-in on the site (Supabase): email, then a short code. Both values below are public by design; the database lets each person read only their own row (setup.sql). Empty values hide sign-in. Never put a secret key here.
+const ACC={url:'',key:''};
+let me=null,late=0;const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+async function api(path,body,at,head){
+  const res=await fetch(ACC.url+path,{method:body?'POST':'GET',headers:{apikey:ACC.key,...(body?{'Content-Type':'application/json'}:{}),...(at?{Authorization:'Bearer '+at}:{}),...head},body:body&&JSON.stringify(body)});
+  const x=await res.text();let j=null;try{j=JSON.parse(x)}catch(e){}
+  if(!res.ok)throw{status:res.status,code:j?.error_code||j?.code||''};return j;
+}
+const session=j=>{me={at:j.access_token,rt:j.refresh_token,exp:Date.now()+(+j.expires_in||3600)*1e3,uid:j.user.id,email:j.user.email};ls('wool-me',me)};
+// The key for a visit lasts about an hour. One tab at a time swaps it for a new one; if the service says it is no longer valid, she signs in again and her wool stays on the phone.
+async function access(){
+  const go=async()=>{me=ls('wool-me')||me;if(!me)throw{status:401};if(me.exp-Date.now()>6e4)return me.at;
+    try{session(await api('/auth/v1/token?grant_type=refresh_token',{refresh_token:me.rt}))}catch(e){if(e?.status===400||e?.status===401||e?.status===403)signOut();throw e}return me.at};
+  return navigator.locks?navigator.locks.request('wool-me',go):go();
+}
+function signOut(){me=null;doc=null;canSync=synced=false;ls('wool-me',null)}
+// Saving first reads what other phones saved, joins the two, then writes, so no phone erases another one's wool
+const cloud={async set(){
+  const at=await access(),uid=me.uid,was=JSON.stringify(pack()),far=(await api('/rest/v1/wool?select=state&user_id=eq.'+uid,null,at))?.[0]?.state;
+  if(me?.uid!==uid)return;
+  if(ls('wool-uid')!==uid){if(ls('wool-uid')){ls('wool-old',pack());S.saved={};S.hidden={};S.wool={}}if(far?.p?.likes?.length&&!likes().length)S.p.likes=far.p.likes}
+  merge(far);store();const all=pack();
+  await api('/rest/v1/wool?on_conflict=user_id',{user_id:uid,state:all,updated_at:new Date().toISOString()},at,{Prefer:'resolution=merge-duplicates,return=minimal'});
+  ls('wool-uid',uid);if(JSON.stringify(all)!==was&&!sheet&&!F.q)draw();
+}};
+async function sync(){if(!me)return;doc=cloud;canSync=true;await push()}
+const accErr=e=>{const t=T();return!e?.status?t.aNet:e.status===429?t.aWait:/signup|otp_disabled|not_allowed/.test(e.code)?t.aNo:/email/.test(e.code)&&!/send/.test(e.code)?t.aBad:t.aFail};
+async function sendCode(email,err){
+  if(busyA)return;const w=Math.ceil((late-Date.now())/1e3);if(w>0){err(T().aSoon(w));return}
+  busyA=true;err(T().aSend);try{await api('/auth/v1/otp',{email,create_user:true});late=Date.now()+6e4;ls('wool-code',{email,t:Date.now()});show({k:'acc',email});$('a-c')?.focus()}catch(e){err(accErr(e))}busyA=false;
+}
+async function useCode(email,token,err){
+  if(busyA)return;if(!/^\d{6,10}$/.test(token)){err(T().aCode);return}
+  busyA=true;err(T().aLook);try{session(await api('/auth/v1/verify',{type:'email',email,token}));ls('wool-code',null);await sync();hide();draw();toast(synced?T().aIn:T().aLater)}catch(e){err(e?.status===403||e?.status===400||e?.status===422?T().aWrong:accErr(e))}busyA=false;
+}
+let busyA=false;
 // ---- dates: the feed's times are in the feed's own time zone
 const nowIn=tz=>{const p={};try{new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value)}catch(e){return nowIn('America/Los_Angeles')}return{d:`${p.year}-${p.month}-${p.day}`,t:`${p.hour}:${p.minute}`}};
 const now=()=>nowIn(feed?.tz||'America/Los_Angeles');
@@ -136,7 +172,7 @@ function woolView(){
   const t=T(),xs=live(S.wool).sort((a,b)=>b[1].at-a[1].at),tot=total(),d=new Date(),mon=xs.reduce((s,[,v])=>{const e=new Date(v.at);return s+(e.getMonth()===d.getMonth()&&e.getFullYear()===d.getFullYear()?+v.v||0:0)},0),lv=LV.filter(x=>tot>=x).length-1,nx=LV[lv+1];
   return`<div class="wgrid"><div>${scene(tot,`<h1>${t.woolT}</h1><b class="sum">${usd(tot)}</b><p>${t.total}</p>`)}<div class="box prog"><div class="lv"><b>${t.lv[lv]}</b><span>${nx?t.next(Math.ceil(nx-tot),t.lv[lv+1]):t.max}</span></div><div class="bar"><i style="width:${nx?Math.max(4,Math.min(100,tot/nx*100)):100}%"></i></div><div class="two"><div><b>${usd(mon)}</b><span>${t.mon}</span></div><div><b>${xs.length}</b><span>${t.cnt}</span></div></div></div></div>
 <div><section><div class="sh"><h2>${t.hist}</h2><button class="txt" data-a="other">${t.other}</button></div><div class="group">${xs.map(([k,v])=>`<div class="rowi"><span>${esc(v.t)}<small>${esc(new Intl.DateTimeFormat(loc(),{month:'short',day:'numeric'}).format(new Date(+v.at||0)))}</small></span><strong>${usd(+v.v||0)}</strong><button class="x" data-a="del" data-id="${esc(k)}" aria-label="${t.del}">${ic('x')}</button></div>`).join('')||`<div class="rowi"><span>${t.noW}<small>${t.noWS}</small></span></div>`}</div></section>
-<section><div class="sh"><h2>${t.set}</h2></div><div class="group"><button class="rowi" data-a="likes">${ic('saved')}<span>${t.likes}</span>${ic('next')}</button><button class="rowi" data-a="where">${ic('pin')}<span>${esc(spot())}</span>${ic('next')}</button><button class="rowi" data-a="move">${ic('phone')}<span>${t.move}<small>${synced?t.sync:t.local}</small></span>${ic('next')}</button></div></section></div></div>`;
+<section><div class="sh"><h2>${t.set}</h2></div><div class="group">${SITE&&ACC.url?`<button class="rowi" data-a="acc">${ic('user')}<span>${me?esc(me.email):t.aRow}<small>${me?(synced?t.aOk:t.aOff):t.aRowS}</small></span>${ic('next')}</button>`:''}<button class="rowi" data-a="likes">${ic('saved')}<span>${t.likes}</span>${ic('next')}</button><button class="rowi" data-a="where">${ic('pin')}<span>${esc(spot())}</span>${ic('next')}</button>${me?'':`<button class="rowi" data-a="move">${ic('phone')}<span>${t.move}<small>${synced?t.sync:t.local}</small></span>${ic('next')}</button>`}</div></section></div></div>`;
 }
 function draw(){
   document.documentElement.lang=zh()?'zh-Hans':'en';const t=T(),n=live(S.saved).filter(([i])=>get(i)).length;
@@ -171,10 +207,14 @@ likes(o){return wrap(`<h2>${T().like}</h2>${chips(o.l??likes(),'lk')}<button cla
 hello(o){const t=T();return o.step===2?`<div class="in hi"><form data-f="hello2"><h2>${t.like}</h2><p class="lead">${t.likeS}</p>${chips(o.l??likes(),'lk')}<button class="btn go full">${t.show}</button></form></div>`:`${scene(150)}<div class="in hi"><form data-f="hello"><h2>${t.hi}</h2><p class="lead">${t.hiS}</p>${place(o,o.zip??(linkZip||(S.p.u?S.p.zip:'')))}<button class="btn go full">${t.start}</button></form></div>`},
 got(o){const t=T();return wrap(`<form data-f="got"><h2>${t.gotH}</h2><label class="l" for="g-t">${t.what}</label><input id="g-t" maxlength="80" required value="${esc(o.t||'')}"><label class="l" for="g-v">${t.gotS}</label><div class="step"><button type="button" data-a="amt" data-v="-5" aria-label="-$5">−</button><input id="g-v" type="text" inputmode="decimal" required value="${esc(o.v===''||o.v==null?'10':o.v)}"><button type="button" data-a="amt" data-v="5" aria-label="+$5">+</button></div><button class="btn go full">${t.add}</button></form>`)},
 yay(o){const t=T();return`<div class="grab"></div><button class="cls" data-a="close" aria-label="${t.close}">${ic('x')}</button>${scene(total(),`<b class="sum">+${usd(o.v)}</b>${Array.from({length:14},(_,i)=>{const a=i/14*6.283;return`<i class="puff" style="--x:${Math.round(Math.cos(a)*(120+i%3*30))}px;--y:${Math.round(Math.sin(a)*(100+i%4*24))}px;animation-delay:${i%5*70}ms"></i>`}).join('')}`)}<div class="in mid"><h2>${t.yay}</h2><p class="lead">${t.tot(usd(total()))}</p><button class="btn go full" data-a="close">${t.done}</button></div>`},
+acc(o){const t=T();
+  if(me)return wrap(`<h2>${t.aMe}</h2><p class="lead">${esc(me.email)}</p><p class="note">${synced?t.aOk:t.aOff}. ${t.aKeep}</p><button class="btn full" data-a="out">${t.aOut}</button>`);
+  if(o.email)return wrap(`<form data-f="acc2"><h2>${t.aH2}</h2><p class="note">${t.aS2(esc(o.email))}</p><label class="l" for="a-c">${t.aCodeL}</label><input id="a-c" class="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]*" maxlength="12" required><p class="err" id="zerr" role="alert"></p><button class="btn go full">${t.aGo}</button><div class="lnk"><button type="button" data-a="again">${t.aAgain}</button><button type="button" data-a="other2">${t.aOther}</button></div></form>`);
+  return wrap(`<form data-f="acc"><h2>${t.aH}</h2><p class="note">${t.aS}</p><label class="l" for="a-e">${t.aMail}</label><input id="a-e" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="200" required value="${esc(o.typed||'')}"><p class="err" id="zerr" role="alert"></p><button class="btn go full">${t.aSendB}</button><p class="note sm">${t.aPriv}</p></form>`)},
 move(){const t=T();return wrap(`<h2>${t.move}</h2><p class="lead">${t.moveS}</p><textarea id="code" rows="4" aria-label="${t.move}"></textarea><div class="stick" style="position:static"><button class="btn" data-a="copy">${t.copy}</button><button class="btn go" data-a="load">${t.load}</button></div>`)}};
 const linkZip=(location.hash.match(/^#z(\d{5})$/)||[])[1]||'';
 const D=$('sheet');
-function show(o){const h=SH[o.k](o);if(h==null){hide();return}clearTimeout(bye);D.classList.remove('bye');sheet=o;D.className='k-'+o.k;D.innerHTML=h;document.body.classList.add('lock');if(!D.open)D.showModal();D.scrollTop=0;if(!/^(got|where)$/.test(o.k))D.focus?.()}
+function show(o){const h=SH[o.k](o);if(h==null){hide();return}clearTimeout(bye);D.classList.remove('bye');sheet=o;D.className='k-'+o.k;D.innerHTML=h;document.body.classList.add('lock');if(!D.open)D.showModal();D.scrollTop=0;if(!/^(got|where|acc)$/.test(o.k))D.focus?.()}
 function redo(o){const y=D.scrollTop;sheet=o;D.innerHTML=SH[o.k](o);D.scrollTop=y}
 let bye=0;function hide(now){if(!D.open)return;clearTimeout(bye);if(now||matchMedia('(prefers-reduced-motion:reduce)').matches){D.close();return}D.classList.add('bye');bye=setTimeout(()=>D.close(),190)}
 D.tabIndex=-1;D.style.outline='none';
@@ -228,7 +268,7 @@ got(b){const x=get(b.dataset.id);show({k:'got',id:b.dataset.id,t:L(x?.title),v:+
 went(b){const v=S.saved[b.dataset.id];show({k:'got',id:b.dataset.id,t:L(v?.t),v:+v?.v||0})},
 nope(b){S.saved[b.dataset.id]={u:Date.now(),x:1};keep();draw()},
 gpt(){try{navigator.clipboard.writeText(gptQ()).then(()=>toast(T().gptC),()=>{})}catch(e){}},
-other:()=>show({k:'got',t:'',v:''}),where:()=>show({k:'where'}),likes:()=>show({k:'likes'}),move:()=>show({k:'move'}),
+other:()=>show({k:'got',t:'',v:''}),where:()=>show({k:'where'}),likes:()=>show({k:'likes'}),move:()=>show({k:'move'}),acc:()=>show({k:'acc'}),again:()=>sendCode(sheet.email,m=>{const p=$('zerr');if(p)p.textContent=m}),other2(){const typed=sheet.email;ls('wool-code',null);show({k:'acc',typed})},out(){signOut();hide();draw();toast(T().aBye)},
 day(b){F.day=F.day===b.dataset.v?'any':b.dataset.v;if(sheet)hide();draw()},days:()=>show({k:'days'}),near(){F.far=F.far==='999'?'1.2':'999';draw()},free(){F.only=!F.only;draw()},cat(b){const v=b.dataset.v,far=!b.classList.contains('cat');F.cat=F.cat===v?'all':v;draw();const c=document.querySelector(`.cat[data-v=${v}]`);c?.scrollIntoView({block:'nearest',inline:'center'});if(far)scrollTo(0,0)},clear(){F={cat:'all',day:'any',far:'999',only:false,q:''};draw();scrollTo(0,0)},home(){location.hash='free'},retry(){feedErr=false;draw();loadFeed()},pet(b){b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop');toast(T().baa)},locate(b){const err=m=>{const p=$('zerr');if(p)p.textContent=m};err(T().looking);navigator.geolocation.getCurrentPosition(async g=>{try{await setPoint(+g.coords.latitude.toFixed(3),+g.coords.longitude.toFixed(3),'@');placed()}catch(e){err(T().zerr)}},()=>err(T().nogps),{timeout:12000,maximumAge:6e5})},
 lang(b){S.p={...S.p,lang:b.dataset.v,u:Date.now()};note='';keep();draw()},
 lk(b){const l=[...(sheet.l??likes())],i=l.indexOf(b.dataset.v);i<0?l.push(b.dataset.v):l.splice(i,1);sheet.l=l;b.setAttribute('aria-pressed',i<0)},
@@ -254,6 +294,7 @@ document.addEventListener('submit',async e=>{
   e.preventDefault();const k=e.target.dataset.f,err=m=>{const p=$('zerr');if(p)p.textContent=m};
   if((k==='where'||k==='hello')&&await setPlace($('zip').value.trim(),err))placed();
   if(k==='hello2'){S.p={...S.p,likes:sheet.l??likes(),seen:1,u:Date.now()};keep();hide();draw()}
+  if(k==='acc')await sendCode($('a-e').value.trim().toLowerCase(),err);if(k==='acc2')await useCode(sheet.email,$('a-c').value.replace(/\D/g,''),err);
   if(k==='got'){const at=Date.now(),v=Math.min(9999,Math.max(0,parseFloat($('g-v').value.replace(',','.'))||0)),id=sheet.id;S.wool['w'+at.toString(36)+Math.random().toString(36).slice(2,6)]={u:at,at,t:$('g-t').value.trim(),v,i:id||''};if(id&&has(S.saved,id))S.saved[id]={u:at,x:1};keep();draw();show({k:'yay',v})}
 });
 // After a place is set: the welcome goes on to its second step, the place sheet closes
@@ -280,9 +321,14 @@ const loadFeed=()=>fetch('feed.json').then(r=>{if(!r.ok)throw 0;return r.text()}
 // The site checks for a new version when it opens, when it comes back to the front, and every 10 minutes. It reloads once per version, never while a sheet is open or a search is typed. Saved things are in localStorage and stay.
 const VER=document.querySelector('meta[name=app-version]')?.content;
 async function fresh(){
-  if(document.hidden)return;
+  if(document.hidden)return;sync();
   try{const{v}=await fetch('version.json',{cache:'no-store'}).then(r=>r.json());if(VER&&v&&v!==VER&&!sheet&&!F.q&&sessionStorage.getItem('v')!==v){sessionStorage.setItem('v',v);store();location.reload();return}}catch(e){}
   try{const j=JSON.parse(tidy(await fetch('feed.json',{cache:'no-cache'}).then(r=>r.text())));if(feed&&j.updated!==feed.updated){feed=j;if(!sheet)draw()}}catch(e){}
+}
+if(SITE&&ACC.url){me=ls('wool-me');sync();
+  // Getting the code from the mail app can make the phone restart this app: come back to the code step
+  const c=ls('wool-code');if(!me&&c&&Date.now()-c.t<9e5&&S.p.seen)setTimeout(()=>{if(!D.open)show({k:'acc',email:c.email})},300);
+  addEventListener('online',sync);addEventListener('storage',e=>{if(e.key==='wool-me'){me=ls('wool-me');if(me)sync();else signOut();if(!sheet)draw()}});
 }
 if(SITE){navigator.serviceWorker?.register('sw.js',{updateViaCache:'none'}).catch(()=>{});navigator.storage?.persist?.().catch(()=>{});document.addEventListener('visibilitychange',fresh);addEventListener('pageshow',e=>{if(e.persisted)fresh()});setInterval(fresh,6e5);setTimeout(fresh,3e3)}
 }
