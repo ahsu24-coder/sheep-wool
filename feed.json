@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:56:31-08:00",
+ "updated": "2026-12-28T17:10:31-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -6620,6 +6620,781 @@
      "lng": -122.4892
     }
    ],
+   "guess": true
+  },
+  {
+   "id": "st-moon",
+   "cat": "yoga",
+   "title": {
+    "en": "First Pilates machine class",
+    "zh": "器械普拉提首课"
+   },
+   "place": "Moon and Stars Studio",
+   "addr": "1262 9th Ave, San Francisco",
+   "dates": [],
+   "lat": 37.7648,
+   "lng": -122.4662,
+   "worth": 35,
+   "free": "free",
+   "what": {
+    "en": "Your first Reformer class is free. A Reformer is a bed with springs.",
+    "zh": "第一节 Reformer 课免费。Reformer 是带弹簧的床式器械。"
+   },
+   "catch": {
+    "en": "First class only. The page does not list more rules, so check that it says $0.",
+    "zh": "只限第一节。页面没写更多规定，看清楚是 $0。"
+   },
+   "tip": {
+    "en": "First class only",
+    "zh": "只限第一节"
+   },
+   "how": "web",
+   "url": "https://www.moonandstars.studio",
+   "source": "https://www.moonandstars.studio",
+   "checked": "2026-12-28",
+   "art": "cartwheel",
+   "tint": "pink",
+   "steps": [
+    {
+     "en": "Tap the green button, then tap Reformer Classes.",
+     "zh": "点绿色按钮，再点 Reformer Classes。"
+    },
+    {
+     "en": "Pick a beginner class and make an account.",
+     "zh": "选新手课，注册账号。"
+    },
+    {
+     "en": "Check that it says $0. If it asks for money, email info@moonandstars.studio first.",
+     "zh": "看清楚是 $0。如果要付钱，先发邮件问 info@moonandstars.studio。"
+    },
+    {
+     "en": "Ask if you need grip socks. Come 10 minutes early.",
+     "zh": "问一下要不要防滑袜，提前10分钟到。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time. Is my first Reformer class free?",
+    "zh": "你好，我第一次来，第一节 Reformer 课是免费的吗？"
+   },
+   "kind": "trial",
+   "guess": true
+  },
+  {
+   "id": "st-integral",
+   "cat": "yoga",
+   "title": {
+    "en": "First yoga class",
+    "zh": "瑜伽首课"
+   },
+   "place": "Integral Yoga Institute",
+   "addr": "770 Dolores St, San Francisco",
+   "dates": [],
+   "lat": 37.7571,
+   "lng": -122.426,
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Calm, classic yoga in a big old house. Your first class is free.",
+    "zh": "老房子里的传统舒缓瑜伽，第一节免费。"
+   },
+   "catch": {
+    "en": "New students only. You must type the code CLASS.",
+    "zh": "只限新学生，要输入代码 CLASS。"
+   },
+   "tip": {
+    "en": "Use the code CLASS",
+    "zh": "输入代码 CLASS"
+   },
+   "how": "web",
+   "url": "https://integralyogasf.org/about/classprices/",
+   "source": "https://integralyogasf.org/about/classprices/",
+   "checked": "2026-12-28",
+   "art": "lotus",
+   "tint": "sun",
+   "steps": [
+    {
+     "en": "Tap the green button, then tap BOOK NOW.",
+     "zh": "点绿色按钮，再点 BOOK NOW。"
+    },
+    {
+     "en": "Pick an in-person class. Hatha Level 1 is good for beginners.",
+     "zh": "选到店的课（in person），新手选 Hatha Level 1。"
+    },
+    {
+     "en": "Type the code CLASS when you pay. The price should be $0.",
+     "zh": "付款时输入代码 CLASS，价格应该变成 $0。"
+    },
+    {
+     "en": "Doors open 15 minutes before class. They have mats there.",
+     "zh": "上课前15分钟开门，那里有瑜伽垫。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first class. I used the code CLASS.",
+    "zh": "你好，我第一次来，用了代码 CLASS。"
+   },
+   "kind": "trial",
+   "guess": true
+  },
+  {
+   "id": "st-noon",
+   "cat": "yoga",
+   "title": {
+    "en": "Free noon meditation",
+    "zh": "午间免费冥想"
+   },
+   "place": "Integral Yoga Institute",
+   "addr": "770 Dolores St, San Francisco",
+   "dates": [
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15"
+   ],
+   "start": "12:00",
+   "end": "12:35",
+   "lat": 37.7571,
+   "lng": -122.426,
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "35 quiet minutes with breathing and sitting. You can also join online.",
+    "zh": "35分钟呼吸和静坐，也可以在线参加。"
+   },
+   "catch": {
+    "en": "Every weekday. There is some chanting at the start and end.",
+    "zh": "周一到周五都有，开头和结尾会唱诵。"
+   },
+   "tip": {
+    "en": "Every weekday",
+    "zh": "周一到周五"
+   },
+   "how": "web",
+   "url": "https://integralyogasf.org/meditation/",
+   "source": "https://integralyogasf.org/meditation/",
+   "checked": "2026-12-28",
+   "art": "sparkles",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Tap the green button, then open the Class Schedule.",
+     "zh": "点绿色按钮，再打开 Class Schedule（课表）。"
+    },
+    {
+     "en": "Pick Noon Meditation and register. It is free.",
+     "zh": "选 Noon Meditation 报名，免费。"
+    },
+    {
+     "en": "Doors open at 11:45 AM. Come before 12.",
+     "zh": "11:45 开门，12点前到。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the noon meditation.",
+    "zh": "你好，我来参加午间冥想。"
+   }
+  },
+  {
+   "id": "st-faight",
+   "cat": "yoga",
+   "title": {
+    "en": "Pay-what-you-can yoga",
+    "zh": "随意付款的瑜伽"
+   },
+   "place": "The Faight Collective",
+   "addr": "475 Haight St, San Francisco",
+   "dates": [],
+   "lat": 37.772,
+   "lng": -122.43,
+   "worth": 20,
+   "free": "donate",
+   "what": {
+    "en": "Yoga in an art gallery, almost every day.",
+    "zh": "画廊里的瑜伽，几乎每天都有。"
+   },
+   "catch": {
+    "en": "They ask for a donation. You choose how much. Check the times on the page.",
+    "zh": "需要捐款，金额自己定。时间看页面。"
+   },
+   "tip": {
+    "en": "You choose the price",
+    "zh": "金额自己定"
+   },
+   "how": "web",
+   "url": "https://www.thefaight.com/spaces/yoga-wellness",
+   "source": "https://www.thefaight.com/spaces/yoga-wellness",
+   "checked": "2026-12-28",
+   "art": "hibiscus",
+   "tint": "cream",
+   "logo": "faight.png",
+   "steps": [
+    {
+     "en": "Tap the green button and look for this week's classes.",
+     "zh": "点绿色按钮，看这周的课。"
+    },
+    {
+     "en": "Pick a class and choose how much you want to pay.",
+     "zh": "选一节课，自己选付多少。"
+    },
+    {
+     "en": "Go upstairs to the gallery. Bring a mat if you have one.",
+     "zh": "上楼到画廊，有瑜伽垫就带上。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the donation yoga class?",
+    "zh": "你好，这里是捐款制瑜伽课吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "st-lotus",
+   "cat": "yoga",
+   "title": {
+    "en": "Yoga from $5",
+    "zh": "$5 起的瑜伽"
+   },
+   "place": "Lotusland Yoga",
+   "addr": "1360 Valencia St, San Francisco",
+   "dates": [],
+   "lat": 37.7511,
+   "lng": -122.4209,
+   "worth": 20,
+   "free": "donate",
+   "what": {
+    "en": "Community classes every day. You pay $5 to $25, as you like.",
+    "zh": "每天都有社区课，付 $5 到 $25，自己选。"
+   },
+   "catch": {
+    "en": "Not free. $5 is the lowest price. Other classes cost $22 or more.",
+    "zh": "不是免费，最低 $5。其他课要 $22 以上。"
+   },
+   "tip": {
+    "en": "Pay $5 or more",
+    "zh": "最低 $5"
+   },
+   "how": "web",
+   "url": "https://lotuslandyogasf.com/community-classes/",
+   "source": "https://lotuslandyogasf.com/community-classes/",
+   "checked": "2026-12-28",
+   "art": "sunflower",
+   "tint": "teal",
+   "steps": [
+    {
+     "en": "Tap the green button. It lists the community classes and times.",
+     "zh": "点绿色按钮，看社区课和时间。"
+    },
+    {
+     "en": "Book it, and pick the $5 price.",
+     "zh": "预约，选 $5。"
+    },
+    {
+     "en": "Only pick classes from this list. Other classes cost more.",
+     "zh": "只选这个列表里的课，其他课更贵。"
+    },
+    {
+     "en": "Bring your mat. Renting one is $3.",
+     "zh": "自带瑜伽垫，租一张 $3。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I booked the community class.",
+    "zh": "你好，我预约了社区课。"
+   }
+  },
+  {
+   "id": "st-spark",
+   "cat": "fun",
+   "title": {
+    "en": "First dance class",
+    "zh": "舞蹈首课"
+   },
+   "place": "Spark of Creation Studio",
+   "addr": "1 S Linden Ave, Suite 1, South San Francisco",
+   "dates": [],
+   "lat": 37.6421,
+   "lng": -122.4128,
+   "worth": 25,
+   "free": "free",
+   "what": {
+    "en": "Try one class of hip hop, jazz, tap, hula or Tahitian dance.",
+    "zh": "试一节街舞、爵士、踢踏、草裙舞或大溪地舞。"
+   },
+   "catch": {
+    "en": "New students only. Many classes are for kids, so ask for an adult class.",
+    "zh": "只限新学生。很多课是儿童课，要问成人课。"
+   },
+   "tip": {
+    "en": "Ask for an adult class",
+    "zh": "问清楚成人课"
+   },
+   "how": "web",
+   "url": "https://www.socstudio.com/free/",
+   "source": "https://www.socstudio.com/free/",
+   "checked": "2026-12-28",
+   "art": "dance",
+   "tint": "tomato",
+   "logo": "spark.png",
+   "steps": [
+    {
+     "en": "Tap the green button and fill in the form, or call (650) 588-3330.",
+     "zh": "点绿色按钮填表，或打 (650) 588-3330。"
+    },
+    {
+     "en": "Tell them you are an adult and which dance you like.",
+     "zh": "告诉他们你是成人，想学哪种舞。"
+    },
+    {
+     "en": "Wait for them to give you a day and time.",
+     "zh": "等他们告诉你日期和时间。"
+    },
+    {
+     "en": "Do not sign up for a plan before the free class.",
+     "zh": "免费课之前不用报课程。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am an adult beginner. Can I book the free trial class?",
+    "zh": "你好，我是成人新手，可以预约免费体验课吗？"
+   },
+   "kind": "trial",
+   "guess": true
+  },
+  {
+   "id": "st-bolly-sun",
+   "cat": "fun",
+   "title": {
+    "en": "Sunday Bollywood dance",
+    "zh": "周日宝莱坞舞"
+   },
+   "place": "Rae Studios at UN Plaza",
+   "addr": "UN Plaza, San Francisco",
+   "dates": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "start": "11:00",
+   "end": "12:00",
+   "lat": 37.78,
+   "lng": -122.414,
+   "worth": 27,
+   "free": "free",
+   "what": {
+    "en": "A fun BollyX dance workout for all levels.",
+    "zh": "好玩的 BollyX 舞蹈健身，什么水平都行。"
+   },
+   "catch": {
+    "en": "Sign up first. It is outside, so check the page if it rains.",
+    "zh": "先报名。在户外上课，下雨先看页面。"
+   },
+   "tip": {
+    "en": "Sign up first",
+    "zh": "要先报名"
+   },
+   "how": "web",
+   "url": "https://www.raestudios-sf.com/neighborhood-programs/un-plaza-fitness-court",
+   "source": "https://www.raestudios-sf.com/post/un-plaza-q1-2027",
+   "checked": "2026-12-28",
+   "art": "dance",
+   "tint": "sun",
+   "logo": "rae.png",
+   "steps": [
+    {
+     "en": "Tap the green button, then tap the sign-up link for UN Plaza.",
+     "zh": "点绿色按钮，再点 UN Plaza 的报名链接。"
+    },
+    {
+     "en": "Pick BollyX and your day. It should be $0.",
+     "zh": "选 BollyX 和日期，应该是 $0。"
+    },
+    {
+     "en": "Wear sneakers. Be there by 10:50 AM.",
+     "zh": "穿运动鞋，10:50 AM 前到。"
+    },
+    {
+     "en": "Cannot go? Cancel early so someone else can dance.",
+     "zh": "不能去就早点取消，把名额让给别人。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free dance class?",
+    "zh": "你好，这里是免费舞蹈课吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "st-bolly-mon",
+   "cat": "fun",
+   "title": {
+    "en": "Bollywood dance after work",
+    "zh": "下班后宝莱坞舞"
+   },
+   "place": "Rae Studios at UN Plaza",
+   "addr": "UN Plaza, San Francisco",
+   "dates": [
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-25"
+   ],
+   "start": "17:30",
+   "end": "18:30",
+   "lat": 37.78,
+   "lng": -122.414,
+   "worth": 27,
+   "free": "free",
+   "what": {
+    "en": "A fun BollyX dance workout for all levels.",
+    "zh": "好玩的 BollyX 舞蹈健身，什么水平都行。"
+   },
+   "catch": {
+    "en": "Sign up first. It is outside, so check the page if it rains.",
+    "zh": "先报名。在户外上课，下雨先看页面。"
+   },
+   "tip": {
+    "en": "Sign up first",
+    "zh": "要先报名"
+   },
+   "how": "web",
+   "url": "https://www.raestudios-sf.com/neighborhood-programs/un-plaza-fitness-court",
+   "source": "https://www.raestudios-sf.com/post/un-plaza-q1-2027",
+   "checked": "2026-12-28",
+   "art": "disco",
+   "tint": "pink",
+   "logo": "rae.png",
+   "steps": [
+    {
+     "en": "Tap the green button, then tap the sign-up link for UN Plaza.",
+     "zh": "点绿色按钮，再点 UN Plaza 的报名链接。"
+    },
+    {
+     "en": "Pick BollyX and your day. It should be $0.",
+     "zh": "选 BollyX 和日期，应该是 $0。"
+    },
+    {
+     "en": "Wear sneakers. Be there by 5:20 PM.",
+     "zh": "穿运动鞋，5:20 PM 前到。"
+    },
+    {
+     "en": "Cannot go? Cancel early so someone else can dance.",
+     "zh": "不能去就早点取消，把名额让给别人。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free dance class?",
+    "zh": "你好，这里是免费舞蹈课吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "st-hiphop",
+   "cat": "fun",
+   "title": {
+    "en": "Beginner hip hop",
+    "zh": "新手街舞"
+   },
+   "place": "Rae Studios at UN Plaza",
+   "addr": "UN Plaza, San Francisco",
+   "dates": [
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26"
+   ],
+   "start": "17:30",
+   "end": "18:30",
+   "lat": 37.78,
+   "lng": -122.414,
+   "worth": 27,
+   "free": "free",
+   "what": {
+    "en": "Learn easy hip hop moves with Kait Skye.",
+    "zh": "跟 Kait Skye 学简单的街舞动作。"
+   },
+   "catch": {
+    "en": "Sign up first. It is outside, so check the page if it rains.",
+    "zh": "先报名。在户外上课，下雨先看页面。"
+   },
+   "tip": {
+    "en": "Sign up first",
+    "zh": "要先报名"
+   },
+   "how": "web",
+   "url": "https://www.raestudios-sf.com/neighborhood-programs/un-plaza-fitness-court",
+   "source": "https://www.raestudios-sf.com/post/un-plaza-q1-2027",
+   "checked": "2026-12-28",
+   "art": "shoe",
+   "tint": "sky",
+   "logo": "rae.png",
+   "steps": [
+    {
+     "en": "Tap the green button, then tap the sign-up link for UN Plaza.",
+     "zh": "点绿色按钮，再点 UN Plaza 的报名链接。"
+    },
+    {
+     "en": "Pick Hip Hop and your day. It should be $0.",
+     "zh": "选 Hip Hop 和日期，应该是 $0。"
+    },
+    {
+     "en": "Wear sneakers. Be there by 5:20 PM.",
+     "zh": "穿运动鞋，5:20 PM 前到。"
+    },
+    {
+     "en": "Cannot go? Cancel early so someone else can dance.",
+     "zh": "不能去就早点取消，把名额让给别人。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free dance class?",
+    "zh": "你好，这里是免费舞蹈课吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "zu-ggp-mon",
+   "cat": "workout",
+   "title": {
+    "en": "Zumba in the park",
+    "zh": "公园尊巴"
+   },
+   "place": "Golden Gate Park Carousel",
+   "addr": "320 Bowling Green Dr, San Francisco",
+   "dates": [
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-25"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "lat": 37.7684,
+   "lng": -122.4595,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Easy Latin dance workout outside, run by the city.",
+    "zh": "市政府办的户外拉丁舞健身，很简单。"
+   },
+   "catch": {
+    "en": "Outdoor classes start again on January 4. Rain can cancel them. Indoor city classes cost $5.",
+    "zh": "户外课1月4日重新开始，下雨可能取消。市里的室内课要 $5。"
+   },
+   "tip": {
+    "en": "Rain can cancel it",
+    "zh": "下雨可能取消"
+   },
+   "how": "walkin",
+   "url": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "source": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "checked": "2026-12-28",
+   "art": "cartwheel",
+   "tint": "mint",
+   "steps": [
+    {
+     "en": "Just go. The outdoor classes are free.",
+     "zh": "直接去，户外课免费。"
+    },
+    {
+     "en": "Meet by the Carousel.",
+     "zh": "在旋转木马旁边集合。"
+    },
+    {
+     "en": "Wear sneakers and bring water. Be there by 4:55 PM.",
+     "zh": "穿运动鞋，带水，4:55 PM 前到。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free Zumba class?",
+    "zh": "你好，这里是免费尊巴课吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "zu-ggp-sun",
+   "cat": "workout",
+   "title": {
+    "en": "Sunday Zumba in the park",
+    "zh": "周日公园尊巴"
+   },
+   "place": "Golden Gate Park Carousel",
+   "addr": "320 Bowling Green Dr, San Francisco",
+   "dates": [
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "start": "10:00",
+   "end": "11:00",
+   "lat": 37.7684,
+   "lng": -122.4595,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Easy Latin dance workout outside, run by the city.",
+    "zh": "市政府办的户外拉丁舞健身，很简单。"
+   },
+   "catch": {
+    "en": "Outdoor classes start again on January 4. Rain can cancel them. Indoor city classes cost $5.",
+    "zh": "户外课1月4日重新开始，下雨可能取消。市里的室内课要 $5。"
+   },
+   "tip": {
+    "en": "Rain can cancel it",
+    "zh": "下雨可能取消"
+   },
+   "how": "walkin",
+   "url": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "source": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "checked": "2026-12-28",
+   "art": "cartwheel",
+   "tint": "sky",
+   "steps": [
+    {
+     "en": "Just go. The outdoor classes are free.",
+     "zh": "直接去，户外课免费。"
+    },
+    {
+     "en": "Meet by the Carousel.",
+     "zh": "在旋转木马旁边集合。"
+    },
+    {
+     "en": "Wear sneakers and bring water. Be there by 9:55 AM.",
+     "zh": "穿运动鞋，带水，9:55 AM 前到。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free Zumba class?",
+    "zh": "你好，这里是免费尊巴课吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "zu-civic",
+   "cat": "workout",
+   "title": {
+    "en": "Lunch Zumba",
+    "zh": "午间尊巴"
+   },
+   "place": "Civic Center Plaza",
+   "addr": "Civic Center Plaza, San Francisco",
+   "dates": [
+    "2027-01-06",
+    "2027-01-08",
+    "2027-01-13",
+    "2027-01-15",
+    "2027-01-20",
+    "2027-01-22",
+    "2027-01-27",
+    "2027-01-29"
+   ],
+   "start": "12:00",
+   "end": "13:00",
+   "lat": 37.7792,
+   "lng": -122.4176,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Dance workout at lunch, across from City Hall.",
+    "zh": "中午在市政厅对面跳舞健身。"
+   },
+   "catch": {
+    "en": "Outdoor classes start again on January 4. Rain can cancel them. Indoor city classes cost $5.",
+    "zh": "户外课1月4日重新开始，下雨可能取消。市里的室内课要 $5。"
+   },
+   "tip": {
+    "en": "Rain can cancel it",
+    "zh": "下雨可能取消"
+   },
+   "how": "walkin",
+   "url": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "source": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "checked": "2026-12-28",
+   "art": "dance",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Just go. The outdoor classes are free.",
+     "zh": "直接去，户外课免费。"
+    },
+    {
+     "en": "Meet in the plaza across from City Hall.",
+     "zh": "在市政厅对面的广场集合。"
+    },
+    {
+     "en": "Wear sneakers and bring water. Be there by 11:55 AM.",
+     "zh": "穿运动鞋，带水，11:55 AM 前到。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free Zumba class?",
+    "zh": "你好，这里是免费尊巴课吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "zu-mission",
+   "cat": "workout",
+   "title": {
+    "en": "Thursday Zumba by the water",
+    "zh": "周四水边尊巴"
+   },
+   "place": "Mission Creek Park",
+   "addr": "401 Berry St, San Francisco",
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28"
+   ],
+   "start": "12:00",
+   "end": "13:00",
+   "lat": 37.7716,
+   "lng": -122.3985,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Dance workout outside, near the ballpark.",
+    "zh": "棒球场附近的户外舞蹈健身。"
+   },
+   "catch": {
+    "en": "Outdoor classes start again on January 4. Rain can cancel them. Indoor city classes cost $5.",
+    "zh": "户外课1月4日重新开始，下雨可能取消。市里的室内课要 $5。"
+   },
+   "tip": {
+    "en": "Rain can cancel it",
+    "zh": "下雨可能取消"
+   },
+   "how": "walkin",
+   "url": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "source": "https://recpark.sf.gov/1183/Zumba-in-the-Parks",
+   "checked": "2026-12-28",
+   "art": "shoes",
+   "tint": "sun",
+   "steps": [
+    {
+     "en": "Just go. The outdoor classes are free.",
+     "zh": "直接去，户外课免费。"
+    },
+    {
+     "en": "Meet at the outdoor space in the park.",
+     "zh": "在公园的户外场地集合。"
+    },
+    {
+     "en": "Wear sneakers and bring water. Be there by 11:55 AM.",
+     "zh": "穿运动鞋，带水，11:55 AM 前到。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is this the free Zumba class?",
+    "zh": "你好，这里是免费尊巴课吗？"
+   },
    "guess": true
   }
  ]
