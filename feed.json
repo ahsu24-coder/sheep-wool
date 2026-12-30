@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:23:31-08:00",
+ "updated": "2026-12-30T05:19:07-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -31,7 +31,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-14/",
    "source": "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-14/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7899,
    "lng": -122.415,
    "start": "09:45",
@@ -149,7 +149,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/spread-love-big-spoon-roasters-tasting/",
    "source": "https://sf.funcheap.com/spread-love-big-spoon-roasters-tasting/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7955,
    "lng": -122.3937,
    "start": "10:00",
@@ -210,7 +210,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-243/",
    "source": "https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-243/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7868,
    "lng": -122.4152,
    "start": "18:00",
@@ -300,64 +300,6 @@
    "guess": true
   },
   {
-   "id": "garden-yoga",
-   "cat": "yoga",
-   "title": {
-    "en": "Beginner yoga class",
-    "zh": "瑜伽入门课"
-   },
-   "place": "Yoga Garden SF",
-   "addr": "286 Divisadero St, San Francisco",
-   "dates": [
-    "2027-01-03",
-    "2027-01-17"
-   ],
-   "worth": 25,
-   "free": "free",
-   "what": {
-    "en": "90 minutes for beginners. Everything you need is there.",
-    "zh": "90分钟入门课，用品都准备好了。"
-   },
-   "catch": {
-    "en": "Sign up early. The class is small.",
-    "zh": "名额少，要早点报名。"
-   },
-   "how": "web",
-   "url": "https://www.yogagardensf.com/events/",
-   "source": "https://sf.funcheap.com/free-monthly-yoga-class-for-beginners-sf-95/",
-   "checked": "2026-12-28",
-   "lat": 37.7716,
-   "lng": -122.4368,
-   "start": "12:30",
-   "end": "14:00",
-   "art": "lotus",
-   "tint": "mint",
-   "tip": {
-    "en": "Small class, book early",
-    "zh": "名额少，早点约"
-   },
-   "logo": "yogagarden.png",
-   "steps": [
-    {
-     "en": "Tap the green button and find the free beginner class.",
-     "zh": "点绿色按钮，找免费初学者课。"
-    },
-    {
-     "en": "Sign up early. Check that the price is $0.",
-     "zh": "早点报名，确认是 $0。"
-    },
-    {
-     "en": "Come 10 minutes early. Mats and props are there.",
-     "zh": "提前10分钟到，瑜伽垫和用具都有。"
-    }
-   ],
-   "say": {
-    "en": "Hi, I signed up for the free beginner class.",
-    "zh": "你好，我报名了免费初学者课。"
-   },
-   "guess": true
-  },
-  {
    "id": "sfp-yoga",
    "cat": "yoga",
    "title": {
@@ -385,7 +327,7 @@
    "how": "walkin",
    "url": "https://www.theeastcut.org/salesforce-park/",
    "source": "https://www.theeastcut.org/salesforce-park/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7897,
    "lng": -122.3966,
    "start": "12:30",
@@ -444,7 +386,7 @@
    "how": "walkin",
    "url": "https://www.theeastcut.org/salesforce-park/",
    "source": "https://www.theeastcut.org/salesforce-park/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7897,
    "lng": -122.3966,
    "start": "18:00",
@@ -503,7 +445,7 @@
    "how": "walkin",
    "url": "https://www.theeastcut.org/salesforce-park/",
    "source": "https://www.theeastcut.org/salesforce-park/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7897,
    "lng": -122.3966,
    "start": "08:00",
@@ -562,7 +504,7 @@
    "how": "walkin",
    "url": "https://www.theeastcut.org/salesforce-park/",
    "source": "https://www.theeastcut.org/salesforce-park/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7897,
    "lng": -122.3966,
    "start": "13:00",
@@ -620,7 +562,7 @@
    "how": "walkin",
    "url": "https://www.theeastcut.org/salesforce-park/",
    "source": "https://www.theeastcut.org/salesforce-park/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7897,
    "lng": -122.3966,
    "start": "10:00",
@@ -800,7 +742,7 @@
    "how": "web",
    "url": "https://www.meetup.com/fitnesssf/",
    "source": "https://www.meetup.com/fitnesssf/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7722,
    "lng": -122.4583,
    "start": "10:45",
@@ -1441,7 +1383,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/6t2ZASRHHRm0oBb8Xv7L",
    "source": "https://partiful.com/e/6t2ZASRHHRm0oBb8Xv7L",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7876,
    "lng": -122.4201,
    "start": "19:00",
@@ -1509,7 +1451,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-286/",
    "source": "https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gate-park-286/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7722,
    "lng": -122.469,
    "start": "11:00",
@@ -1631,7 +1573,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/",
    "source": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7878,
    "lng": -122.4087,
    "start": "10:00",
@@ -1729,22 +1671,23 @@
    "place": "SF Botanical Garden",
    "addr": "1199 9th Ave, San Francisco",
    "dates": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-12"
    ],
    "worth": 15,
    "free": "free",
    "what": {
-    "en": "Free for everyone on New Year's Day.",
-    "zh": "元旦对所有人免费。"
+    "en": "Free for everyone on New Year's Day and on Tuesday, January 12.",
+    "zh": "元旦和1月12日（周二）对所有人免费。"
    },
    "catch": {
     "en": "Last entry is 4 PM. SF residents get in free every day.",
     "zh": "下午4点停止入场。旧金山居民每天都免费。"
    },
-   "how": "partiful",
-   "url": "https://partiful.com/e/KsMI93ZcnRTQcIFhGdab",
-   "source": "https://partiful.com/e/KsMI93ZcnRTQcIFhGdab",
-   "checked": "2026-12-29",
+   "how": "walkin",
+   "url": "https://sf.funcheap.com/san-francisco-botanical-gardens-free-day-2nd-tuesdays-67/",
+   "source": "https://sf.funcheap.com/san-francisco-botanical-gardens-free-day-2nd-tuesdays-67/",
+   "checked": "2026-12-30",
    "lat": 37.7677,
    "lng": -122.4699,
    "start": "07:30",
@@ -1758,8 +1701,8 @@
    "logo": "botanical.png",
    "steps": [
     {
-     "en": "January 1 is free for everyone. You can just walk in at 1199 9th Ave.",
-     "zh": "1月1日所有人免费，可以直接去 1199 9th Ave。"
+     "en": "January 1 and January 12 are free for everyone. Just walk in at 1199 9th Ave.",
+     "zh": "1月1日和1月12日所有人免费，直接去 1199 9th Ave。"
     },
     {
      "en": "Go in before 4 PM. That is the last entry.",
@@ -1801,7 +1744,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/qdmzjZ0HDEY5KK0QGLeY",
    "source": "https://partiful.com/e/qdmzjZ0HDEY5KK0QGLeY",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7802,
    "lng": -122.4162,
    "start": "10:00",
@@ -1862,7 +1805,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-168/",
    "source": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-168/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "lat": 37.7857,
    "lng": -122.401,
    "start": "11:00",
@@ -1923,7 +1866,7 @@
    "how": "web",
    "url": "https://www.famsf.org/visit/free-reduced-admission",
    "source": "https://www.famsf.org/visit/free-reduced-admission",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7715,
    "lng": -122.4687,
    "start": "09:30",
@@ -1987,7 +1930,7 @@
    "how": "web",
    "url": "https://www.famsf.org/visit/free-reduced-admission",
    "source": "https://www.famsf.org/visit/free-reduced-admission",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7845,
    "lng": -122.5008,
    "start": "09:30",
@@ -2047,7 +1990,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/moad-museum-of-the-african-diaspora-free-museum-day-sf-47/",
    "source": "https://sf.funcheap.com/moad-museum-of-the-african-diaspora-free-museum-day-sf-47/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "lat": 37.7866,
    "lng": -122.401,
    "start": "11:00",
@@ -2523,7 +2466,7 @@
    "how": "app",
    "url": "https://orangetheory.com/en-us/book-a-class1",
    "source": "https://orangetheory.com/en-us/book-a-class1",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "fire",
    "tint": "tomato",
    "us": true,
@@ -2614,7 +2557,7 @@
    "how": "web",
    "url": "https://livefitgym.com/signup/",
    "source": "https://livefitgym.com/signup/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "muscle",
    "tint": "sun",
    "spots": [
@@ -2698,7 +2641,7 @@
    "how": "app",
    "url": "https://www.planetfitness.com/daypass",
    "source": "https://www.planetfitness.com/daypass",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "run",
    "tint": "lilac",
    "us": true,
@@ -2768,7 +2711,7 @@
    "how": "app",
    "url": "https://abmixedmartialarts.com/free-class/",
    "source": "https://abmixedmartialarts.com/free-class/",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "boxing",
    "tint": "sky",
    "spots": [
@@ -4219,7 +4162,7 @@
     }
    ],
    "source": "https://sf.funcheap.com/sf-chamber-orchestra-rising-stars-years-celebration-palo-alto/",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "id": "pen-yoga-park",
@@ -4279,7 +4222,7 @@
    ],
    "guess": true,
    "source": "https://smcl.bibliocommons.com/v2/events/6ab4727c08693b0f73743501",
-   "checked": "2026-12-28"
+   "checked": "2026-12-30"
   },
   {
    "id": "pen-yoga-pacifica",
@@ -4335,7 +4278,7 @@
    ],
    "guess": true,
    "source": "https://smcl.bibliocommons.com/v2/events/6ae38b53de300e00451dc63d",
-   "checked": "2026-12-28"
+   "checked": "2026-12-30"
   },
   {
    "id": "pen-yoga-sancarlos",
@@ -4391,7 +4334,7 @@
    ],
    "guess": true,
    "source": "https://smcl.bibliocommons.com/v2/events/6ae4df449b955d531f7bcd21",
-   "checked": "2026-12-28"
+   "checked": "2026-12-30"
   },
   {
    "id": "pen-yoga-hmb",
@@ -4405,7 +4348,9 @@
    "dates": [
     "2027-01-04",
     "2027-01-11",
-    "2027-01-25"
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08"
    ],
    "start": "13:00",
    "end": "14:00",
@@ -4445,7 +4390,7 @@
    ],
    "guess": true,
    "source": "https://smcl.bibliocommons.com/v2/events/6ad8def5fee2d21deb24c95e",
-   "checked": "2026-12-28"
+   "checked": "2026-12-30"
   },
   {
    "id": "pen-walk",
@@ -4653,7 +4598,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
    "source": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "painting",
    "tint": "sun",
    "steps": [
@@ -4707,7 +4652,7 @@
    "how": "luma",
    "url": "https://luma.com/nf9dxthd",
    "source": "https://luma.com/nf9dxthd",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "lotus",
    "tint": "mint",
    "steps": [
@@ -4772,7 +4717,7 @@
    "how": "luma",
    "url": "https://luma.com/65rp4xzb",
    "source": "https://luma.com/65rp4xzb",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "basket",
    "tint": "lilac",
    "steps": [
@@ -4831,7 +4776,7 @@
    "how": "luma",
    "url": "https://luma.com/qeik3575",
    "source": "https://luma.com/qeik3575",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "sparkles",
    "tint": "navy",
    "steps": [
@@ -5067,7 +5012,7 @@
    "how": "luma",
    "url": "https://luma.com/INTHEMIX",
    "source": "https://luma.com/INTHEMIX",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "disco",
    "tint": "lilac",
    "steps": [
@@ -5374,7 +5319,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/mTtjRMnDbE6mhQlduHBR",
    "source": "https://partiful.com/e/mTtjRMnDbE6mhQlduHBR",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "palette",
    "tint": "pink",
    "steps": [
@@ -5433,7 +5378,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/7XNSVOusQYpNDOV4MfOU",
    "source": "https://partiful.com/e/7XNSVOusQYpNDOV4MfOU",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "party",
    "tint": "navy",
    "steps": [
@@ -5489,7 +5434,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/Gge22RPRo0u17QjwmpOp",
    "source": "https://partiful.com/e/Gge22RPRo0u17QjwmpOp",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "painting",
    "tint": "cream",
    "steps": [
@@ -5552,7 +5497,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/D8QuDp301Ogrx8LkW2Ul",
    "source": "https://partiful.com/e/D8QuDp301Ogrx8LkW2Ul",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "museum",
    "tint": "lilac",
    "steps": [
@@ -5612,7 +5557,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/Na2koCQ6jaHw1x3YLcVX",
    "source": "https://partiful.com/e/Na2koCQ6jaHw1x3YLcVX",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "party",
    "tint": "tomato",
    "steps": [
@@ -5668,7 +5613,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/QVZfcIHuJc5AkDyCpDLE",
    "source": "https://partiful.com/e/QVZfcIHuJc5AkDyCpDLE",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "flower",
    "tint": "tomato",
    "steps": [
@@ -5786,7 +5731,7 @@
    "how": "walkin",
    "url": "https://sfpl.org/events/2027/01/02/activity-wild-goose-qigong-chunfu-cai",
    "source": "https://sfpl.org/events/2027/01/02/activity-wild-goose-qigong-chunfu-cai",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "tree",
    "tint": "mint",
    "logo": "sfpl.png",
@@ -5964,7 +5909,7 @@
    "how": "walkin",
    "url": "https://sfpl.org/events/2027/01/02/activity-tai-chi-wellness",
    "source": "https://sfpl.org/events/2027/01/02/activity-tai-chi-wellness",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "tea",
    "tint": "teal",
    "logo": "sfpl.png",
@@ -6189,7 +6134,7 @@
    "how": "walkin",
    "url": "https://sfpl.org/events/2027/01/02/activity-noe-valley-knitting-circle",
    "source": "https://sfpl.org/events/2027/01/02/activity-noe-valley-knitting-circle",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "basket",
    "tint": "tomato",
    "logo": "sfpl.png",
@@ -6309,7 +6254,7 @@
    "how": "web",
    "url": "https://vuoriclothing.com/pages/events",
    "source": "https://vuoriclothing.com/pages/events",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "ballet",
    "tint": "pink",
    "logo": "vuori.png",
@@ -6374,7 +6319,7 @@
    "how": "web",
    "url": "https://vuoriclothing.com/pages/events",
    "source": "https://vuoriclothing.com/pages/events",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "ballet",
    "tint": "sky",
    "logo": "vuori.png",
@@ -6435,7 +6380,7 @@
    "how": "web",
    "url": "https://vuoriclothing.com/pages/events",
    "source": "https://vuoriclothing.com/pages/events",
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "art": "muscle",
    "tint": "lilac",
    "logo": "vuori.png",
@@ -7458,66 +7403,6 @@
    }
   },
   {
-   "id": "lu-cocoa",
-   "cat": "food",
-   "title": {
-    "en": "Free cocoa + card making",
-    "zh": "免费热可可和写卡片"
-   },
-   "place": "Corgi Cafe",
-   "addr": "260 Church St, San Francisco",
-   "dates": [
-    "2026-12-30"
-   ],
-   "start": "17:00",
-   "end": "18:30",
-   "lat": 37.7665,
-   "lng": -122.4291,
-   "worth": 10,
-   "free": "free",
-   "what": {
-    "en": "Free hot cocoa. Write and decorate a thank-you card, or a letter to your future self.",
-    "zh": "免费热可可。写一张感谢卡并装饰，或者给未来的自己写信。"
-   },
-   "catch": {
-    "en": "They must approve you. Only 1 spot was left on the morning of December 29.",
-    "zh": "要等批准。12月29日早上只剩1个名额。"
-   },
-   "tip": {
-    "en": "Almost full, ask today",
-    "zh": "快满了，今天就报名"
-   },
-   "how": "luma",
-   "url": "https://luma.com/usecorgi-0wle",
-   "source": "https://luma.com/usecorgi-0wle",
-   "checked": "2026-12-29",
-   "art": "coffee",
-   "tint": "tomato",
-   "steps": [
-    {
-     "en": "Tap the green button. It opens the event on Luma.",
-     "zh": "点绿色按钮，打开 Luma 活动页。"
-    },
-    {
-     "en": "Tap Request to Join. Type your name and email.",
-     "zh": "点 Request to Join（申请参加），填姓名和邮箱。"
-    },
-    {
-     "en": "Wait for the email that says you are approved.",
-     "zh": "等批准的邮件。"
-    },
-    {
-     "en": "Go to 260 Church St at 5 PM. Cards, pens and cocoa are free.",
-     "zh": "5点到 260 Church St，卡片、笔和热可可都免费。"
-    }
-   ],
-   "say": {
-    "en": "Hi, I signed up on Luma for Cocoa and Cards.",
-    "zh": "你好，我在 Luma 上报名了热可可写卡片活动。"
-   },
-   "logo": "corgi.png"
-  },
-  {
    "id": "fc-herbst",
    "cat": "fun",
    "title": {
@@ -7678,7 +7563,7 @@
    "how": "walkin",
    "url": "https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-480/",
    "source": "https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-480/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "teapot",
    "tint": "mint",
    "steps": [
@@ -7737,7 +7622,7 @@
    "how": "walkin",
    "url": "https://sfpl.org/events/2027/01/02/activity-knitting-circle",
    "source": "https://sfpl.org/events/2027/01/02/activity-knitting-circle",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "basket",
    "tint": "sky",
    "steps": [
@@ -7904,7 +7789,7 @@
    "how": "partiful",
    "url": "https://partiful.com/e/131taFoujlawzeVtBPso",
    "source": "https://partiful.com/e/131taFoujlawzeVtBPso",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "party",
    "tint": "pink",
    "steps": [
@@ -7967,7 +7852,7 @@
    "how": "walkin",
    "url": "https://www.banyanwomen.org/events/mat-pilates-1-6-2027",
    "source": "https://www.banyanwomen.org/events/mat-pilates-1-6-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "ballet",
    "tint": "pink",
    "steps": [
@@ -8027,7 +7912,7 @@
    "how": "walkin",
    "url": "https://www.banyanwomen.org/events",
    "source": "https://www.banyanwomen.org/events",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "dance",
    "tint": "sun",
    "steps": [
@@ -8086,7 +7971,7 @@
    "how": "walkin",
    "url": "https://midpeninsulafitcrew.com/",
    "source": "https://midpeninsulafitcrew.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "muscle",
    "tint": "lilac",
    "steps": [
@@ -8367,7 +8252,7 @@
    "how": "app",
    "url": "https://www.raestudios-sf.com/new-students",
    "source": "https://www.raestudios-sf.com/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "dance",
    "tint": "pink",
    "spots": [
@@ -8433,7 +8318,7 @@
    "how": "app",
    "url": "https://core40.com/firstclass/",
    "source": "https://core40.com/firstclass/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "ballet",
    "tint": "lilac",
    "spots": [
@@ -8504,7 +8389,7 @@
    "how": "app",
    "url": "https://www.elevatepilates.net/pricing",
    "source": "https://www.elevatepilates.net/pricing",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "ballet",
    "tint": "sky",
    "spots": [
@@ -9050,7 +8935,7 @@
    "how": "app",
    "url": "https://folksf.com/memberships/",
    "source": "https://folksf.com/memberships/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "art": "lotus",
    "tint": "lilac",
    "spots": [
@@ -9428,6 +9313,535 @@
     "zh": "你好，我第一次来，买了新学员优惠。"
    },
    "logo": "talo.png",
+   "guess": true
+  },
+  {
+   "id": "lu-tea",
+   "cat": "food",
+   "title": {
+    "en": "Free tea ceremony",
+    "zh": "免费茶会"
+   },
+   "place": "Apollo Innovation Commons",
+   "addr": "870 Market St, Suite 900, San Francisco",
+   "dates": [
+    "2026-12-30"
+   ],
+   "start": "12:00",
+   "end": "15:00",
+   "lat": 37.7851,
+   "lng": -122.4072,
+   "worth": 12,
+   "free": "free",
+   "what": {
+    "en": "Drop in for a free tea ceremony and a quiet place to sit or work.",
+    "zh": "随时来喝茶、看茶艺，也可以安静坐坐或工作。"
+   },
+   "catch": {
+    "en": "Sign up first. The room holds 50 people.",
+    "zh": "要先报名，最多50人。"
+   },
+   "tip": {
+    "en": "Today from 12 to 3 PM",
+    "zh": "今天12点到3点"
+   },
+   "how": "luma",
+   "url": "https://luma.com/f5vuzp2o",
+   "source": "https://luma.com/f5vuzp2o",
+   "checked": "2026-12-30",
+   "art": "teapot",
+   "tint": "mint",
+   "steps": [
+    {
+     "en": "Tap the green button. It opens the event on Luma.",
+     "zh": "点绿色按钮，打开 Luma 活动页。"
+    },
+    {
+     "en": "Tap Register. Type your name and email.",
+     "zh": "点 Register（报名），填姓名和邮箱。"
+    },
+    {
+     "en": "Go to the Flood Building at 870 Market St. Take the elevator to Suite 900.",
+     "zh": "到 870 Market St 的 Flood Building，坐电梯到 900 室。"
+    },
+    {
+     "en": "Cannot go? Please cancel on Luma so another person can come.",
+     "zh": "去不了的话，请在 Luma 上取消。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I signed up for the tea ceremony.",
+    "zh": "你好，我报名了茶会。"
+   },
+   "guess": true
+  },
+  {
+   "id": "muni-nye",
+   "cat": "fun",
+   "title": {
+    "en": "Free rides on New Year's Eve",
+    "zh": "跨年夜免费坐车"
+   },
+   "place": "Muni and Caltrain",
+   "addr": "All over San Francisco",
+   "dates": [
+    "2026-12-31"
+   ],
+   "start": "20:00",
+   "lat": 37.7844,
+   "lng": -122.4079,
+   "worth": 6,
+   "free": "free",
+   "what": {
+    "en": "Muni buses and trains are free from 8 PM on December 31 to 5 AM on January 1. Caltrain and SamTrans are free too.",
+    "zh": "12月31日晚8点到1月1日早5点，Muni 公交和地铁免费。Caltrain 和 SamTrans 也免费。"
+   },
+   "catch": {
+    "en": "Do not tap your Clipper card on Muni, or you pay. BART is not free.",
+    "zh": "坐 Muni 不要刷 Clipper 卡，刷了会扣钱。BART 不免费。"
+   },
+   "tip": {
+    "en": "Do not tap your card",
+    "zh": "不要刷卡"
+   },
+   "how": "walkin",
+   "url": "https://www.sfmta.com/index%2Ephp/travel-updates/new-years-eve-free-muni-and-extra-service-thursday-december-31-2026-friday-january-1-2027",
+   "source": "https://www.sfmta.com/index%2Ephp/travel-updates/new-years-eve-free-muni-and-extra-service-thursday-december-31-2026-friday-january-1-2027",
+   "checked": "2026-12-30",
+   "art": "ticket",
+   "tint": "navy",
+   "steps": [
+    {
+     "en": "Get on any Muni bus or train after 8 PM. Do not tap your card or phone.",
+     "zh": "晚8点后直接上 Muni，不要刷卡或手机。"
+    },
+    {
+     "en": "The subway gates are open. Just walk in.",
+     "zh": "地铁闸机是开着的，直接进。"
+    },
+    {
+     "en": "The Muni subway runs until 2 AM. Some night buses run later.",
+     "zh": "Muni 地铁开到凌晨2点，部分夜班公交更晚。"
+    },
+    {
+     "en": "BART costs the normal price.",
+     "zh": "BART 照常收费。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is Muni free tonight?",
+    "zh": "你好，今晚 Muni 免费吗？"
+   }
+  },
+  {
+   "id": "clement-cleanup",
+   "cat": "food",
+   "title": {
+    "en": "Free food after a cleanup",
+    "zh": "扫街后免费吃喝"
+   },
+   "place": "Richmond Republic",
+   "addr": "642 Clement St, San Francisco",
+   "dates": [
+    "2027-01-01"
+   ],
+   "start": "16:00",
+   "end": "17:00",
+   "lat": 37.7831,
+   "lng": -122.4662,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Help clean Clement Street for one hour. Free food and drinks after.",
+    "zh": "在 Clement 街帮忙打扫一小时，之后有免费食物和饮料。"
+   },
+   "catch": {
+    "en": "You volunteer first and agree to a waiver. The page does not say which food.",
+    "zh": "要先做义工并同意免责书。页面没写具体有什么吃的。"
+   },
+   "tip": {
+    "en": "Help clean up first",
+    "zh": "先帮忙打扫"
+   },
+   "how": "web",
+   "url": "https://sf.funcheap.com/clement-street-cleanup-years-day-2027-free-food-drinks-volunteers-sf/",
+   "source": "https://sf.funcheap.com/clement-street-cleanup-years-day-2027-free-food-drinks-volunteers-sf/",
+   "checked": "2026-12-30",
+   "art": "stew",
+   "tint": "sun",
+   "steps": [
+    {
+     "en": "Tap the green button and find the sign-up link on the page.",
+     "zh": "点绿色按钮，在页面上找报名链接。"
+    },
+    {
+     "en": "Sign up with your name and email. It is free.",
+     "zh": "填姓名和邮箱报名，免费。"
+    },
+    {
+     "en": "Be at 642 Clement St by 4 PM on January 1.",
+     "zh": "1月1日下午4点前到 642 Clement St。"
+    },
+    {
+     "en": "Clean with the group for an hour, then go in to eat.",
+     "zh": "和大家打扫一小时，然后进去吃东西。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the cleanup.",
+    "zh": "你好，我来参加清洁活动。"
+   },
+   "guess": true
+  },
+  {
+   "id": "sand-art",
+   "cat": "art",
+   "title": {
+    "en": "Make giant sand art",
+    "zh": "一起画巨型沙画"
+   },
+   "place": "Ocean Beach",
+   "addr": "1090 Point Lobos Ave, San Francisco",
+   "dates": [
+    "2027-01-01"
+   ],
+   "start": "11:00",
+   "end": "15:00",
+   "lat": 37.7785,
+   "lng": -122.5139,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Help an artist draw a huge picture in the sand. Tools are there and no skill is needed.",
+    "zh": "和艺术家一起在沙滩上画巨幅沙画。工具都有，不用会画画。"
+   },
+   "catch": {
+    "en": "They ask for $2, but you do not have to pay. Weather can change the plan.",
+    "zh": "主办方希望捐 $2，不给也可以。天气可能影响活动。"
+   },
+   "tip": {
+    "en": "Stay as long as you like",
+    "zh": "想待多久都行"
+   },
+   "how": "web",
+   "url": "https://sf.funcheap.com/years-day-artmaking-ocean-beach/",
+   "source": "https://sf.funcheap.com/years-day-artmaking-ocean-beach/",
+   "checked": "2026-12-30",
+   "art": "wave",
+   "tint": "sky",
+   "steps": [
+    {
+     "en": "Tap the green button and find the sign-up link on the page.",
+     "zh": "点绿色按钮，在页面上找报名链接。"
+    },
+    {
+     "en": "Check the page that morning, in case of rain.",
+     "zh": "当天早上再看一下页面，下雨可能有变。"
+    },
+    {
+     "en": "Go to the beach below the Cliff House after 11 AM.",
+     "zh": "11点后到 Cliff House 下面的沙滩。"
+    },
+    {
+     "en": "Wear warm clothes and shoes that can get wet.",
+     "zh": "穿暖和的衣服和不怕湿的鞋。"
+    }
+   ],
+   "say": {
+    "en": "Hi, can I help with the sand art?",
+    "zh": "你好，我可以一起画沙画吗？"
+   },
+   "guess": true
+  },
+  {
+   "id": "soex-opening",
+   "cat": "art",
+   "title": {
+    "en": "Gallery opening night",
+    "zh": "画廊开幕夜"
+   },
+   "place": "Southern Exposure",
+   "addr": "3030 20th St, San Francisco",
+   "dates": [
+    "2027-01-09"
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "lat": 37.7593,
+   "lng": -122.4114,
+   "worth": 10,
+   "free": "free",
+   "what": {
+    "en": "First night of a new art show about people who moved to America.",
+    "zh": "关于移民故事的新展开幕夜。"
+   },
+   "catch": {
+    "en": "They ask you to RSVP. The page does not say if there are drinks.",
+    "zh": "主办方希望你先登记。页面没写有没有酒水。"
+   },
+   "tip": {
+    "en": "RSVP on the page",
+    "zh": "在页面上登记"
+   },
+   "how": "web",
+   "url": "https://sf.funcheap.com/free-opening-night-american-migration-art-show-sf/",
+   "source": "https://sf.funcheap.com/free-opening-night-american-migration-art-show-sf/",
+   "checked": "2026-12-30",
+   "art": "painting",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Tap the green button and find the RSVP link.",
+     "zh": "点绿色按钮，找 RSVP（登记）链接。"
+    },
+    {
+     "en": "Type your name and email.",
+     "zh": "填姓名和邮箱。"
+    },
+    {
+     "en": "Go to 3030 20th St between 6 and 8 PM.",
+     "zh": "晚上6点到8点之间到 3030 20th St。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am here for the opening.",
+    "zh": "你好，我来看开幕展。"
+   },
+   "guess": true
+  },
+  {
+   "id": "goethe-film",
+   "cat": "fun",
+   "title": {
+    "en": "Free classic movie night",
+    "zh": "免费经典电影夜"
+   },
+   "place": "Goethe-Institut",
+   "addr": "657 Howard St, San Francisco",
+   "dates": [
+    "2027-01-13"
+   ],
+   "start": "18:00",
+   "end": "20:30",
+   "lat": 37.7856,
+   "lng": -122.3996,
+   "worth": 15,
+   "free": "free",
+   "what": {
+    "en": "Metropolis, a famous silent movie from 1927 about a city of the future.",
+    "zh": "1927年的著名默片《大都会》，讲未来城市的故事。"
+   },
+   "catch": {
+    "en": "Silent movie, so you read short text on screen. Sign up first.",
+    "zh": "默片，屏幕上有短字幕要读。要先报名。"
+   },
+   "tip": {
+    "en": "RSVP first",
+    "zh": "先报名"
+   },
+   "how": "web",
+   "url": "https://www.goethe.de/ins/us/en/ver.cfm?event_id=27402232",
+   "source": "https://www.goethe.de/ins/us/en/ver.cfm?event_id=27402232",
+   "checked": "2026-12-30",
+   "art": "city",
+   "tint": "navy",
+   "steps": [
+    {
+     "en": "Tap the green button, then tap RSVP Here.",
+     "zh": "点绿色按钮，再点 RSVP Here。"
+    },
+    {
+     "en": "It opens Eventbrite. Choose the free ticket and check that it says $0.",
+     "zh": "会打开 Eventbrite，选免费票，确认是 $0。"
+    },
+    {
+     "en": "Go to 657 Howard St by 5:50 PM. Show the ticket on your phone.",
+     "zh": "5:50 前到 657 Howard St，用手机出示票。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a free ticket for the movie.",
+    "zh": "你好，我有电影的免费票。"
+   }
+  },
+  {
+   "id": "pen-yoga-hmbsun",
+   "cat": "yoga",
+   "title": {
+    "en": "Sunday yoga by the coast",
+    "zh": "海边小镇周日瑜伽"
+   },
+   "place": "Half Moon Bay Library",
+   "addr": "620 Correas St, Half Moon Bay",
+   "dates": [
+    "2027-01-10",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-07"
+   ],
+   "start": "12:00",
+   "end": "13:00",
+   "lat": 37.4615,
+   "lng": -122.4309,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "One hour of yoga for adults. All levels are welcome.",
+    "zh": "成人瑜伽一小时，什么水平都可以。"
+   },
+   "catch": {
+    "en": "Bring your own mat or towel. Ages 19 and up.",
+    "zh": "自带瑜伽垫或毛巾。19岁以上。"
+   },
+   "tip": {
+    "en": "Bring a mat",
+    "zh": "带瑜伽垫"
+   },
+   "how": "walkin",
+   "url": "https://smcl.bibliocommons.com/v2/events/6ad8def5fee2d21deb24c95f",
+   "source": "https://smcl.bibliocommons.com/v2/events/6ad8def5fee2d21deb24c95f",
+   "checked": "2026-12-30",
+   "art": "wave",
+   "tint": "sky",
+   "steps": [
+    {
+     "en": "The page does not ask you to sign up. Just come.",
+     "zh": "页面没有要求报名，直接去。"
+    },
+    {
+     "en": "Be at 620 Correas St by 11:50 AM with a mat or towel.",
+     "zh": "11:50 前到 620 Correas St，带瑜伽垫或毛巾。"
+    },
+    {
+     "en": "Ask at the desk where the yoga is.",
+     "zh": "到前台问瑜伽在哪里。"
+    }
+   ],
+   "say": {
+    "en": "Hi, where is the yoga class?",
+    "zh": "你好，瑜伽课在哪里？"
+   },
+   "guess": true
+  },
+  {
+   "id": "pen-yin-hmb",
+   "cat": "yoga",
+   "title": {
+    "en": "Evening yin yoga",
+    "zh": "傍晚阴瑜伽"
+   },
+   "place": "Half Moon Bay Library",
+   "addr": "620 Correas St, Half Moon Bay",
+   "dates": [
+    "2027-01-20"
+   ],
+   "start": "18:30",
+   "end": "19:45",
+   "lat": 37.4615,
+   "lng": -122.4309,
+   "worth": 20,
+   "free": "free",
+   "what": {
+    "en": "Slow, relaxing yoga for 75 minutes.",
+    "zh": "75分钟慢节奏放松瑜伽。"
+   },
+   "catch": {
+    "en": "Bring your own mat and a blanket.",
+    "zh": "自带瑜伽垫和毯子。"
+   },
+   "tip": {
+    "en": "Bring a mat and blanket",
+    "zh": "带垫子和毯子"
+   },
+   "how": "walkin",
+   "url": "https://smcl.bibliocommons.com/v2/events/6b244f43bc2a23003357f5b3",
+   "source": "https://smcl.bibliocommons.com/v2/events/6b244f43bc2a23003357f5b3",
+   "checked": "2026-12-30",
+   "art": "lotus",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Just go. You do not need to sign up.",
+     "zh": "直接去，不用报名。"
+    },
+    {
+     "en": "Be at 620 Correas St by 6:20 PM with a mat and a blanket.",
+     "zh": "6:20 前到 620 Correas St，带垫子和毯子。"
+    },
+    {
+     "en": "Ask at the desk where the yoga is.",
+     "zh": "到前台问瑜伽在哪里。"
+    }
+   ],
+   "say": {
+    "en": "Hi, where is the yoga class?",
+    "zh": "你好，瑜伽课在哪里？"
+   }
+  },
+  {
+   "id": "nd-mukunda",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "3 yoga classes",
+    "zh": "3节瑜伽课"
+   },
+   "place": "Mukunda Studio",
+   "addr": "1228 Folsom St, San Francisco",
+   "dates": [],
+   "price": 36,
+   "per": {
+    "en": "3 classes",
+    "zh": "3节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "3 classes for $12 each, in the studio or on video. One class is usually $28.",
+    "zh": "3节课，平均一节 $12，到店或看直播都可以。平时一节 $28。"
+   },
+   "catch": {
+    "en": "New students only. The page does not say how fast you must use them.",
+    "zh": "只限新学员。页面没写多久要用完。"
+   },
+   "tip": {
+    "en": "New students only",
+    "zh": "只限新学员"
+   },
+   "how": "app",
+   "url": "https://mukundastudio.com/group-class-pricing/",
+   "source": "https://mukundastudio.com/group-class-pricing/",
+   "checked": "2026-12-30",
+   "art": "lotus",
+   "tint": "teal",
+   "spots": [
+    {
+     "addr": "1228 Folsom St, San Francisco",
+     "lat": 37.7746,
+     "lng": -122.4108
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and find New Student Incentive, $36.",
+     "zh": "点绿色按钮，找 New Student Incentive（$36）。"
+    },
+    {
+     "en": "Before you pay, check how many days you have to use the 3 classes.",
+     "zh": "付款前看清3节课要在几天内用完。"
+    },
+    {
+     "en": "Tap Book now, then choose an in-person class.",
+     "zh": "点 Book now，选到店（in-person）的课。"
+    },
+    {
+     "en": "Come 10 minutes early and tell them it is your first time.",
+     "zh": "提前10分钟到，告诉他们你是第一次来。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
    "guess": true
   }
  ]
