@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:19:43-08:00",
+ "updated": "2026-12-29T19:23:31-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -8334,6 +8334,1101 @@
     "en": "Hi, one free ticket for First Sunday, please. No special show.",
     "zh": "你好，要一张首个周日的免费票，不看特展。"
    }
+  },
+  {
+   "id": "nd-rae",
+   "cat": "fun",
+   "kind": "deal",
+   "title": {
+    "en": "A week of dance classes",
+    "zh": "一周舞蹈课"
+   },
+   "place": "Rae Studios",
+   "addr": "414 Mason St, Suite 705, San Francisco",
+   "dates": [],
+   "price": 49,
+   "per": {
+    "en": "7 days",
+    "zh": "7天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Any regular studio class for 7 days: hip hop, K-pop, heels and more. One class is usually $27.",
+    "zh": "7天内随便上店里的常规课：hip hop、K-pop、高跟鞋舞等。平时一节 $27。"
+   },
+   "catch": {
+    "en": "First visit only. No refunds. One page on their site still says $60, so check for $49 before you pay.",
+    "zh": "只限第一次来的人，不能退款。他们网站有一页还写着 $60，付款前确认是 $49。"
+   },
+   "tip": {
+    "en": "First visit only",
+    "zh": "只限第一次"
+   },
+   "how": "app",
+   "url": "https://www.raestudios-sf.com/new-students",
+   "source": "https://www.raestudios-sf.com/",
+   "checked": "2026-12-29",
+   "art": "dance",
+   "tint": "pink",
+   "spots": [
+    {
+     "addr": "414 Mason St, Suite 705, San Francisco",
+     "lat": 37.7876,
+     "lng": -122.4096
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button, then tap GET INTRODUCTORY OFFER.",
+     "zh": "点绿色按钮，再点 GET INTRODUCTORY OFFER。"
+    },
+    {
+     "en": "Look at the price. It should say $49 for 7 days. If not, ask them first.",
+     "zh": "看价格，应该是7天 $49。不是的话先问他们。"
+    },
+    {
+     "en": "Buy it when you have a free week, because unused days are lost.",
+     "zh": "选有空的一周再买，没用完的天数作废。"
+    },
+    {
+     "en": "Book classes on their schedule. Go to the 7th floor.",
+     "zh": "在课表上预约，到7楼上课。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "rae.png"
+  },
+  {
+   "id": "nd-core40",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "First Pilates machine class",
+    "zh": "器械普拉提首课"
+   },
+   "place": "CORE40",
+   "addr": "1390 Larkin St, San Francisco",
+   "dates": [],
+   "price": 20,
+   "per": {
+    "en": "1 class",
+    "zh": "1节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "A slow, strong class on a big Pilates machine (Lagree).",
+    "zh": "在大型普拉提器械上做慢而有力的训练（Lagree）。"
+   },
+   "catch": {
+    "en": "One time per person. Use it in 30 days. Cancel more than 12 hours before, or you lose the class.",
+    "zh": "每人一次，30天内用完。要提前12小时以上取消，不然课就没了。"
+   },
+   "tip": {
+    "en": "Use it in 30 days",
+    "zh": "30天内用完"
+   },
+   "how": "app",
+   "url": "https://core40.com/firstclass/",
+   "source": "https://core40.com/firstclass/",
+   "checked": "2026-12-29",
+   "art": "ballet",
+   "tint": "lilac",
+   "spots": [
+    {
+     "addr": "1390 Larkin St, San Francisco",
+     "lat": 37.7906,
+     "lng": -122.4189
+    },
+    {
+     "addr": "1902 Lombard St, San Francisco",
+     "lat": 37.8004,
+     "lng": -122.433
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and choose First Class, $20.",
+     "zh": "点绿色按钮，选 First Class（$20）。"
+    },
+    {
+     "en": "Make an account, pay, and pick a studio and a time.",
+     "zh": "注册、付款，选门店和时间。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话店里可以买。"
+    },
+    {
+     "en": "Come 10 minutes early. Ask them to show you the machine.",
+     "zh": "提前10分钟到，请他们教你用器械。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first class. Can you show me the machine?",
+    "zh": "你好，我第一次上课，可以教我用器械吗？"
+   },
+   "logo": "core40.png"
+  },
+  {
+   "id": "nd-elevate",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "Intro reformer class",
+    "zh": "核心床入门课"
+   },
+   "place": "Elevate Pilates",
+   "addr": "3 Embarcadero Center, Lobby Level, San Francisco",
+   "dates": [],
+   "price": 15,
+   "per": {
+    "en": "1 class",
+    "zh": "1节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "A beginner class on the reformer machine. 4 classes for $100 is the next step.",
+    "zh": "核心床新手课。之后可以买4节 $100。"
+   },
+   "catch": {
+    "en": "New clients only. The $15 price works for Intro level classes only.",
+    "zh": "只限新客。$15 只能上 Intro（入门）级别的课。"
+   },
+   "tip": {
+    "en": "Intro level only",
+    "zh": "只限入门课"
+   },
+   "how": "app",
+   "url": "https://www.elevatepilates.net/pricing",
+   "source": "https://www.elevatepilates.net/pricing",
+   "checked": "2026-12-29",
+   "art": "ballet",
+   "tint": "sky",
+   "spots": [
+    {
+     "addr": "3 Embarcadero Center, Lobby Level, San Francisco",
+     "lat": 37.795,
+     "lng": -122.3973
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and find New Client Specials.",
+     "zh": "点绿色按钮，找 New Client Specials（新客优惠）。"
+    },
+    {
+     "en": "Choose the $15 Intro class and book an Intro level time.",
+     "zh": "选 $15 的 Intro class，预约入门级别的时间。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话店里可以买。"
+    },
+    {
+     "en": "It is on the Lobby Level, one floor above the street.",
+     "zh": "在 Lobby Level，比街面高一层。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "elevate.png",
+   "guess": true
+  },
+  {
+   "id": "nd-bodyrok",
+   "cat": "workout",
+   "kind": "deal",
+   "title": {
+    "en": "First BODYROK class",
+    "zh": "BODYROK 首课"
+   },
+   "place": "BODYROK",
+   "addr": "1850 Polk St, San Francisco",
+   "dates": [],
+   "price": 20,
+   "per": {
+    "en": "1 class",
+    "zh": "1节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "A fast, hard class on a Pilates machine.",
+    "zh": "在普拉提器械上做快节奏、高强度训练。"
+   },
+   "catch": {
+    "en": "Their page says \"around $20\". The price can be different at each studio. Grip socks are required.",
+    "zh": "官网写\"大约 $20\"，每家店可能不同。必须穿防滑袜。"
+   },
+   "tip": {
+    "en": "Price differs by studio",
+    "zh": "每家店价格不同"
+   },
+   "how": "app",
+   "url": "https://bodyrok.com/studios/",
+   "source": "https://bodyrok.com/studio/polk/",
+   "checked": "2026-12-29",
+   "art": "muscle",
+   "tint": "navy",
+   "spots": [
+    {
+     "addr": "1850 Polk St, San Francisco",
+     "lat": 37.794,
+     "lng": -122.4213
+    },
+    {
+     "addr": "2128 Lombard St, San Francisco",
+     "lat": 37.8001,
+     "lng": -122.4366
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and choose a studio, such as Polk or Marina.",
+     "zh": "点绿色按钮，选一家店，比如 Polk 或 Marina。"
+    },
+    {
+     "en": "Find the first class offer. Check the price before you pay.",
+     "zh": "找首课优惠，付款前看清价格。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话店里可以买。"
+    },
+    {
+     "en": "It is hard. Tell the teacher it is your first time.",
+     "zh": "强度大，告诉老师你是第一次。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "bodyrok.png",
+   "about": true,
+   "guess": true
+  },
+  {
+   "id": "nd-hot8",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "A week of hot yoga",
+    "zh": "一周热瑜伽"
+   },
+   "place": "Hot 8 Yoga",
+   "addr": "3322 Fillmore St, San Francisco",
+   "dates": [],
+   "price": 39,
+   "per": {
+    "en": "7 days",
+    "zh": "7天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Unlimited hot yoga, sculpt and barre for 7 days.",
+    "zh": "7天内随便上热瑜伽、塑形和芭杆课。"
+   },
+   "catch": {
+    "en": "First visit only. The 7 days start with your first class and run in a row.",
+    "zh": "只限第一次。从第一节课开始连续算7天。"
+   },
+   "tip": {
+    "en": "7 days in a row",
+    "zh": "连续7天"
+   },
+   "how": "app",
+   "url": "https://www.hot8yoga.com/new-student-welcome-week",
+   "source": "https://www.hot8yoga.com/new-student-welcome-week",
+   "checked": "2026-12-29",
+   "art": "fire",
+   "tint": "tomato",
+   "spots": [
+    {
+     "addr": "3322 Fillmore St, San Francisco",
+     "lat": 37.8003,
+     "lng": -122.4358
+    },
+    {
+     "addr": "248 Sutter St, San Francisco",
+     "lat": 37.79,
+     "lng": -122.4049
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and choose San Francisco Marina or FiDi. Look for $39.",
+     "zh": "点绿色按钮，选 San Francisco 的 Marina 或 FiDi 店，确认是 $39。"
+    },
+    {
+     "en": "Pay when you are ready to go for a whole week.",
+     "zh": "准备好连续去一周时再买。"
+    },
+    {
+     "en": "Bring water, a mat and a towel. You can also rent a mat and towel.",
+     "zh": "带水、瑜伽垫和毛巾，也可以租。"
+    },
+    {
+     "en": "Come 15 minutes early. They do not let late people in.",
+     "zh": "提前15分钟到，迟到不能进。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "hot8.png"
+  },
+  {
+   "id": "nd-arise",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "A week of yoga",
+    "zh": "一周瑜伽"
+   },
+   "place": "Arise Yoga",
+   "addr": "2799 California St, San Francisco",
+   "dates": [],
+   "price": 32,
+   "per": {
+    "en": "7 days",
+    "zh": "7天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Unlimited classes in your first week.",
+    "zh": "第一周随便上课。"
+   },
+   "catch": {
+    "en": "It is for your very first week there. The page does not say if it renews.",
+    "zh": "只限第一次来的那一周。页面没写会不会自动续费。"
+   },
+   "tip": {
+    "en": "First week only",
+    "zh": "只限第一周"
+   },
+   "how": "app",
+   "url": "https://www.wellnessliving.com/explore/locations/yoga/us-ca-san_francisco/ariseyogasanfrancisco/offers/first-week-unlimited-30023861677798/",
+   "source": "https://www.wellnessliving.com/explore/locations/yoga/us-ca-san_francisco/ariseyogasanfrancisco/offers/first-week-unlimited-30023861677798/",
+   "checked": "2026-12-29",
+   "art": "lotus",
+   "tint": "mint",
+   "spots": [
+    {
+     "addr": "2799 California St, San Francisco",
+     "lat": 37.788,
+     "lng": -122.4402
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and choose First Week Unlimited, $32.",
+     "zh": "点绿色按钮，选 First Week Unlimited（$32）。"
+    },
+    {
+     "en": "Before you pay, look for the words \"auto-renew\". If you see them, set a reminder to cancel.",
+     "zh": "付款前看有没有 auto-renew（自动续费）。有的话，设个提醒去取消。"
+    },
+    {
+     "en": "Book a class, then go.",
+     "zh": "预约课程，然后去上课。"
+    },
+    {
+     "en": "Bring water, and a mat if you have one.",
+     "zh": "带水，有瑜伽垫就带上。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "guess": true
+  },
+  {
+   "id": "nd-barreunion",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "2 weeks of barre",
+    "zh": "两周芭杆课"
+   },
+   "place": "Barre Union",
+   "addr": "2118 Union St, San Francisco",
+   "dates": [],
+   "price": 89,
+   "per": {
+    "en": "14 days",
+    "zh": "14天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Up to 12 barre classes in 14 days, in the studio or online.",
+    "zh": "14天内最多上12节芭杆课，到店或线上都可以。"
+   },
+   "catch": {
+    "en": "New students only. The 14 days start at your first class. Only a good deal if you go often.",
+    "zh": "只限新学员。从第一节课开始算14天。常去才划算。"
+   },
+   "tip": {
+    "en": "Up to 12 classes",
+    "zh": "最多12节课"
+   },
+   "how": "app",
+   "url": "https://www.barreunion.com/intro-offer",
+   "source": "https://www.barreunion.com/intro-offer",
+   "checked": "2026-12-29",
+   "art": "ballet",
+   "tint": "cream",
+   "spots": [
+    {
+     "addr": "2118 Union St, San Francisco",
+     "lat": 37.7974,
+     "lng": -122.4343
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button, then tap Get Started.",
+     "zh": "点绿色按钮，再点 Get Started。"
+    },
+    {
+     "en": "Pay $89. You can buy now and start later.",
+     "zh": "付 $89。可以先买，之后再开始。"
+    },
+    {
+     "en": "Book your first class. The 14 days start that day.",
+     "zh": "预约第一节课，从那天开始算14天。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话店里可以买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   }
+  },
+  {
+   "id": "nd-barmethod",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "10 barre classes",
+    "zh": "10节芭杆课"
+   },
+   "place": "Bar Method",
+   "addr": "234 Bush St, Suite 132, San Francisco",
+   "dates": [],
+   "price": 75,
+   "per": {
+    "en": "10 classes",
+    "zh": "10节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "10 classes for $7.50 each.",
+    "zh": "10节课，平均一节 $7.50。"
+   },
+   "catch": {
+    "en": "New customers only. Buy by March 31, 2027. Start in 30 days, then use all 10 in 30 days. No refunds.",
+    "zh": "只限新客。2027年3月31日前买，30天内开始，之后30天内用完10节，不能退款。"
+   },
+   "tip": {
+    "en": "Use all 10 in 30 days",
+    "zh": "30天内上完10节"
+   },
+   "how": "app",
+   "url": "https://barmethod.com/locations/san-francisco-fidi/",
+   "source": "https://barmethod.com/locations/san-francisco-fidi/",
+   "checked": "2026-12-29",
+   "art": "ballet",
+   "tint": "teal",
+   "spots": [
+    {
+     "addr": "234 Bush St, Suite 132, San Francisco",
+     "lat": 37.7912,
+     "lng": -122.4015
+    },
+    {
+     "addr": "128 De Anza Blvd, San Mateo",
+     "lat": 37.5228,
+     "lng": -122.3325
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and find the New Clients offer: 10 classes for $75.",
+     "zh": "点绿色按钮，找 New Clients 优惠：10节 $75。"
+    },
+    {
+     "en": "You may also see 13 classes for $78. Read how many days you get before you pick.",
+     "zh": "可能还有13节 $78，先看清有效天数再选。"
+    },
+    {
+     "en": "Go for the first time in the 30 days after you buy.",
+     "zh": "买后30天内第一次去上课。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话店里可以买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   }
+  },
+  {
+   "id": "nd-odc",
+   "cat": "fun",
+   "kind": "deal",
+   "title": {
+    "en": "First dance class",
+    "zh": "舞蹈首课"
+   },
+   "place": "ODC Dance Commons",
+   "addr": "351 Shotwell St, San Francisco",
+   "dates": [],
+   "price": 14,
+   "per": {
+    "en": "1 class",
+    "zh": "1节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Any level of dance, with many beginner classes: ballet, jazz, hip hop and more.",
+    "zh": "各种舞蹈，很多新手课：芭蕾、爵士、hip hop 等。"
+   },
+   "catch": {
+    "en": "First class only. After it, 4 classes cost $68 if you buy them in 7 days.",
+    "zh": "只限第一节课。之后7天内买4节是 $68。"
+   },
+   "tip": {
+    "en": "First class only",
+    "zh": "只限第一节课"
+   },
+   "how": "app",
+   "url": "https://odc.dance/faq",
+   "source": "https://odc.dance/faq",
+   "checked": "2026-12-29",
+   "art": "dance",
+   "tint": "sun",
+   "spots": [
+    {
+     "addr": "351 Shotwell St, San Francisco",
+     "lat": 37.7628,
+     "lng": -122.4159
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button. The page lists good classes for beginners.",
+     "zh": "点绿色按钮，页面上有适合新手的课。"
+    },
+    {
+     "en": "Open the Schedule and choose a beginner class.",
+     "zh": "打开 Schedule（课表），选新手课。"
+    },
+    {
+     "en": "Choose the new student price, $14.",
+     "zh": "选新学员价 $14。"
+    },
+    {
+     "en": "Not sure? Call (415) 863-6606.",
+     "zh": "不确定就打 (415) 863-6606。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am a new student. Is my first class $14?",
+    "zh": "你好，我是新学员，第一节课是 $14 吗？"
+   },
+   "logo": "odc.png",
+   "guess": true
+  },
+  {
+   "id": "nd-mission",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "2 weeks of hot yoga",
+    "zh": "两周热瑜伽"
+   },
+   "place": "Mission Yoga",
+   "addr": "2415 Mission St, San Francisco",
+   "dates": [],
+   "price": 69,
+   "per": {
+    "en": "14 days",
+    "zh": "14天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Unlimited classes for two weeks. Try hot yoga, Pilates and more.",
+    "zh": "两周内随便上课，热瑜伽、普拉提等都可以试。"
+   },
+   "catch": {
+    "en": "New students who live in San Francisco only.",
+    "zh": "只限住在旧金山的新学员。"
+   },
+   "tip": {
+    "en": "SF residents only",
+    "zh": "只限旧金山居民"
+   },
+   "how": "app",
+   "url": "https://www.missionyoga.com/pricing",
+   "source": "https://www.missionyoga.com/",
+   "checked": "2026-12-29",
+   "art": "fire",
+   "tint": "sun",
+   "spots": [
+    {
+     "addr": "2415 Mission St, San Francisco",
+     "lat": 37.7583,
+     "lng": -122.4189
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button, then tap Claim Intro Offer.",
+     "zh": "点绿色按钮，再点 Claim Intro Offer。"
+    },
+    {
+     "en": "Check that it says $69 for two weeks.",
+     "zh": "确认是两周 $69。"
+    },
+    {
+     "en": "Before you pay, look for the words \"auto-renew\". If you see them, set a reminder to cancel.",
+     "zh": "付款前看有没有 auto-renew（自动续费）。有的话，设个提醒去取消。"
+    },
+    {
+     "en": "Bring ID that shows you live in San Francisco, water and a towel.",
+     "zh": "带能证明住在旧金山的证件、水和毛巾。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "missionyoga.png",
+   "guess": true
+  },
+  {
+   "id": "nd-folk",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "A month of yoga",
+    "zh": "一个月瑜伽"
+   },
+   "place": "Folk Yoga",
+   "addr": "286 Divisadero St, San Francisco",
+   "dates": [],
+   "price": 79,
+   "per": {
+    "en": "30 days",
+    "zh": "30天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Unlimited yoga for a month at 3 studios. The normal price is $199.",
+    "zh": "一个月内在3家店随便上瑜伽，平时 $199。"
+   },
+   "catch": {
+    "en": "New students only. It looks like a membership that goes up to $199 after the first month, so cancel in time.",
+    "zh": "只限新学员。看起来是会员制，第一个月后变成 $199，要记得按时取消。"
+   },
+   "tip": {
+    "en": "May renew at $199",
+    "zh": "可能按 $199 续费"
+   },
+   "how": "app",
+   "url": "https://folksf.com/memberships/",
+   "source": "https://folksf.com/memberships/",
+   "checked": "2026-12-29",
+   "art": "lotus",
+   "tint": "lilac",
+   "spots": [
+    {
+     "addr": "286 Divisadero St, San Francisco",
+     "lat": 37.772,
+     "lng": -122.4369
+    },
+    {
+     "addr": "3315 20th St, San Francisco",
+     "lat": 37.7587,
+     "lng": -122.415
+    },
+    {
+     "addr": "182 6th Ave, San Francisco",
+     "lat": 37.7854,
+     "lng": -122.4645
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button, open Pricing and tap Redeem Now.",
+     "zh": "点绿色按钮，打开 Pricing，点 Redeem Now。"
+    },
+    {
+     "en": "Read the renewal line before you pay. Ask them how to cancel.",
+     "zh": "付款前看清续费说明，问他们怎么取消。"
+    },
+    {
+     "en": "Set a phone reminder for day 25.",
+     "zh": "在手机上设第25天的提醒。"
+    },
+    {
+     "en": "Bring water, and a mat if you have one.",
+     "zh": "带水，有瑜伽垫就带上。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have the new student month. How do I stop it before it renews?",
+    "zh": "你好，我买了新学员月卡，怎么在续费前取消？"
+   },
+   "logo": "folk.png",
+   "worth": 120,
+   "guess": true
+  },
+  {
+   "id": "nd-lotus",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "A month of yoga",
+    "zh": "一个月瑜伽"
+   },
+   "place": "Lotusland Yoga",
+   "addr": "1360 Valencia St, San Francisco",
+   "dates": [],
+   "price": 49,
+   "per": {
+    "en": "1 month",
+    "zh": "1个月"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Unlimited yoga for one full month.",
+    "zh": "整整一个月随便上瑜伽。"
+   },
+   "catch": {
+    "en": "New students only. It renews by itself at $149 to $159 a month. Cancel before the month ends.",
+    "zh": "只限新学员。会自动续费，每月 $149 到 $159。月底前要取消。"
+   },
+   "tip": {
+    "en": "Renews: cancel in time",
+    "zh": "会续费，记得取消"
+   },
+   "how": "app",
+   "url": "https://lotuslandyogasf.com/pricespolicies/",
+   "source": "https://lotuslandyogasf.com/pricespolicies/",
+   "checked": "2026-12-29",
+   "art": "lotus",
+   "tint": "pink",
+   "spots": [
+    {
+     "addr": "1360 Valencia St, San Francisco",
+     "lat": 37.7511,
+     "lng": -122.4209
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and choose the $49 new student month.",
+     "zh": "点绿色按钮，选 $49 的新学员月卡。"
+    },
+    {
+     "en": "Set a phone reminder for day 25 to cancel.",
+     "zh": "在手机上设第25天取消的提醒。"
+    },
+    {
+     "en": "Go as often as you like in the month.",
+     "zh": "这个月想去几次就去几次。"
+    },
+    {
+     "en": "Cancel before the month ends, or you pay about $159.",
+     "zh": "月底前取消，不然要付大约 $159。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I want to cancel before it renews. Can you help me?",
+    "zh": "你好，我想在续费前取消，可以帮我吗？"
+   },
+   "worth": 100
+  },
+  {
+   "id": "nd-nice",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "5 reformer classes",
+    "zh": "5节核心床课"
+   },
+   "place": "NICE Pilates",
+   "addr": "5059 Geary Blvd, San Francisco",
+   "dates": [],
+   "price": 99,
+   "per": {
+    "en": "5 classes",
+    "zh": "5节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "5 beginner group classes, about $20 each.",
+    "zh": "5节新手小班课，平均一节大约 $20。"
+   },
+   "catch": {
+    "en": "New clients only. The price works for Nourishing level, which is where everyone starts.",
+    "zh": "只限新客。只能上 Nourishing 级别，新人都从这里开始。"
+   },
+   "tip": {
+    "en": "New clients only",
+    "zh": "只限新客"
+   },
+   "how": "app",
+   "url": "https://nicepilates.studio",
+   "source": "https://nicepilates.studio",
+   "checked": "2026-12-29",
+   "art": "ballet",
+   "tint": "mint",
+   "spots": [
+    {
+     "addr": "5059 Geary Blvd, San Francisco",
+     "lat": 37.7803,
+     "lng": -122.4734
+    },
+    {
+     "addr": "412 15th Ave, San Francisco",
+     "lat": 37.7802,
+     "lng": -122.4737
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and find the offer: 5 classes for $99.",
+     "zh": "点绿色按钮，找优惠：5节 $99。"
+    },
+    {
+     "en": "Ask how many days you have to use them.",
+     "zh": "问清楚几天内要用完。"
+    },
+    {
+     "en": "Book Nourishing classes only.",
+     "zh": "只约 Nourishing 级别的课。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话店里可以买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "nice.png",
+   "guess": true
+  },
+  {
+   "id": "nd-mighty",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "5 Pilates classes",
+    "zh": "5节普拉提课"
+   },
+   "place": "Mighty Pilates",
+   "addr": "3654 Sacramento St, San Francisco",
+   "dates": [],
+   "price": 99,
+   "per": {
+    "en": "5 classes",
+    "zh": "5节课"
+   },
+   "free": "deal",
+   "what": {
+    "en": "5 small group classes, about $20 each.",
+    "zh": "5节小班课，平均一节大约 $20。"
+   },
+   "catch": {
+    "en": "Brand new clients only. The page does not say how fast you must use them.",
+    "zh": "只限新客。页面没写多久内要用完。"
+   },
+   "tip": {
+    "en": "New clients only",
+    "zh": "只限新客"
+   },
+   "how": "app",
+   "url": "https://mightypilates.com",
+   "source": "https://mightypilates.com",
+   "checked": "2026-12-29",
+   "art": "ballet",
+   "tint": "tomato",
+   "spots": [
+    {
+     "addr": "3654 Sacramento St, San Francisco",
+     "lat": 37.7877,
+     "lng": -122.453
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and choose a San Francisco studio.",
+     "zh": "点绿色按钮，选旧金山的店。"
+    },
+    {
+     "en": "Choose the new client special: 5 classes for $99.",
+     "zh": "选新客优惠：5节 $99。"
+    },
+    {
+     "en": "Ask how many days you have to use them.",
+     "zh": "问清楚几天内要用完。"
+    },
+    {
+     "en": "Bring grip socks. If you have none, the studio sells them.",
+     "zh": "带防滑袜。没有的话店里可以买。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "mighty.png",
+   "guess": true
+  },
+  {
+   "id": "nd-hotplus",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "2 weeks of hot yoga",
+    "zh": "两周热瑜伽"
+   },
+   "place": "Hot Yoga Plus San Mateo",
+   "addr": "1528 S El Camino Real, Suite 200, San Mateo",
+   "dates": [],
+   "price": 49,
+   "per": {
+    "en": "14 days",
+    "zh": "14天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Unlimited hot yoga for 2 weeks. One month is $75.",
+    "zh": "两周内随便上热瑜伽。一个月是 $75。"
+   },
+   "catch": {
+    "en": "First time only, once per person. You must email them to set it up.",
+    "zh": "只限第一次，每人一次。要发邮件开通。"
+   },
+   "tip": {
+    "en": "Email them to buy",
+    "zh": "要发邮件购买"
+   },
+   "how": "app",
+   "url": "https://hotyogaplus-sm.com/special_offers/new-student-intro-offer/",
+   "source": "https://hotyogaplus-sm.com/special_offers/new-student-intro-offer/",
+   "checked": "2026-12-29",
+   "art": "fire",
+   "tint": "lilac",
+   "spots": [
+    {
+     "addr": "1528 S El Camino Real, Suite 200, San Mateo",
+     "lat": 37.5534,
+     "lng": -122.3159
+    }
+   ],
+   "steps": [
+    {
+     "en": "Email hotyogaplus.SM@gmail.com. You can copy the English sentence below.",
+     "zh": "发邮件到 hotyogaplus.SM@gmail.com，可以用下面的英文句子。"
+    },
+    {
+     "en": "Wait for them to set up your pass.",
+     "zh": "等他们开通。"
+    },
+    {
+     "en": "Bring water, a mat and a towel. It is on the 2nd floor.",
+     "zh": "带水、瑜伽垫和毛巾，在2楼。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I am a new student. I would like the 2 week intro offer for $49, please.",
+    "zh": "你好，我是新学员，想买 $49 的两周优惠。"
+   },
+   "logo": "hotyogaplus.png"
+  },
+  {
+   "id": "nd-talo",
+   "cat": "yoga",
+   "kind": "deal",
+   "title": {
+    "en": "2 weeks of yoga",
+    "zh": "两周瑜伽"
+   },
+   "place": "Talo Yoga",
+   "addr": "437 Cambridge Ave, Palo Alto",
+   "dates": [],
+   "price": 98,
+   "per": {
+    "en": "14 days",
+    "zh": "14天"
+   },
+   "free": "deal",
+   "what": {
+    "en": "Unlimited yoga for 2 weeks in Palo Alto.",
+    "zh": "在 Palo Alto 两周内随便上瑜伽。"
+   },
+   "catch": {
+    "en": "New students only. The page does not say when the 2 weeks start.",
+    "zh": "只限新学员。页面没写两周从哪天开始算。"
+   },
+   "tip": {
+    "en": "New students only",
+    "zh": "只限新学员"
+   },
+   "how": "app",
+   "url": "https://www.taloyoga.com/",
+   "source": "https://www.taloyoga.com/",
+   "checked": "2026-12-29",
+   "art": "lotus",
+   "tint": "cream",
+   "spots": [
+    {
+     "addr": "437 Cambridge Ave, Palo Alto",
+     "lat": 37.4266,
+     "lng": -122.1458
+    }
+   ],
+   "steps": [
+    {
+     "en": "Tap the green button and choose 2 Weeks Unlimited, $98.",
+     "zh": "点绿色按钮，选 2 Weeks Unlimited（$98）。"
+    },
+    {
+     "en": "Before you pay, look for the words \"auto-renew\". If you see them, set a reminder to cancel.",
+     "zh": "付款前看有没有 auto-renew（自动续费）。有的话，设个提醒去取消。"
+    },
+    {
+     "en": "Ask when the 2 weeks start.",
+     "zh": "问清楚两周从哪天开始算。"
+    },
+    {
+     "en": "Bring water, and a mat if you have one.",
+     "zh": "带水，有瑜伽垫就带上。"
+    }
+   ],
+   "say": {
+    "en": "Hi, it is my first time here. I bought the new student offer.",
+    "zh": "你好，我第一次来，买了新学员优惠。"
+   },
+   "logo": "talo.png",
+   "guess": true
   }
  ]
 }

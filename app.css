@@ -53,7 +53,7 @@ section{margin-top:30px}
 .card{position:relative;width:248px;transition:transform .2s}.card:active{transform:scale(.975)}
 .ph{position:relative;height:142px;border-radius:18px;display:grid;place-items:center;overflow:hidden}
 .ph img{width:104px;height:104px;filter:drop-shadow(0 9px 9px #0003);transition:transform .35s var(--spring)}.card:hover .ph img{transform:scale(1.07)}
-.val{position:absolute;left:10px;bottom:10px;background:#fff;color:#111614;font:800 13.5px/1 var(--r);padding:6px 10px;border-radius:99px}
+.val{position:absolute;left:10px;bottom:10px;background:#fff;color:#111614;font:800 13.5px/1 var(--r);padding:6px 10px;border-radius:99px}.val.pay{background:#111614;color:#fff}
 img.lg{object-fit:contain;background:#fff;flex:none}
 .ph .lg,.ph .lg:hover{position:absolute;top:10px;left:10px;width:44px!important;height:44px!important;border-radius:12px;padding:5px;filter:drop-shadow(0 2px 5px #0002)!important;transform:none!important}
 .card .who{font-weight:600;font-size:15px}.hero .who{font-weight:700;margin:0 0 4px}.at .lg{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);padding:3px}
@@ -153,3 +153,5 @@ input,textarea{font:600 18px -apple-system,Inter,system-ui,sans-serif;width:100%
 .here.menu{justify-content:flex-start}.here.menu i{left:34px}.here.dots{justify-content:flex-end}.here.dots i{left:auto;right:20px}
 @media(min-width:620px){.gsteps{grid-template-columns:repeat(3,1fr)}}
 .k-guide .in h2{padding:8px 52px 0 0}
+
+.sub{color:var(--mute);margin:2px 0 0}

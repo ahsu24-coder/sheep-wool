@@ -1,5 +1,5 @@
 // Offline support: the feed and pages come from the network first, and from the last copy when offline.
-const C='wool-v4',FILES=['./','index.html','app.css','app.js','words.js','girl.js','guide.js','feed.json','zips.csv','icon.svg','icon-180.png','icon-512.png','manifest.webmanifest'];
+const C='wool-v5',FILES=['./','index.html','app.css','app.js','words.js','girl.js','guide.js','feed.json','zips.csv','icon.svg','icon-180.png','icon-512.png','manifest.webmanifest'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('wool-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
