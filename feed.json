@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:17:02-08:00",
+ "updated": "2027-01-01T20:58:22-08:00",
  "tz": "America/Los_Angeles",
  "items": [
   {
@@ -10847,6 +10847,353 @@
     "zh": "你好，我第一次来，买了新学员优惠。"
    },
    "guess": true
+  },
+  {
+   "id": "dunkin-firstcup",
+   "cat": "food",
+   "title": {
+    "en": "Free Dunkin' coffee",
+    "zh": "免费 Dunkin' 咖啡"
+   },
+   "place": "Dunkin'",
+   "addr": "180 S Airport Blvd, South San Francisco",
+   "dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "lat": 37.6494,
+   "lng": -122.406,
+   "worth": 4,
+   "free": "check",
+   "what": {
+    "en": "One free hot or iced coffee with code FIRSTCUPOF2027. Dunkin' gives away 1 million cups.",
+    "zh": "输入代码 FIRSTCUPOF2027，送一杯热咖啡或冰咖啡。全国共100万杯。"
+   },
+   "catch": {
+    "en": "Add the code on January 1. It can run out. Use it by January 3. No XL. San Francisco has no shop that we found.",
+    "zh": "1月1日输入代码，送完为止，1月3日前用。不含超大杯。旧金山市内没找到门店。"
+   },
+   "tip": {
+    "en": "Add the code on January 1",
+    "zh": "1月1日输入代码"
+   },
+   "how": "app",
+   "url": "https://news.dunkindonuts.com/blog/dunkin-kicks-off-2027-with-1M-free-coffees-2027",
+   "source": "https://news.dunkindonuts.com/blog/dunkin-kicks-off-2027-with-1M-free-coffees-2027",
+   "checked": "2027-01-01",
+   "art": "coffee",
+   "tint": "pink",
+   "steps": [
+    {
+     "en": "Download the Dunkin' app and join Dunkin' Rewards. It is free.",
+     "zh": "下载 Dunkin' App，加入 Dunkin' Rewards 会员，免费。"
+    },
+    {
+     "en": "Open the offers page. Scroll to the bottom and type FIRSTCUPOF2027.",
+     "zh": "打开 Offers（优惠）页，拉到最下面，输入 FIRSTCUPOF2027。"
+    },
+    {
+     "en": "Check that the free coffee is now in your account. If not, it may be gone.",
+     "zh": "看账号里有没有免费咖啡。没有的话，可能已经送完。"
+    },
+    {
+     "en": "Choose your shop in the app first, to see if it takes the offer.",
+     "zh": "先在 App 里选门店，看能不能用。"
+    },
+    {
+     "en": "Order a small, medium or large coffee by January 3. The total should be $0.",
+     "zh": "1月3日前点小、中或大杯，总价应为0元。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have the free coffee offer in my app. Can I use it here?",
+    "zh": "你好，我 App 里有免费咖啡优惠，这里可以用吗？"
+   },
+   "us": true,
+   "logo": "dunkin.png",
+   "spots": [
+    {
+     "addr": "180 S Airport Blvd, South San Francisco",
+     "lat": 37.6494,
+     "lng": -122.406
+    },
+    {
+     "addr": "593 Woodside Rd, Redwood City",
+     "lat": 37.4693,
+     "lng": -122.223
+    },
+    {
+     "addr": "451 Hegenberger Rd, Oakland",
+     "lat": 37.7375,
+     "lng": -122.1972
+    }
+   ]
+  },
+  {
+   "id": "dunkin-munchkins",
+   "cat": "food",
+   "title": {
+    "en": "3 free donut holes",
+    "zh": "免费3个迷你甜甜圈"
+   },
+   "place": "Dunkin'",
+   "addr": "180 S Airport Blvd, South San Francisco",
+   "dates": [
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14"
+   ],
+   "lat": 37.6494,
+   "lng": -122.406,
+   "worth": 2,
+   "free": "check",
+   "what": {
+    "en": "Dunkin' Rewards members get 3 Munchkins, small round donuts.",
+    "zh": "Dunkin' 会员可领3个 Munchkins 小圆甜甜圈。"
+   },
+   "catch": {
+    "en": "One time each. Only at shops that take part. San Francisco has no shop that we found.",
+    "zh": "每人一次，仅限参加的门店。旧金山市内没找到门店。"
+   },
+   "tip": {
+    "en": "January 8 to 14 only",
+    "zh": "只限1月8日到14日"
+   },
+   "how": "app",
+   "url": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
+   "source": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
+   "checked": "2027-01-01",
+   "art": "donut",
+   "tint": "sun",
+   "steps": [
+    {
+     "en": "Download the Dunkin' app and join Dunkin' Rewards. It is free.",
+     "zh": "下载 Dunkin' App，加入会员，免费。"
+    },
+    {
+     "en": "From January 8, open Offers and turn on the free Munchkins.",
+     "zh": "1月8日起，打开 Offers，启用免费 Munchkins。"
+    },
+    {
+     "en": "Choose your shop in the app first, to see if it takes the offer.",
+     "zh": "先在 App 里选门店，看能不能用。"
+    },
+    {
+     "en": "Add the 3-count Munchkins and check that they cost $0.",
+     "zh": "加入3个装 Munchkins，确认是0元。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have free Munchkins in my app. Can I use it here?",
+    "zh": "你好，我 App 里有免费 Munchkins，这里可以用吗？"
+   },
+   "us": true,
+   "logo": "dunkin.png",
+   "spots": [
+    {
+     "addr": "180 S Airport Blvd, South San Francisco",
+     "lat": 37.6494,
+     "lng": -122.406
+    },
+    {
+     "addr": "593 Woodside Rd, Redwood City",
+     "lat": 37.4693,
+     "lng": -122.223
+    },
+    {
+     "addr": "451 Hegenberger Rd, Oakland",
+     "lat": 37.7375,
+     "lng": -122.1972
+    }
+   ]
+  },
+  {
+   "id": "circlek-monday",
+   "cat": "food",
+   "title": {
+    "en": "Free Monday coffee",
+    "zh": "周一免费咖啡"
+   },
+   "place": "Circle K",
+   "addr": "5098 Mission St, San Francisco",
+   "dates": [
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25"
+   ],
+   "lat": 37.7169,
+   "lng": -122.441,
+   "worth": 3,
+   "free": "check",
+   "what": {
+    "en": "One free hot coffee, any size, every Monday in January. Nothing to buy.",
+    "zh": "1月每个周一送一杯热咖啡，大小任选，不用买东西。"
+   },
+   "catch": {
+    "en": "For free Inner Circle members. Ask first if this shop takes part. No iced coffee.",
+    "zh": "要先免费加入 Inner Circle 会员。先问这家店参不参加。不含冰咖啡。"
+   },
+   "tip": {
+    "en": "Ask if this shop takes part",
+    "zh": "先问这家店参不参加"
+   },
+   "how": "app",
+   "url": "https://www.circlek.com/store-locator/US/san-francisco/5098-mission-st/2654304",
+   "source": "https://signalnewsbinghamton.com/press-releases/180750/circle-k-serves-up-free-coffee-mondays-to-kick-off-the-new-year/",
+   "checked": "2027-01-01",
+   "art": "coffee",
+   "tint": "tomato",
+   "steps": [
+    {
+     "en": "Get the Circle K app and join Inner Circle. It is free.",
+     "zh": "下载 Circle K App，加入 Inner Circle 会员，免费。"
+    },
+    {
+     "en": "Go on a Monday in January. Ask first if they take the offer.",
+     "zh": "1月的周一去，先问能不能用这个优惠。"
+    },
+    {
+     "en": "Pour a hot coffee, any size.",
+     "zh": "自己倒一杯热咖啡，大小任选。"
+    },
+    {
+     "en": "Type your phone number when you check out. The price should be $0.",
+     "zh": "结账时输入手机号，应该是0元。"
+    }
+   ],
+   "say": {
+    "en": "Hi, is the Inner Circle free Monday coffee OK here?",
+    "zh": "你好，这里可以用 Inner Circle 周一免费咖啡吗？"
+   },
+   "logo": "circlek.png"
+  },
+  {
+   "id": "sbux-foam",
+   "cat": "food",
+   "title": {
+    "en": "Free protein cold foam",
+    "zh": "免费蛋白奶盖"
+   },
+   "place": "Starbucks",
+   "addr": "2165 Polk St, San Francisco",
+   "dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04"
+   ],
+   "lat": 37.7968,
+   "lng": -122.4221,
+   "worth": 2.25,
+   "free": "buy",
+   "what": {
+    "en": "Buy any cold drink and add protein cold foam for free.",
+    "zh": "买任意冷饮，免费加蛋白奶盖。"
+   },
+   "catch": {
+    "en": "You pay for the drink. Only the foam is free, up to $2.25. Members only. No delivery.",
+    "zh": "饮料要付钱，只有奶盖免费，最多$2.25。限会员，不含外送。"
+   },
+   "tip": {
+    "en": "Buy a cold drink",
+    "zh": "要买一杯冷饮"
+   },
+   "how": "app",
+   "url": "https://www.starbucks.com/rewards",
+   "source": "https://hip2save.com/deals/starbucks-protein-cold-foam/",
+   "checked": "2027-01-01",
+   "art": "boba",
+   "tint": "mint",
+   "steps": [
+    {
+     "en": "Join Starbucks Rewards in the app. It is free.",
+     "zh": "在 App 里加入星巴克会员，免费。"
+    },
+    {
+     "en": "Pick a cold drink and add a protein cold foam flavor.",
+     "zh": "选一杯冷饮，加一种蛋白奶盖（protein cold foam）。"
+    },
+    {
+     "en": "Use the coupon when you check out, or tell the barista.",
+     "zh": "结账时用优惠券，或告诉店员。"
+    }
+   ],
+   "say": {
+    "en": "Hi, can I use the free protein cold foam offer?",
+    "zh": "你好，我可以用免费蛋白奶盖优惠吗？"
+   },
+   "us": true,
+   "logo": "starbucks.svg",
+   "spots": [
+    {
+     "addr": "2165 Polk St, San Francisco",
+     "lat": 37.7968,
+     "lng": -122.4221
+    }
+   ]
+  },
+  {
+   "id": "app-edible",
+   "cat": "food",
+   "title": {
+    "en": "Free chocolate fruit cone",
+    "zh": "免费巧克力水果杯"
+   },
+   "place": "Edible Arrangements",
+   "addr": "515 Bay St, San Francisco",
+   "dates": [],
+   "lat": 37.8053,
+   "lng": -122.4156,
+   "worth": 9.99,
+   "free": "check",
+   "what": {
+    "en": "Join the email list. They send a coupon for fruit dipped in chocolate.",
+    "zh": "加入邮件列表，会收到巧克力水果的优惠券。"
+   },
+   "catch": {
+    "en": "From coupon sites. The store page does not show the rules, so call first. Pick it up within a month.",
+    "zh": "来自优惠网站，官网没写条件，先打电话问。一个月内到店领取。"
+   },
+   "tip": {
+    "en": "Call the store first",
+    "zh": "先打电话问店里"
+   },
+   "how": "email",
+   "url": "https://www.ediblearrangements.com/pages/stores/515-bay-street-san-francisco-ca-94133",
+   "source": "https://hip2save.com/deals/edible-arrangements-coupon/",
+   "checked": "2027-01-01",
+   "art": "gift",
+   "tint": "lilac",
+   "steps": [
+    {
+     "en": "Tap the green button. Find the sign-up box and type your email.",
+     "zh": "点绿色按钮，找到订阅框，填邮箱。"
+    },
+    {
+     "en": "Wait for the email with the free fruit cone coupon.",
+     "zh": "等邮件里的免费水果杯（fruit cone）优惠券。"
+    },
+    {
+     "en": "Call 415-346-3334. Ask if you can get it with nothing else to buy.",
+     "zh": "打 415-346-3334，问能不能不买别的直接领。"
+    },
+    {
+     "en": "Show the coupon in the store. It is open until 6 PM, and 3 PM on Sunday.",
+     "zh": "到店出示优惠券。开到下午6点，周日到3点。"
+    }
+   ],
+   "say": {
+    "en": "Hi, I have a coupon for a free dipped fruit cone. Do I need to buy anything?",
+    "zh": "你好，我有免费巧克力水果杯的优惠券，需要买别的东西吗？"
+   },
+   "kind": "app",
+   "logo": "edible.png"
   }
  ]
 }
